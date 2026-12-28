@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="{{rule}}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#e8ecee">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#12181b">
+<link rel="canonical" href="{{here}}">
+<link rel="alternate" hreflang="en" href="{{home}}">
+<link rel="alternate" hreflang="ar" href="{{home}}ar/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{here}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:image" content="{{home}}share-{{lang}}.png?v={{share}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{title}}. {{share_line}}.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{up}}icon.svg" type="image/svg+xml">
+{{preload}}<link rel="stylesheet" href="{{up}}style.css?v={{css}}">
+<script src="{{up}}page.js?v={{js}}" defer></script>
+</head>
+<body>
+<a class="skip" href="#answers">{{skip}}</a>
+<header>
+<p class="who"><b><bdi lang="en">{{name}}</bdi></b> <span>{{role}}</span></p>
+<a class="other" href="{{other_href}}" lang="{{other_lang}}" hreflang="{{other_lang}}">{{other}}</a>
+<p class="intro">{{intro}} <a href="#about">{{to_me}}</a> <a href="#reach">{{to_reach}}</a></p>
+</header>
+<main>
+<h1>{{question_marked}}</h1>
+<div class="desk">
+<nav id="sentences" aria-label="{{back}}">
+<p class="hint">{{hint}}</p>
+{{list_everyone}}
+<p class="group">{{developers}}</p>
+{{list_developers}}
+</nav>
+<section id="answers" aria-labelledby="answers-title">
+<h2 id="answers-title" class="unseen">{{answers}}</h2>
+{{answers_everyone}}
+<h2 class="group">{{developers}}</h2>
+{{answers_developers}}
+</section>
+</div>
+<section class="case" aria-labelledby="case-title">
+<h2 id="case-title">{{case_title}}</h2>
+<p class="lead">{{case_intro}}</p>
+<ol>{{case_rows}}</ol>
+<p class="end">{{case_end}}</p>
+</section>
+<section class="about" id="about" aria-labelledby="about-title">
+<h2 id="about-title">{{about_title}}</h2>
+<dl>{{about_rows}}</dl>
+</section>
+<section class="reach" id="reach" aria-labelledby="reach-title">
+<h2 id="reach-title">{{reach_marked}}</h2>
+<p>{{reach_text}}</p>
+<ul>{{reach_rows}}</ul>
+</section>
+</main>
+<footer>
+<p>{{foot}}</p>
+<p>{{fonts_line}}</p>
+</footer>
+</body>
+</html>

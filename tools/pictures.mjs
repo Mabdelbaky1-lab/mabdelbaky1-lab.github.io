@@ -1,0 +1,50 @@
+// Takes the pictures of the tools from their own local pages and docs, in both languages, light and dark, as WebP.
+//   node tools/pictures.mjs [name …]      without names: all of them
+// It reads the project folders beside this one and writes into pictures/ only.
+import { mkdir, writeFile } from 'node:fs/promises'
+import { join } from 'node:path'
+import { serve, start, wait } from './chrome.mjs'
+
+const root = new URL('..', import.meta.url).pathname, projects = process.env.PROJECTS || join(root, '../..') + '/'
+const only = process.argv.slice(2), out = join(root, 'pictures/')
+const FOLDERS = { '/slowcolumn/': 'slowcolumn/site/', '/zumala/': 'zumala/dist/', '/tfblink/': 'tfblink/dist/site/', '/grepback/': 'grepback/dist/site/',
+  '/sofameter-docs/': 'sofameter/docs/' }
+
+/** The box of some elements together, in the coordinates of the page. */
+const box = (...names) => `(() => { const all = ${JSON.stringify(names)}.map(n => document.querySelector(n).getBoundingClientRect())
+  const x = Math.min(...all.map(r => r.left)), y = Math.min(...all.map(r => r.top)), right = Math.max(...all.map(r => r.right)), low = Math.max(...all.map(r => r.bottom))
+  return { x, y: y + scrollY, width: right - x, height: low - y } })()`
+
+/** One recipe for each tool: the address, the width of the window, and what is cut out. */
+const RECIPES = {
+  slowcolumn: { dark: true, width: 480, at: l => l === 'ar' ? 'slowcolumn/ar/' : 'slowcolumn/', async cut(p) {
+    await p.run(`[...document.querySelectorAll('button')].find(b => /example|مثال/i.test(b.innerText)).click()`); await wait(2200)
+    await p.run(`{ const h = document.querySelector('.first h1'); for (const e of document.querySelectorAll('.first p, .first button, .over, .answer p, .answer .line')) if (!h.contains(e)) e.style.setProperty('display', 'none', 'important') }`)
+    const h = await p.run(box('.first h1')), b = await p.run(box('.picture .sheet .cols')); return { x: 0, y: h.y - 16, width: 480, height: b.y + b.height - h.y + 16 } } },
+  zumala: { width: 480, at: l => `zumala/?lang=${l}`, async cut(p) {
+    const b = await p.run(`(() => { const find = t => [...document.querySelectorAll('main *, body *')].filter(e => e.childElementCount === 0 && t.test(e.textContent)).pop().getBoundingClientRect()
+      const top = Math.min(...[...document.images, ...document.querySelectorAll('canvas,svg')].map(i => i.getBoundingClientRect()).filter(r => r.height > 100 && r.top > 150).map(r => r.top)); return { top, low: find(/^(Ziad Al-Farran|زياد الفران)$/).bottom } })()`)
+    return { x: 0, y: b.top - 14, width: 480, height: b.low - b.top + 42 } } },
+  tfblink: { dark: true, width: 480, at: l => `tfblink/?lang=${l}`, async cut(p) { const b = await p.run(box('figure .wires')); return { x: 0, y: b.y + 4, width: 480, height: 46 * 7 + 8 } } },
+  grepback: { dark: true, width: 480, at: l => l === 'ar' ? 'grepback/ar/' : 'grepback/', async cut(p) {
+    return p.run(`(() => { const all = [...document.querySelectorAll('img,svg,canvas')].map(e => e.getBoundingClientRect()).filter(r => r.width > 300); const r = all[1]; return { x: r.left, y: r.top + scrollY, width: r.width, height: r.height } })()`) } },
+  sofameter: { width: 1380, scale: 0.78, picture: l => `sofameter-docs/gets-in${l === 'ar' ? '-ar' : ''}.webp`, part: l => l === 'ar' ? [20, 134, 1400, 1270] : [985, 134, 1400, 1270] },
+  fontgraft: { width: 560, scale: 1.9, file: l => `fontgraft/dist/fontgraft.html?lang=${l}&fresh`, async cut() { return { x: 0, y: 88, width: 560, height: 160 } } },
+}
+
+const server = await serve(Object.fromEntries(Object.entries(FOLDERS).map(([k, v]) => [k, projects + v]))), chrome = await start(root)
+await mkdir(out, { recursive: true })
+try {
+  const jobs = []
+  for (const [name, r] of Object.entries(RECIPES)) if (!only.length || only.includes(name))
+    for (const lang of ['en', 'ar']) for (const dark of r.dark ? [false, true] : [false]) jobs.push([name, r, lang, dark])
+  await Promise.all(jobs.map(async ([name, r, lang, dark]) => {
+    const p = await chrome.page({ width: r.width, height: 1000, scale: r.scale || 2.2, dark, calm: true }); let clip
+    if (r.picture) {
+      await p.go(server.url + '/nothing', 0); const [x, y, width, height] = r.part(lang)
+      await p.run(`document.body.style.margin = 0; document.body.innerHTML = '<img src="/${r.picture(lang)}" style="display:block">'; document.images[0].decode()`); clip = { x, y, width, height }
+    } else { await p.go(r.file ? 'file://' + projects + r.file(lang) : server.url + '/' + r.at(lang), 3500); clip = await r.cut(p, lang); await wait(300) }
+    const file = `${name}-${lang}${dark ? '-dark' : ''}.webp`, bytes = await p.picture({ clip, format: 'webp', quality: r.quality || 72 })
+    await writeFile(out + file, bytes); console.log(file, Math.round(clip.width), 'x', Math.round(clip.height), bytes.length)
+  }))
+} finally { await chrome.close(); server.close() }
