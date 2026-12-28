@@ -3,8 +3,8 @@
   "updated": "2026-12-28",
 
   "reach": [
-    { "on": false, "kind": "linkedin", "href": "", "shown": "", "en": "LinkedIn", "ar": "LinkedIn", "short": { "en": "LinkedIn", "ar": "LinkedIn" } },
-    { "on": false, "kind": "email", "user": "", "host": "", "en": "Write me an e-mail", "ar": "راسلني بالبريد", "short": { "en": "E-mail", "ar": "البريد" } },
+    { "on": true, "kind": "linkedin", "href": "https://www.linkedin.com/in/mohamed-abdelbaky-51978b180", "shown": "linkedin.com/in/mohamed-abdelbaky-51978b180", "en": "LinkedIn", "ar": "LinkedIn", "short": { "en": "LinkedIn", "ar": "LinkedIn" } },
+    { "on": true, "kind": "email", "user": "moabdelbaky1", "host": "gmail.com", "en": "Write me an e-mail", "ar": "راسلني بالبريد", "short": { "en": "E-mail", "ar": "البريد" } },
     { "on": false, "kind": "whatsapp", "href": "", "shown": "", "en": "WhatsApp", "ar": "واتساب", "short": { "en": "WhatsApp", "ar": "واتساب" } },
     { "on": false, "kind": "cv", "href": { "en": "files/cv-en.pdf", "ar": "files/cv-ar.pdf" }, "shown": "", "en": "My CV as a PDF", "ar": "سيرتي الذاتية PDF" },
     { "on": true, "kind": "github", "href": "https://github.com/Mabdelbaky1-lab", "shown": "github.com/Mabdelbaky1-lab", "en": "My profile on GitHub", "ar": "صفحتي على GitHub" }
@@ -69,7 +69,7 @@
       "name": "Mohamed Abdelbaky",
       "role": "مهندس حاسب في الرياض",
       "intro": "أعرف أولًا ما المطلوب من النظام، ثم أكتب المتطلبات، ثم أبني نسخة تعمل. بالعربية والإنجليزية.",
-      "own_name": "",
+      "own_name": "محمد عبدالباقي",
       "facts": ["خبرة 3 سنوات منذ 2023", "بكالوريوس هندسة الحاسب، 2025", "Python وSQL وOracle APEX (بشهادة)"],
       "question": "ما الذي [يعطّلك] اليوم؟",
       "hint": "اضغط جملة سمعتها من قبل، وستجد وراءها جوابًا تفتحه وتجرّبه.",

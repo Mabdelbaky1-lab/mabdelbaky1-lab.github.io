@@ -196,7 +196,7 @@ footer{color:var(--soft);font-size:.9rem;padding-block:4rem 2rem}
 @media print{
   :root{--ground:#fff;--sheet:#fff;--ink:#000;--soft:#333;--line:#bbb;color-scheme:light}
   body{font-size:7.9pt;line-height:1.36}
-  :lang(ar){line-height:1.5}
+  :lang(ar){line-height:1.46}
   nav,figure,.wrong,.go,.back,.found,.skip,.other,.stop,footer,section>.group,.case .end,.reach h2,.reach p,.ways,.note,.sum,.table,.screen{display:none!important}
   .paper{display:block!important}
   main{display:flex;flex-direction:column}
@@ -207,6 +207,7 @@ footer{color:var(--soft);font-size:.9rem;padding-block:4rem 2rem}
   header,main{max-width:none;padding:0}
   header{display:grid;grid-template-columns:auto 1fr;gap:0 8mm}
   .who b{font-size:15pt}
+  :lang(ar) .who b{font-size:12pt}
   .intro{grid-column:2;grid-row:1;max-width:none}
   .facts{grid-column:1/-1;grid-row:3;font-size:inherit;display:flex;gap:0 2mm;white-space:nowrap;margin-block-start:1mm}
   .facts li+li::before{content:"·";margin-inline-end:2mm}
