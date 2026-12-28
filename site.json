@@ -20,13 +20,13 @@
       "hint": "Tap a sentence you have heard before. Behind it is an answer you can open and try.",
       "developers": "And if you write software",
       "title": "Mohamed Abdelbaky, computer engineer in Riyadh",
-      "description": "Nine things that get in people’s way, and nine free tools that answer them. Tap a sentence and try the answer.",
+      "description": "Ten things that get in people’s way, and ten free tools that answer them. Tap a sentence and try the answer.",
       "other": "العربية", "other_href": "ar/",
       "skip": "Go to the answers", "to_me": "About me", "to_reach": "Reach me",
       "answers": "The answers",
       "behind": "The real question", "tested": "Tested", "left_out": "Left out on purpose", "open": "Still open",
       "try": "Try {name}", "code": "Code and tests", "back": "All sentences",
-      "share_line": "Nine everyday problems, nine free tools to try",
+      "share_line": "Ten everyday problems, ten free tools to try",
 
       "case_title": "What happens between a sentence and a tool",
       "case_intro": "Take this one: “Somebody mistyped a digit in a VAT number.”",
@@ -75,13 +75,13 @@
       "hint": "اضغط جملة سمعتها من قبل، وستجد وراءها جوابًا تفتحه وتجرّبه.",
       "developers": "وإن كنت تكتب البرامج",
       "title": "Mohamed Abdelbaky، مهندس حاسب في الرياض",
-      "description": "تسعة أشياء تعطّل الناس، وتسع أدوات مجانية تجيب عنها. اضغط جملة وجرّب جوابها.",
+      "description": "عشرة أشياء تعطّل الناس، وعشر أدوات مجانية تجيب عنها. اضغط جملة وجرّب جوابها.",
       "other": "English", "other_href": "../",
       "skip": "انتقل إلى الأجوبة", "to_me": "المزيد عنّي", "to_reach": "تواصل معي",
       "answers": "الأجوبة",
       "behind": "السؤال الحقيقي", "tested": "ما اختُبر", "left_out": "ما تُرك عن قصد", "open": "ما لم يتم بعد",
       "try": "جرّب {name}", "code": "الكود والاختبارات", "back": "كل الجمل",
-      "share_line": "تسع مشكلات يومية، وتسع أدوات مجانية تجرّبها",
+      "share_line": "عشر مشكلات يومية، وعشر أدوات مجانية تجرّبها",
 
       "case_title": "ماذا يحدث بين الجملة والأداة",
       "case_intro": "خذ هذه الجملة مثلًا: «أحدهم أخطأ في خانة من الرقم الضريبي».",
@@ -146,6 +146,39 @@
         "tested": "وقت حساب الخلية الواحدة، في إكسل نفسه على جهاز ماك واحد. وكان التقدير الأول خاطئًا في 5 من 6 ملفات اختبار، فصحّحه القياس.",
         "left_out": "أي معادلة قد تغيّر النتيجة. فإن لم تكن النتيجة نفسها بالتأكيد، لا تقترح الصفحة شيئًا.",
         "open": "قياس الوقت في إكسل على ويندوز."
+      }
+    },
+    {
+      "id": "whose-desk",
+      "name": {
+        "en": "Whose Desk",
+        "ar": "عند مَن الطلب؟"
+      },
+      "picture": "whosedesk",
+      "try": {
+        "en": "https://mabdelbaky1-lab.github.io/whose-desk/?lang=en",
+        "ar": "https://mabdelbaky1-lab.github.io/whose-desk/?lang=ar"
+      },
+      "code": "https://github.com/Mabdelbaky1-lab/whose-desk",
+      "en": {
+        "sentence": "Nobody knows [whose desk] the request is on.",
+        "answer": "The lamp shows who has it, since when, and what happens if nobody acts. One tap decides.",
+        "print": "A lamp shows whose desk a request is on. One tap decides, and one readable text describes the whole process.",
+        "alt": "Four desks from above. A yellow lamp shines on the desk of the area manager, where a request for a coffee grinder for 3,400 riyals waits for Yes or No.",
+        "behind": "Who may decide what, and by when? Six readable lines answer that. Change one, and the map, the deadlines and the tests change with it.",
+        "tested": "13 requirements, each with its own test, asked from outside like a visitor would.",
+        "left_out": "Real customers. The coffee chain, its people and its streets are invented, and the page says so.",
+        "open": "A sign-in for staff. Without it, this is a piece to show and not for real requests."
+      },
+      "ar": {
+        "sentence": "لا أحد يعرف [عند مَن الطلب].",
+        "answer": "المصباح يبيّن عند مَن الطلب، ومنذ متى، وماذا يحدث إن لم يتحرك أحد. والقرار بلمسة واحدة.",
+        "print": "مصباح يبيّن عند مَن الطلب، والقرار بلمسة واحدة، ونص واحد مقروء يصف الإجراء كله.",
+        "alt": "أربعة مكاتب من الأعلى، ومصباح أصفر يضيء مكتب مدير المنطقة، وعليه طلب مطحنة قهوة بسعر 3,400 ريال ينتظر الموافقة أو الرفض.",
+        "behind": "مَن يحق له أن يقرر، وخلال كم يوم؟ تجيب عن ذلك ستة أسطر مقروءة. غيّر سطرًا منها، فتتغير معه الخريطة والمهل والاختبارات.",
+        "tested": "13 متطلبًا، ولكل منها اختباره الذي يسأل من الخارج كما يفعل الزائر.",
+        "left_out": "العملاء الحقيقيون. سلسلة المقاهي وموظفوها وشوارعها من الخيال، والصفحة تقول ذلك.",
+        "open": "تسجيل دخول للموظفين. ومن دونه تبقى قطعة للعرض، لا لطلبات حقيقية."
       }
     },
     {

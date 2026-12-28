@@ -115,7 +115,7 @@ check(not loose, "every number on the page stands in notes/facts.md", str(loose 
 
 seen, there, false = 0, 0, []
 for name, rows in notes.items():
-    folder = ROOT.parent / ("github-profile" if name == "person" else name)
+    folder = ROOT.parent / {"person": "github-profile", "whose-desk": "portal"}.get(name, name)
     folder = next(iter(sorted(ROOT.parent.glob(name + "*/publish"))), folder)
     for what, where, quoted in rows:
         file, line = where.rsplit(" ", 1) if " " in where else ("README.md", where)

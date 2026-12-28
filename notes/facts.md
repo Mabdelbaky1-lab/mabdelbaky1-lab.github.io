@@ -94,6 +94,16 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Passed in 4 browsers on 27 December 2026 (Safari; the lines above it: Chrome, Edge, Firefox) | 70 | 27 December 2026 \| Passed |
 | No mail program yet | 77 | Nobody has looked at a signature in a real one |
 
+## whose-desk: version 823552f
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| 13 requirements, each with its test | 37 | 13 requirements, each with its test |
+| Everything is invented | 11 | This is a piece to show, not a product with customers. |
+| Change one line and the rest follows | 24 | The map, the forms, the rights, the deadlines |
+| A coffee grinder for 3,400 riyals | 9 | new grinder for 3,400 riyals. Today that |
+| No sign-in for staff | 63 | The server has no sign-in for staff |
+
 ## tfblink: version 3735bec
 
 | On the page | Where | Words in the file |

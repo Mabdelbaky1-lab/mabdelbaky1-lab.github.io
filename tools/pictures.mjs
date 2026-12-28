@@ -7,7 +7,7 @@ import { serve, start, wait } from './chrome.mjs'
 
 const root = new URL('..', import.meta.url).pathname, projects = process.env.PROJECTS || join(root, '..') + '/'
 const only = process.argv.slice(2), out = join(root, 'pictures/')
-const FOLDERS = { '/slowcolumn/': 'slowcolumn/site/', '/zumala/': 'zumala/dist/', '/tfblink/': 'tfblink/dist/site/', '/grepback/': 'grepback/dist/site/',
+const FOLDERS = { '/slowcolumn/': 'slowcolumn/site/', '/whosedesk/': 'portal/dist/', '/zumala/': 'zumala/dist/', '/tfblink/': 'tfblink/dist/site/', '/grepback/': 'grepback/dist/site/',
   '/sofameter-docs/': 'sofameter/docs/', '/fontgraft-docs/': 'fontgraft/docs/pictures/' }
 
 /** The box of some elements together, in the coordinates of the page. */
@@ -17,7 +17,7 @@ const box = (...names) => `(() => { const all = ${JSON.stringify(names)}.map(n =
 
 /** One recipe for each tool: the address, the width of the window, and what is cut out. */
 const RECIPES = {
-  slowcolumn: { dark: true, width: 480, at: l => l === 'ar' ? 'slowcolumn/ar/' : 'slowcolumn/', async cut(p) {
+  slowcolumn: { dark: true, width: 480, quality: 56, at: l => l === 'ar' ? 'slowcolumn/ar/' : 'slowcolumn/', async cut(p) {
     await p.run(`[...document.querySelectorAll('button')].find(b => /example|مثال/i.test(b.innerText)).click()`); await wait(2200)
     await p.run(`{ const h = document.querySelector('.first h1'); for (const e of document.querySelectorAll('.first p, .first button, .over, .answer p, .answer .line')) if (!h.contains(e)) e.style.setProperty('display', 'none', 'important') }`)
     const h = await p.run(box('.first h1')), b = await p.run(box('.picture .sheet .cols')); return { x: 0, y: h.y - 16, width: 480, height: b.y + b.height - h.y + 16 } } },
@@ -25,10 +25,13 @@ const RECIPES = {
     const b = await p.run(`(() => { const find = t => [...document.querySelectorAll('main *, body *')].filter(e => e.childElementCount === 0 && t.test(e.textContent)).pop().getBoundingClientRect()
       const top = Math.min(...[...document.images, ...document.querySelectorAll('canvas,svg')].map(i => i.getBoundingClientRect()).filter(r => r.height > 100 && r.top > 150).map(r => r.top)); return { top, low: find(/^(Ziad Al-Farran|زياد الفران)$/).bottom } })()`)
     return { x: 0, y: b.top - 14, width: 480, height: b.low - b.top + 42 } } },
+  whosedesk: { width: 900, scale: 1.05, quality: 50, at: l => `whosedesk/index.html?lang=${l}`, async cut(p) {
+    await p.run(`[...document.querySelectorAll('button')].find(b => /^(Send|إرسال|أرسل)/.test(b.innerText.trim())).click()`); await wait(1500)
+    const h = await p.run(box('#title')), d = await p.run(box('#desks')); return { x: d.x - 14, y: h.y - 14, width: d.width + 28, height: d.y + d.height - h.y + 28 } } },
   tfblink: { dark: true, width: 480, at: l => `tfblink/?lang=${l}`, async cut(p) { const b = await p.run(box('figure .wires')); return { x: 0, y: b.y + 4, width: 480, height: 46 * 7 + 8 } } },
   grepback: { dark: true, width: 480, at: l => l === 'ar' ? 'grepback/ar/' : 'grepback/', async cut(p) {
     return p.run(`(() => { const all = [...document.querySelectorAll('img,svg,canvas')].map(e => e.getBoundingClientRect()).filter(r => r.width > 300); const r = all[1]; return { x: r.left, y: r.top + scrollY, width: r.width, height: r.height } })()`) } },
-  sofameter: { width: 1380, scale: 0.6, quality: 58, picture: l => `sofameter-docs/gets-in${l === 'ar' ? '-ar' : ''}.webp`, part: l => l === 'ar' ? [20, 134, 1400, 1270] : [985, 134, 1400, 1270] },
+  sofameter: { width: 1380, scale: 0.55, quality: 48, picture: l => `sofameter-docs/gets-in${l === 'ar' ? '-ar' : ''}.webp`, part: l => l === 'ar' ? [20, 134, 1400, 1270] : [985, 134, 1400, 1270] },
   fontgraft: { width: 2400, scale: 0.5, quality: 80, picture: l => `fontgraft-docs/line-${l}.png`, part: () => [90, 380, 2220, 350] },
 }
 
