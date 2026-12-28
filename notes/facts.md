@@ -1,0 +1,148 @@
+# Where each statement on the page comes from
+
+A heading names the project and the version of its README that was read on 28 December 2026. "Where" is the file (README.md when only a number stands there) and the line.
+"Words in the file" stand in that line letter by letter. `tools/check.py` compares every number on the page with this list, and the list with the files when the projects lie beside this folder.
+Nothing here was measured again for this page: these are the numbers of the READMEs.
+
+## person: the public profile, github.com/Mabdelbaky1-lab
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| Name: Mohamed (the README says only the first name) | 1 | Hi, I'm Mohamed |
+| Name: Mohamed Abdelbaky. Public as the name of the GitHub profile and in the licence of every tool, for example Sofameter's | ../sofameter/LICENSE 3 | Mohamed Abdelbaky |
+| Computer engineer in Riyadh, what I do, Arabic and English | 3 | find out what a system has to do, write the requirements and build a working version |
+| Python, SQL and Oracle APEX (certified) | 3 | Python, SQL and Oracle APEX (certified) |
+| I decide what a tool needs, test it and improve it until it works; the line about AI tools | 22 | test it and improve it until it works |
+| 3 years since 2023, the kinds of work | 26 | 3 years of experience since 2023 |
+| B.Sc., 2025 | 27 | B.Sc. in Computer Engineering, Istanbul Okan University, 2025 |
+| Certificates, Oracle APEX Developer Professional (2025) | 28 | Oracle APEX Developer Professional (2025) |
+| Graduation project | 29 | traffic signs in fog, rain and low light, with Python and OpenCV |
+| All tools are from December 2026: the dates in the READMEs and of the first versions | ../slowcolumn/README.md 1 | |
+
+## slowcolumn: version af917ea
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| One column, why, and what to write instead | 3 | which column makes your Excel file slow, why, and what to write instead |
+| 71 percent in the picture (a sample file) | 9 | Column B takes 71 percent |
+| 49 questions | 27 | We read 49 questions of people with a slow workbook |
+| About 4 in 10 had another reason | 27 | In about 4 of 10 the reason was not in the file |
+| The time per cell, in the real Excel, on 1 Mac | 50 | in the real Excel, on one Mac |
+| The first guess was wrong in 5 of 6 files, measuring repaired it | 50 | wrong in five of six test workbooks |
+| No formula that is not surely the same | 21 | When it knows no formula that is surely the same, it offers none |
+| Excel for Windows is not measured | 50 | We have not measured Excel for Windows yet |
+
+## sofameter: version 502908f
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| 8 cm to spare: written in the picture docs/gets-in.webp, a sample home | 7 | how many centimetres are left |
+| From the front door to its room, through every door on the way | 11 | through every door on the way |
+| 1,000 random changes, no typed size moved | 101 | makes 1,000 random changes and shows that no typed size ever moved by itself |
+| Stairs, lift and landing are not checked | 35 | does not check stairs, lift and landing |
+| The answer says so each time | src/fit/fit-words.ts 24 | Not checked: the stairs, the lift and the landing at your door. |
+
+## nomangle: version 30f91e9
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| Only your changes go into the file | 5 | Only your changes go into the file. |
+| Excel changes a CSV the moment it opens it | 9 | With its usual settings, Excel changes a CSV the moment it opens it |
+| The list has 31 lines, the price goes from 13.50 to 14 | 25 | has 31 lines. The price of one product goes from 13.50 to 14 |
+| 1 line against all 31 | 27 | With NoMangle, 1 line of the file is different. With Excel alone, all 31 are |
+| Code 0104 and 104 | 31 | `"0104"` \| `"0104"` \| `104` |
+| Barcode 2000000001041 and 2E+12 | 33 | `2E+12` |
+| Price 13.50, 14.00 and 14 | 34 | **`"14.00"`** |
+| The Excel column, and so "all 31", is calculated and not measured | 38 | The last column is calculated for an Excel with usual settings |
+| 14-5: the program asks | 52 | Type `14-5` into a price, and Excel makes a date of it. NoMangle notices and asks |
+| Not signed yet, Windows may warn | 18 | The file is not signed yet |
+| 12 steps by hand, 11 right at once, a button of its own | 121 | 11 right at once. In one step a question was hard to find, and it has a button of its own now |
+
+## saudi-vat-check: version fedc4dd
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| The example: 300000699600003, typed 310000699600003 | 7 | the invoice says `300000699600003` and you type `310000699600003` |
+| There seems to be a mistake | 9 | There seems to be a mistake in the first ten digits |
+| The tenth digit is calculated from the nine before it; 0 official explanations of the rule were found | 11 | We found no published formula |
+| The public sheet does not say how | 128 | It does not say how to calculate it |
+| 202 numbers, each with its source, 2 do not fit | 92 | It fits 200 of the 202 VAT numbers on our list |
+| 12 are enough, then 188 more | 94 | The first 12 numbers are enough to find it |
+| 188 | 94 | the right tenth digit for 188 of the other 188 |
+| 16,200 wrong digits, from the second to the tenth | 96 | The rule noticed 16,200 of 16,200 mistakes |
+| One of the 2 is a typing mistake, the Arabic version shows the right number | 105 | The Arabic version of the same document prints that number once |
+| The other one is open | 114 | but that isn't proven |
+| 3 answers: looks right, look again, can't tell | 124 | this is where the tool can answer "Can't tell" |
+| Not whether it is registered | 120 | Whether a number is registered or still active |
+| Digits 11 to 14 are not covered | 121 | Whether digits 11 to 14 are right |
+| Two swaps: the 3rd with the 8th, the 7th with the 10th | 122 | Whether the 3rd and 8th digits are swapped, or the 7th and 10th |
+| 1 command finds the rule and runs the four tests | 140 | It finds the rule again and runs the four tests |
+| The sum: 693 = 63 × 11. For the typed number it is 5 more, 698: its second digit is 1 and not 0, and the weight of that place is 5 | 134 | = 693, and 693 is 63 × 11 |
+| A VAT number has 15 digits, the first and last are 3 | 150 | A VAT number has 15 digits, and the first and last are 3 |
+| The weights, in src/page.js and build.py | saudi_vat.js 139 | [3, 5, 7, 13, 17, 19, 23, 29, 31, 1] |
+| The page follows the language of the browser, with a button to change it | index.html 117 | id="switch" |
+| The number was published by its owner, on its own website | data/numbers.csv 86 | 300000699600003 |
+
+## zumala: version 8e6a5d3
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| One list, a signature, a card and a greeting for everyone | 5 | Paste one list of names |
+| Mistakes are circled and fixed in place | 15 | Mistakes are circled in red and fixed in place |
+| No server | 52 | There is no server behind the page |
+| The whole way in both languages, to the last picture | 62 | A program goes the whole way in both languages |
+| Passed in 4 browsers on 27 December 2026 (Safari; the lines above it: Chrome, Edge, Firefox) | 70 | 27 December 2026 \| Passed |
+| No mail program yet | 77 | Nobody has looked at a signature in a real one |
+
+## tfblink: version 3735bec
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| Which lines break, and what to write instead | 3 | See them before you update, with what to write instead |
+| Drop your folder | 16 | drop your folder |
+| 134 places in 84 projects, the same 134 after the update | 20 | it named 134 places in 84 old public projects |
+| The official check needs a download first | 93 | with a download of 174 MB |
+| Changes of meaning stand under "Look here yourself" | 111 | the meaning changed, not the name. No list can decide this |
+
+## grepback: version d392345
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| Boston, from 2010, 526 uses, cut off on 3 May 2026 | 6 | It begins thin in July 2010, grows wider every year to 526 uses, and is cut off flat on 3 May 2026 |
+| A search in today's files cannot tell | 12 | No search in today's files can tell you that |
+| A second program compared millions of numbers | 58 | compared millions of them with git: none was different |
+| Names only when you ask about one change | 60 | The author is named only where you ask about one change |
+| 24,652 changes | 67 | 24,652 changes |
+| 1.3 seconds for the first question | 69 | 1.3 s |
+| 0.02 seconds for every later one | 70 | 0.02 s |
+
+## cargo-creep: version 8561fc1
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| cargo update shows versions only | 5 | It does not tell you that one of them switched on features |
+| 26 new crates | 10 | 3 features and 26 new crates crept in |
+| opener 0.8.5 to 0.9.0 | 12 | opener 0.8.5 → 0.9.0 let in |
+| 281 updates in 12 projects, no error | 121 | **281** |
+| 12 projects | 105 | in each of 12 projects |
+| 1,377 packages, 7 of the updates, no difference | 123 | for 7 of these updates |
+| The way back where there is one: 3 times it found neither a way nor a reason | 125 | and 3 times it found neither |
+| It does not judge | 136 | Whether a feature is good or bad |
+
+## fontgraft: version 595b155
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| The four fonts in the picture docs/pictures/line-en.png | 6 | the icon from Nerd Fonts, the letters from Fira Code, the joined signs from JetBrains Mono, the Arabic word from Plex Sans Arabic |
+| One cell for each Arabic letter, the letters join | 15 | Every letter fills one cell, and the letters still join |
+| It reads the licence before the download | 16 | you learn it before the download, not after |
+| The same font from the recipe, with the original fonts beside it | 35 | Put the original fonts beside the `RECIPE.json` of a download, and it makes the same fonts, byte for byte |
+
+## The language in the links
+
+| Tool | How |
+| --- | --- |
+| Sofameter, Zumala, Fontgraft, tfblink | ?lang=ar or ?lang=en |
+| SlowColumn, Grepback | /ar/ |
+| Saudi VAT number check | no address for a language: it follows the browser, and a button changes it. The page says so |
+| NoMangle, cargo-creep | GitHub pages, in English |
