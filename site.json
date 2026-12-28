@@ -3,11 +3,11 @@
   "updated": "2026-12-28",
 
   "reach": [
-    { "on": true,  "kind": "github",   "href": "https://github.com/Mabdelbaky1-lab", "shown": "github.com/Mabdelbaky1-lab", "en": "My profile on GitHub", "ar": "صفحتي على GitHub" },
-    { "on": false, "kind": "email",    "href": "", "shown": "", "en": "Write me an e-mail", "ar": "راسلني بالبريد" },
-    { "on": false, "kind": "whatsapp", "href": "", "shown": "", "en": "WhatsApp", "ar": "واتساب" },
-    { "on": false, "kind": "linkedin", "href": "", "shown": "", "en": "LinkedIn", "ar": "LinkedIn" },
-    { "on": false, "kind": "cv",       "href": "", "shown": "", "en": "My CV as a PDF", "ar": "سيرتي الذاتية PDF" }
+    { "on": false, "kind": "linkedin", "href": "", "shown": "", "en": "LinkedIn", "ar": "LinkedIn", "short": { "en": "LinkedIn", "ar": "LinkedIn" } },
+    { "on": false, "kind": "email", "user": "", "host": "", "en": "Write me an e-mail", "ar": "راسلني بالبريد", "short": { "en": "E-mail", "ar": "البريد" } },
+    { "on": false, "kind": "whatsapp", "href": "", "shown": "", "en": "WhatsApp", "ar": "واتساب", "short": { "en": "WhatsApp", "ar": "واتساب" } },
+    { "on": false, "kind": "cv", "href": { "en": "files/cv-en.pdf", "ar": "files/cv-ar.pdf" }, "shown": "", "en": "My CV as a PDF", "ar": "سيرتي الذاتية PDF" },
+    { "on": true, "kind": "github", "href": "https://github.com/Mabdelbaky1-lab", "shown": "github.com/Mabdelbaky1-lab", "en": "My profile on GitHub", "ar": "صفحتي على GitHub" }
   ],
 
   "page": {
@@ -15,6 +15,7 @@
       "name": "Mohamed Abdelbaky",
       "role": "Computer engineer in Riyadh",
       "intro": "I find out what a system has to do, write the requirements and build a working version. In Arabic and English.",
+      "facts": ["3 years of experience since 2023", "B.Sc. in Computer Engineering, 2025", "Python, SQL and Oracle APEX (certified)"],
       "question": "What is [in your way] today?",
       "hint": "Tap a sentence you have heard before. Behind it is an answer you can open and try.",
       "developers": "And if you write software",
@@ -23,7 +24,7 @@
       "other": "العربية", "other_href": "ar/",
       "skip": "Go to the answers", "to_me": "About me", "to_reach": "Reach me",
       "answers": "The answers",
-      "behind": "The real question", "tested": "Tested", "left_out": "Left out on purpose",
+      "behind": "The real question", "tested": "Tested", "left_out": "Left out on purpose", "open": "Still open",
       "try": "Try {name}", "code": "Code and tests", "back": "All sentences",
       "share_line": "Nine everyday problems, nine free tools to try",
 
@@ -32,11 +33,14 @@
       "case": [
         ["0", "official explanations found. A public sheet says that the tenth digit is a check digit. It does not say how to calculate it."],
         ["202", "numbers collected that companies had published, each with its source."],
-        ["12", "of them are enough to find the rule. It then gives the right tenth digit for 188 of the other 188."],
-        ["2", "did not fit. One was a typing mistake in a company’s own document: the Arabic version shows the right number too. The other is still open, and the list says so."],
+        "sum",
+        ["12", "of them are enough to find the rule. It then gives the right tenth digit for 188 others."],
+        ["2", "do not fit it. One was a typing mistake in a company’s own document: the Arabic version shows the right number too. The other is still open, and the list says so."],
         ["3", "answers, not two: looks right, look again, can’t tell. Whether a number is registered, only the tax authority knows."],
-        ["1", "command finds the rule again and repeats every test. You do not have to take my word for it."]
+        ["1", "command finds the rule again and repeats the four tests. You do not have to take my word for it."]
       ],
+      "sum": { "title": "The rule, on both numbers", "say": "Multiply each digit by the weight above it and add everything up. The total has to be a multiple of 11.", "weights": "Weights", "right": "On the invoice", "wrong": "Typed", "right_end": "693 = 63 × 11. It fits.", "wrong_end": "698 = 63 × 11 + 5. Look again." },
+      "case_wrong": "It does not always go right at once. Before the first release of NoMangle, 12 steps were tried by hand in the real Excel. 11 were right. In one, a question was hard to find, so it got a button of its own.",
       "case_end": "And in the end it says what it cannot do. You will find that in the README of every tool here.",
 
       "about_title": "Your questions about me",
@@ -44,18 +48,20 @@
         ["What have you done so far?", "3 years of experience since 2023: client-facing technical roles at IT companies in Saudi Arabia, internships and freelance projects. Requirements, integration scoping, demos and support."],
         ["What did you study?", "Computer Engineering (B.Sc.), Istanbul Okan University, 2025. My graduation project recognises traffic signs in fog, rain and low light, with Python and OpenCV."],
         ["Which certificates do you have?", ["Google Data Analytics", "Microsoft Python Development", "Oracle APEX Developer Professional (2025)", "Atlassian Agile Project Management", "Aha! Product Management", "Operations Management, Jack Welch Management Institute"]],
-        ["What do you work with?", "Python and SQL. The tools on this page are built with Rust, TypeScript, JavaScript and Python."],
+        ["What do you work with?", "Python, SQL and Oracle APEX (certified). The tools on this page are built with Rust, TypeScript, JavaScript and Python."],
         ["How were these tools made?", "I decide what a tool needs, test it and improve it until it works. AI tools helped in the process."],
         ["Who uses them?", "They are new, all from December 2026, so I have no customers to name. I have tests that you can repeat."]
       ],
 
       "reach_title": "So, what is [in your way]?",
       "reach_text": "Tell me in one sentence. That is enough to begin.",
+      "reach_cv": "Did you come from my CV? Then use the address on it. The code of every tool is on my GitHub profile.",
       "foot": "This page loads nothing from other servers, stores nothing and counts nobody.",
+      "foot_vat": "The VAT number shown here was published by its owner. The check is not official and not connected to ZATCA, the tax authority.",
       "fonts": "Fonts: Alyamama and Readex Pro, under the {ofl}.", "ofl": "SIL Open Font License",
 
-      "vat_said": "On the invoice", "vat_typed": "Typed into the system", "vat_right": "Correct the digit", "vat_wrong": "Make a mistake", "vat_hint": "Press the button, or type a number of your own. It stays in your browser.",
-      "vat_words": { "matches": "Looks right. The check digit matches.", "check_digit": "Look again. There is a mistake in the first ten digits.", "length": "Digits so far: {n}. A VAT number has 15.", "start_end": "Look again. A Saudi VAT number starts and ends with 3.", "zero": "Can’t tell. No real number with 0 as its tenth digit was found.", "sample": "This is a sample number from technical documents." },
+      "vat_said": "On the invoice", "vat_typed": "Typed into the system", "vat_right": "Correct the digit", "vat_wrong": "Make a mistake", "vat_hint": "Press the button, or type a number of your own. It stays in your browser.", "vat_blind": "What it does not see: digits 11 to 14, because the check digit does not cover them, and two swaps, the 3rd digit with the 8th and the 7th with the 10th.",
+      "vat_words": { "matches": "Looks right. The check digit matches.", "check_digit": "Look again. There seems to be a mistake in the first ten digits.", "length": "Digits so far: {n}. A VAT number has 15.", "start_end": "Look again. A Saudi VAT number starts and ends with 3.", "zero": "Can’t tell. No real number with 0 as its tenth digit was found.", "sample": "This is a sample number from technical documents." },
       "csv": { "in": "In the file", "excel": "Excel alone", "ours": "NoMangle", "rows": ["Code", "Barcode", "Price"], "note": "The price goes from 13.50 to 14, nothing else. The Excel column is calculated from Microsoft’s own pages." },
       "creep": { "one": "opener 0.8.5 → 0.9.0", "many": "26 new packages", "alt": "One orange square: the package opener goes from 0.8.5 to 0.9.0. Behind it 26 squares: the new packages that came along.", "note": "A real update of the public project mdBook: one package got a new version." }
     },
@@ -63,6 +69,8 @@
       "name": "Mohamed Abdelbaky",
       "role": "مهندس حاسب في الرياض",
       "intro": "أعرف أولًا ما المطلوب من النظام، ثم أكتب المتطلبات، ثم أبني نسخة تعمل. بالعربية والإنجليزية.",
+      "own_name": "",
+      "facts": ["خبرة 3 سنوات منذ 2023", "بكالوريوس هندسة الحاسب، 2025", "Python وSQL وOracle APEX (بشهادة)"],
       "question": "ما الذي [يعطّلك] اليوم؟",
       "hint": "اضغط جملة سمعتها من قبل، وستجد وراءها جوابًا تفتحه وتجرّبه.",
       "developers": "وإن كنت تكتب البرامج",
@@ -71,20 +79,23 @@
       "other": "English", "other_href": "../",
       "skip": "انتقل إلى الأجوبة", "to_me": "المزيد عنّي", "to_reach": "تواصل معي",
       "answers": "الأجوبة",
-      "behind": "السؤال الحقيقي", "tested": "ما اختُبر", "left_out": "ما تُرك عن قصد",
+      "behind": "السؤال الحقيقي", "tested": "ما اختُبر", "left_out": "ما تُرك عن قصد", "open": "ما لم يتم بعد",
       "try": "جرّب {name}", "code": "الكود والاختبارات", "back": "كل الجمل",
       "share_line": "تسع مشكلات يومية، وتسع أدوات مجانية تجرّبها",
 
       "case_title": "ماذا يحدث بين الجملة والأداة",
       "case_intro": "خذ هذه الجملة مثلًا: «أحدهم أخطأ في خانة من الرقم الضريبي».",
       "case": [
-        ["0", "لا شرح رسمي لطريقة الحساب. تقول ورقة منشورة إن الخانة العاشرة رقم تحقق، ولا تقول كيف يُحسب."],
+        ["0", "شروح رسمية وجدتها لطريقة الحساب. تقول ورقة منشورة إن الخانة العاشرة رقم تحقق، ولا تقول كيف يُحسب."],
         ["202", "رقم ضريبي جُمعت مما نشرته الشركات نفسها، ومع كل رقم مصدره."],
-        ["12", "رقمًا منها تكفي لمعرفة طريقة الحساب. وبعدها تعطي الطريقة الخانة العاشرة الصحيحة لكل الأرقام الباقية، وعددها 188."],
-        ["2", "رقمان لم تنطبق عليهما الطريقة. أحدهما خطأ كتابة في مستند الشركة نفسها، والرقم الصحيح مذكور في نسخته العربية. والآخر لم يُحسم بعد، والقائمة تقول ذلك."],
+        "sum",
+        ["12", "رقمًا منها تكفي لمعرفة طريقة الحساب. وبعدها تعطي الطريقة الخانة العاشرة الصحيحة في 188 رقمًا آخر."],
+        ["2", "لم تنطبق عليهما الطريقة. أحدهما خطأ كتابة في مستند الشركة نفسها، والرقم الصحيح مذكور في نسخته العربية. والآخر لم يُحسم بعد، والقائمة تقول ذلك."],
         ["3", "أجوبة لا جوابان: يبدو صحيحًا، يحتاج إلى مراجعة، لا يمكن الجزم. أما هل الرقم مسجّل، فلا تعرفه إلا الهيئة."],
-        ["1", "أمر واحد يستنتج الطريقة من جديد ويعيد كل الاختبارات. فلا حاجة إلى أن تصدّقني."]
+        ["1", "أمر يستنتج الطريقة من جديد ويعيد الاختبارات الأربعة. فلا حاجة إلى أن تصدّقني."]
       ],
+      "sum": { "title": "طريقة الحساب على الرقمين", "say": "اضرب كل خانة في الوزن الذي فوقها، ثم اجمع النواتج. يجب أن يكون المجموع من مضاعفات 11.", "weights": "الأوزان", "right": "في الفاتورة", "wrong": "ما كُتب", "right_end": "<bdi dir=\"ltr\">693 = 63 × 11</bdi>، الرقم منطبق.", "wrong_end": "<bdi dir=\"ltr\">698 = 63 × 11 + 5</bdi>، راجع الرقم." },
+      "case_wrong": "ولا يصحّ كل شيء من أول مرة. قبل أول إصدار من NoMangle جُرّبت 12 خطوة يدويًا في إكسل نفسه، فنجحت 11 منها. وفي خطوة واحدة كان السؤال صعب الملاحظة، فصار له زر خاص به.",
       "case_end": "وفي النهاية تذكر الأداة ما لا تستطيع فعله. ستجد ذلك في صفحة README لكل أداة هنا.",
 
       "about_title": "أسئلتك عني",
@@ -92,18 +103,20 @@
         ["ماذا عملت حتى الآن؟", "خبرة 3 سنوات منذ 2023: أعمال تقنية مع العملاء مباشرة في شركات تقنية معلومات في السعودية، وتدريب، ومشاريع حرة. جمع المتطلبات، وتحديد نطاق الربط بين الأنظمة، والعروض التوضيحية، والدعم."],
         ["ماذا درست؟", "بكالوريوس هندسة الحاسب من جامعة إسطنبول أوكان، 2025. ومشروع تخرجي يتعرّف على إشارات المرور في الضباب والمطر والإضاءة الضعيفة، باستخدام Python وOpenCV."],
         ["ما شهاداتك المهنية؟", ["Google Data Analytics", "Microsoft Python Development", "Oracle APEX Developer Professional (2025)", "Atlassian Agile Project Management", "Aha! Product Management", "Operations Management, Jack Welch Management Institute"]],
-        ["بماذا تعمل؟", "بلغتي Python وSQL. أما أدوات هذه الصفحة فمبنية بلغات Rust وTypeScript وJavaScript وPython."],
+        ["بماذا تعمل؟", "أعمل بلغتي Python وSQL وبمنصة Oracle APEX (بشهادة). أما أدوات هذه الصفحة فمبنية بلغات Rust وTypeScript وJavaScript وPython."],
         ["كيف صُنعت هذه الأدوات؟", "أقرّر ما تحتاج إليه الأداة، وأختبرها، وأحسّنها حتى تعمل. وساعدت أدوات الذكاء الاصطناعي في العمل."],
         ["من يستخدمها؟", "هي جديدة، كلها من ديسمبر 2026، فليس عندي عملاء أذكرهم. عندي اختبارات تستطيع إعادتها بنفسك."]
       ],
 
       "reach_title": "وأنت، ما الذي [يعطّلك]؟",
       "reach_text": "قلها لي في جملة واحدة، وهذا يكفي للبداية.",
+      "reach_cv": "وصلت من سيرتي الذاتية؟ راسلني على العنوان المكتوب فيها. أما كود كل الأدوات فتجده في صفحتي على GitHub.",
       "foot": "لا تحمّل هذه الصفحة شيئًا من خوادم أخرى، ولا تحفظ شيئًا، ولا تحصي زوّارها.",
+      "foot_vat": "الرقم الضريبي المعروض هنا نشره صاحبه بنفسه. والفحص ليس رسميًا، ولا صلة له بهيئة الزكاة والضريبة والجمارك.",
       "fonts": "الخطوط: Alyamama وReadex Pro، برخصة {ofl}.", "ofl": "SIL Open Font License",
 
-      "vat_said": "في الفاتورة", "vat_typed": "ما كُتب في النظام", "vat_right": "صحّح الخانة", "vat_wrong": "أخطئ في خانة", "vat_hint": "اضغط الزر، أو اكتب رقمًا من عندك. يبقى الرقم في متصفحك.",
-      "vat_words": { "matches": "يبدو صحيحًا. رقم التحقق مطابق.", "check_digit": "يحتاج إلى مراجعة. في الخانات العشر الأولى من اليسار خطأ.", "length": "عدد الخانات حتى الآن: {n}. الرقم الضريبي من 15 خانة.", "start_end": "يحتاج إلى مراجعة. يبدأ الرقم الضريبي السعودي بالرقم 3 وينتهي به.", "zero": "لا يمكن الجزم. لم يُعثر على رقم حقيقي خانته العاشرة صفر.", "sample": "هذا رقم تجريبي من مستندات فنية." },
+      "vat_said": "في الفاتورة", "vat_typed": "ما كُتب في النظام", "vat_right": "صحّح الخانة", "vat_wrong": "أخطئ في خانة", "vat_hint": "اضغط الزر، أو اكتب رقمًا من عندك. يبقى الرقم في متصفحك.", "vat_blind": "ما لا يكشفه الفحص: الخانات من 11 إلى 14، لأن رقم التحقق لا يشملها، وتبديلان: الخانة الثالثة مع الثامنة، والسابعة مع العاشرة.",
+      "vat_words": { "matches": "يبدو صحيحًا. رقم التحقق مطابق.", "check_digit": "يحتاج إلى مراجعة. يبدو أن في الخانات العشر الأولى من اليسار خطأً.", "length": "عدد الخانات حتى الآن: {n}. الرقم الضريبي من 15 خانة.", "start_end": "يحتاج إلى مراجعة. يبدأ الرقم الضريبي السعودي بالرقم 3 وينتهي به.", "zero": "لا يمكن الجزم. لم يُعثر على رقم حقيقي خانته العاشرة صفر.", "sample": "هذا رقم تجريبي من مستندات فنية." },
       "csv": { "in": "في الملف", "excel": "إكسل وحده", "ours": "NoMangle", "rows": ["الرمز", "الباركود", "السعر"], "note": "تغيّر السعر من 13.50 إلى 14، ولا شيء غيره. وعمود إكسل محسوب وفق ما تكتبه مايكروسوفت نفسها." },
       "creep": { "one": "opener 0.8.5 → 0.9.0", "many": "26 حزمة جديدة", "alt": "مربع برتقالي واحد: الحزمة opener انتقلت من 0.8.5 إلى 0.9.0. ووراءه 26 مربعًا: الحزم الجديدة التي دخلت معها.", "note": "تحديث حقيقي في المشروع العام mdBook: حزمة واحدة أخذت إصدارًا جديدًا." }
     }
@@ -116,19 +129,23 @@
       "code": "https://github.com/Mabdelbaky1-lab/slowcolumn",
       "en": {
         "sentence": "Every change in our Excel file [takes a minute].",
-        "answer": "It is one column. This page finds it, says why it is slow, and what to write instead.",
+        "answer": "In this sample it is one column. The page finds it, says why it is slow, and what to write instead.",
+        "print": "It finds the column that makes the file slow, says why, and what to write instead.",
         "alt": "The answer for a sample file: your formulas make you wait, the slowest is column B on the sheet Report. Column B is drawn very wide, with 71 percent.",
         "behind": "Is it the file at all? Of 49 questions from people with a slow workbook, about 4 in 10 had another reason. Then the page says so.",
         "tested": "The time per cell, in the real Excel on one Mac. The first guess had been wrong in 5 of 6 test files. Measuring repaired it.",
-        "left_out": "Any formula that might change a result. If it is not surely the same, none is offered."
+        "left_out": "Any formula that might change a result. If it is not surely the same, none is offered.",
+        "open": "The time in Excel for Windows. It is not measured yet."
       },
       "ar": {
         "sentence": "كل تعديل في ملف الإكسل [يأخذ دقيقة].",
-        "answer": "السبب عمود واحد. هذه الصفحة تجده، وتقول لماذا هو بطيء، وماذا تكتب بدلًا منه.",
+        "answer": "في هذا المثال السبب عمود واحد. تجده الصفحة، وتقول لماذا هو بطيء، وماذا تكتب بدلًا منه.",
+        "print": "تجد العمود الذي يبطئ الملف، وتقول لماذا، وماذا تكتب بدلًا منه.",
         "alt": "نتيجة ملف المثال: المعادلات هي سبب الانتظار، والأبطأ هو العمود B في ورقة التقرير. والعمود B مرسوم عريضًا جدًا وعليه 71 بالمئة.",
         "behind": "هل السبب في الملف أصلًا؟ من بين 49 سؤالًا لأصحاب ملفات بطيئة، كان السبب في نحو 4 من كل 10 شيئًا آخر. وعندها تقول الصفحة ذلك.",
         "tested": "وقت حساب الخلية الواحدة، في إكسل نفسه على جهاز ماك واحد. وكان التقدير الأول خاطئًا في 5 من 6 ملفات اختبار، فصحّحه القياس.",
-        "left_out": "أي معادلة قد تغيّر النتيجة. فإن لم تكن النتيجة نفسها بالتأكيد، لا تقترح الصفحة شيئًا."
+        "left_out": "أي معادلة قد تغيّر النتيجة. فإن لم تكن النتيجة نفسها بالتأكيد، لا تقترح الصفحة شيئًا.",
+        "open": "قياس الوقت في إكسل على ويندوز."
       }
     },
     {
@@ -138,6 +155,7 @@
       "en": {
         "sentence": "Will the sofa [get through the door]?",
         "answer": "In this sample home it does, with 8 cm to spare. Type your own sizes and watch it travel.",
+        "print": "It carries the sofa from your front door to its room and says how many centimetres are left.",
         "alt": "A small home seen from above in 3D. A sofa is carried through the gate, a yellow tape lies along the wall, and a sign says: 8 cm to spare.",
         "behind": "Not only “does it fit the room?” but “does it get there?”, through every door on the way.",
         "tested": "1,000 random changes to a plan: no size that was typed ever moved by itself.",
@@ -146,6 +164,7 @@
       "ar": {
         "sentence": "هل [تمر الكنبة من الباب]؟",
         "answer": "في هذا البيت التجريبي نعم، ويبقى 8 سم. اكتب مقاساتك وشاهدها وهي تُنقل.",
+        "print": "تنقل الكنبة من باب بيتك إلى غرفتها، وتقول كم سنتيمترًا يبقى.",
         "alt": "بيت صغير بالأبعاد الثلاثية من الأعلى. كنبة تُنقل عبر باب البيت، وشريط قياس أصفر على طول الجدار، ولافتة تقول: يبقى 8 سم.",
         "behind": "ليس «هل تتسع لها الغرفة؟» فقط، بل «هل تصل إليها؟» عبر كل باب في الطريق.",
         "tested": "1,000 تغيير عشوائي في المخطط: لم يتحرّك أي مقاس مكتوب من تلقاء نفسه.",
@@ -161,16 +180,18 @@
         "answer": "Edit the list in Excel as always. Only what you changed goes into the file.",
         "try": "Get NoMangle for Windows",
         "behind": "Who changed the file? Not the person. With its usual settings, Excel changes a CSV the moment it opens it.",
-        "tested": "One new price in a list of 31 lines: with NoMangle 1 line is different, with Excel alone all 31.",
-        "left_out": "Guessing. When Excel has made a date out of 14-5, the program asks what you meant."
+        "tested": "One new price in a list of 31 lines: with NoMangle 1 line is different. With Excel alone it is all 31, by calculation.",
+        "left_out": "Guessing. When Excel has made a date out of 14-5, the program asks what you meant.",
+        "open": "A signature on the program. Windows may warn you at the first start."
       },
       "ar": {
         "sentence": "إكسل [حذف الأصفار] من رموز منتجاتنا.",
         "answer": "عدّل القائمة في إكسل كعادتك، ولن يدخل إلى الملف إلا ما غيّرته أنت.",
         "try": "نزّل NoMangle لويندوز",
         "behind": "من غيّر الملف؟ ليس الموظف. فإكسل بإعداداته المعتادة يغيّر ملف CSV بمجرد فتحه.",
-        "tested": "سعر جديد واحد في قائمة من 31 سطرًا: مع NoMangle يختلف سطر واحد، ومع إكسل وحده تختلف الأسطر كلها.",
-        "left_out": "التخمين. إذا حوّل إكسل <bdi dir=\"ltr\">14-5</bdi> إلى تاريخ، سألك البرنامج ماذا قصدت."
+        "tested": "سعر جديد واحد في قائمة من 31 سطرًا: مع NoMangle يختلف سطر واحد. ومع إكسل وحده تختلف الأسطر الـ31 كلها، بحسب الحساب لا القياس.",
+        "left_out": "التخمين. إذا حوّل إكسل <bdi dir=\"ltr\">14-5</bdi> إلى تاريخ، سألك البرنامج ماذا قصدت.",
+        "open": "التوقيع الرقمي للبرنامج. قد يحذّرك ويندوز عند أول تشغيل."
       }
     },
     {
@@ -180,6 +201,8 @@
       "en": {
         "sentence": "Somebody [mistyped a digit] in a VAT number.",
         "answer": "The tenth digit gives it away, before the invoice goes out. Try it right here.",
+        "print": "The tenth digit gives it away, before the invoice goes out. For one number or a whole list.",
+        "note": "The page opens in the language of your browser. A button at the top changes it.",
         "try": "Check a whole list",
         "behind": "Can a number show its own mistake? The tenth digit is calculated from the nine before it, so it can.",
         "tested": "16,200 wrong digits, one at a time, from the second to the tenth: all 16,200 were noticed.",
@@ -188,6 +211,8 @@
       "ar": {
         "sentence": "أحدهم [أخطأ في خانة] من الرقم الضريبي.",
         "answer": "الخانة العاشرة تكشف الخطأ قبل أن تخرج الفاتورة. جرّب هنا مباشرة.",
+        "print": "الخانة العاشرة تكشف الخطأ قبل أن تخرج الفاتورة، لرقم واحد أو لقائمة كاملة.",
+        "note": "تفتح الصفحة بلغة متصفحك، وفي أعلاها زر لتغيير اللغة.",
         "try": "افحص قائمة كاملة",
         "behind": "هل يكشف الرقم خطأه بنفسه؟ نعم، لأن خانته العاشرة من اليسار تُحسب من التسع التي قبلها.",
         "tested": "16,200 خطأ، خانة واحدة في كل مرة، من الثانية إلى العاشرة: كُشفت كلها.",
@@ -201,18 +226,22 @@
       "en": {
         "sentence": "Everyone’s email signature [looks different].",
         "answer": "Paste the staff list once. Everyone gets a signature, a staff card and a greeting that match.",
+        "print": "Paste one staff list: a signature, a staff card and a greeting for everyone, all in one style.",
         "alt": "Above, a greeting, a staff card and a signature for one invented employee. Below, the list they come from: a phone number with a digit missing is circled in red.",
         "behind": "Is the list right? A missing digit or a missing Arabic name is circled and fixed once, in one place.",
-        "tested": "Every line of Arabic is compared with what the browser itself writes. Take the letters apart, and the test has to fail.",
-        "left_out": "A server. There is none that could receive the names and numbers of your staff."
+        "tested": "The whole way, from the pasted list to the last picture, passed in Chrome, Edge, Firefox and Safari on 27 December 2026.",
+        "left_out": "A server. There is none that could receive the names and numbers of your staff.",
+        "open": "Nobody has looked at a signature in a real mail program yet."
       },
       "ar": {
         "sentence": "توقيع البريد [يختلف] من موظف إلى آخر.",
         "answer": "الصق قائمة الموظفين مرة واحدة، فيحصل كل موظف على توقيع وبطاقة وتهنئة بشكل موحّد.",
+        "print": "قائمة موظفين واحدة، ولكل موظف توقيع وبطاقة وتهنئة بشكل موحّد.",
         "alt": "في الأعلى تهنئة وبطاقة وتوقيع لموظفة من الخيال. وفي الأسفل القائمة التي جاءت منها، وفيها رقم جوال ناقص خانة محاط بدائرة حمراء.",
         "behind": "هل القائمة نفسها صحيحة؟ الخانة الناقصة والاسم بلا مقابل عربي يظهران بدائرة حمراء، ويُصحّحان مرة واحدة.",
-        "tested": "كل سطر عربي يُقارن بما يكتبه المتصفح نفسه. وإذا فُكّت الحروف عمدًا، فلا بد أن يفشل الاختبار.",
-        "left_out": "الخادم. لا يوجد خادم يستقبل أسماء موظفيك وأرقامهم."
+        "tested": "الطريق كله، من لصق القائمة إلى آخر صورة، نجح في Chrome وEdge وFirefox وSafari في 27 ديسمبر 2026.",
+        "left_out": "الخادم. لا يوجد خادم يستقبل أسماء موظفيك وأرقامهم.",
+        "open": "لم يفتح أحد بعدُ توقيعًا منها في برنامج بريد حقيقي."
       }
     },
     {
@@ -222,6 +251,7 @@
       "en": {
         "sentence": "Nobody knows what the AWS update [will break].",
         "answer": "Drop your Terraform folder on the page. It names the lines that break, and what to write instead.",
+        "print": "It reads your Terraform folder and names the lines that break, and what to write instead.",
         "alt": "Each line is a file on its way to the new version. Three red lines hang down: these files break. Beside them stands the new name.",
         "behind": "Can we know before the update? The official check needs the new version downloaded first.",
         "tested": "134 places named in 84 old public projects before the update. After it, the official check refused the same 134.",
@@ -230,6 +260,7 @@
       "ar": {
         "sentence": "لا أحد يعرف ما الذي [سيتعطّل] بعد تحديث AWS.",
         "answer": "اسحب مجلد Terraform إلى الصفحة، فتذكر لك الأسطر التي ستتعطّل وما تكتبه بدلًا منها.",
+        "print": "تقرأ مجلد Terraform، وتذكر الأسطر التي ستتعطّل وما تكتبه بدلًا منها.",
         "alt": "كل خط ملف في طريقه إلى الإصدار الجديد. ثلاثة خطوط حمراء تتدلّى: هذه الملفات ستتعطّل، وبجانبها الاسم الجديد.",
         "behind": "هل نعرف قبل التحديث؟ الفحص الرسمي يحتاج إلى تنزيل الإصدار الجديد أولًا.",
         "tested": "134 موضعًا في 84 مشروعًا عامًا قديمًا حُدّدت قبل التحديث. وبعده رفض الفحص الرسمي المواضع الـ134 نفسها.",
@@ -245,7 +276,7 @@
         "answer": "Type the word and see its whole life: when it came, how often it was used, when it left.",
         "alt": "The word Boston in a public project, drawn as a shape over the years: thin in 2010, wider every year up to 526 uses, cut off flat on 3 May 2026.",
         "behind": "How do you look for something that is gone? A search in today’s files cannot find it.",
-        "tested": "The history of git itself, 24,652 changes: 1.3 seconds for the first question, 0.02 for every later one.",
+        "tested": "A second program compared millions of its numbers with git: none was different. In git’s own history, 24,652 changes, the first question takes 1.3 seconds, every later one 0.02.",
         "left_out": "Blame. It says what happened. Names appear only when you ask about one change."
       },
       "ar": {
@@ -253,7 +284,7 @@
         "answer": "اكتب الكلمة وشاهد سيرتها كلها: متى ظهرت، وكم مرة وردت، ومتى اختفت.",
         "alt": "الكلمة Boston في مشروع عام مرسومة شكلًا عبر السنين: رفيعة في 2010، وتتسع كل سنة حتى 526 مرة، ثم تنقطع دفعة واحدة في 3 مايو 2026.",
         "behind": "كيف تبحث عن شيء لم يعد موجودًا؟ البحث في ملفات اليوم لا يجده.",
-        "tested": "سجل git نفسه، 24,652 تغييرًا: السؤال الأول في 1.3 ثانية، وكل سؤال بعده في 0.02 ثانية.",
+        "tested": "قارن برنامج ثانٍ ملايين من أرقامه بما يقوله git، فلم يختلف أي رقم. وفي سجل git نفسه، وفيه 24,652 تغييرًا، يأخذ السؤال الأول 1.3 ثانية، وكل سؤال بعده 0.02.",
         "left_out": "اللوم. يقول ما حدث، ولا يذكر الأسماء إلا حين تسأل عن تغيير بعينه."
       }
     },
@@ -263,18 +294,20 @@
       "code": "https://github.com/Mabdelbaky1-lab/cargo-creep/tree/main/tests",
       "en": {
         "sentence": "One small update, and [26 new packages] came along.",
-        "answer": "For Rust projects: it names the one package that let them in, and the way back.",
+        "answer": "For Rust projects: it names the one package that let them in, and the way back where there is one.",
+        "print": "For Rust: which package let them in, and the way back where there is one.",
         "try": "See cargo-creep",
         "behind": "Who let them in? The usual update command shows new versions, not what they switched on or brought with them.",
-        "tested": "281 real updates in 12 public projects, without an error. The features of 1,377 packages compared with real builds: no difference.",
+        "tested": "281 real updates in 12 public projects, without an error. For 7 of them, the features of 1,377 packages were compared with real builds: no difference.",
         "left_out": "A verdict. It does not say whether a package is good or bad, only that you hear of it before you merge."
       },
       "ar": {
         "sentence": "تحديث صغير واحد [أدخل 26 حزمة] جديدة.",
-        "answer": "لمشاريع Rust: يسمّي الحزمة التي أدخلت البقية، ويذكر لك طريق العودة.",
+        "answer": "لمشاريع Rust: يسمّي الحزمة التي أدخلت البقية، ويذكر طريق العودة إن وُجد.",
+        "print": "لمشاريع Rust: أي حزمة أدخلتها، وطريق العودة إن وُجد.",
         "try": "اطّلع على cargo-creep",
         "behind": "من أدخلها؟ أمر التحديث المعتاد يعرض الإصدارات الجديدة، لا ما فعّلته ولا ما جلبته معها.",
-        "tested": "281 تحديثًا حقيقيًا في 12 مشروعًا عامًا، بلا أي خطأ. وقورنت خصائص 1,377 حزمة بعمليات بناء حقيقية، بلا أي فرق.",
+        "tested": "281 تحديثًا حقيقيًا في 12 مشروعًا عامًا، بلا أي خطأ. وفي 7 منها قورنت خصائص 1,377 حزمة بعمليات بناء حقيقية، بلا أي فرق.",
         "left_out": "الحكم. لا يقول إن الحزمة جيدة أو سيئة، بل يخبرك بها قبل أن تدمج التحديث."
       }
     },
@@ -285,17 +318,19 @@
       "en": {
         "sentence": "Arabic in my code [falls out of line].",
         "answer": "Mix your own coding font. Each Arabic letter fills one cell, and the letters still join.",
-        "alt": "One line of code in the finished font, on a grid of cells. The icon, the letters, the joined signs and the Arabic word each come from another font.",
+        "alt": "One line of code in the finished font, on a grid of cells. A line under each part has its own colour: the icon, the letters, the joined signs and the Arabic word each come from another font.",
+        "caption": "The icon is from Nerd Fonts, the letters from Fira Code, the joined signs from JetBrains Mono, the Arabic from Plex Sans Arabic.",
         "behind": "Why one font for everything? Letters, icons, joined signs and Arabic can each come from the font that does it best.",
-        "tested": "The recipe in the download makes the same font again, byte for byte.",
+        "tested": "Put the original fonts beside the recipe in the download, and it makes the same font again, byte for byte.",
         "left_out": "Fonts that forbid changes. It reads the licence and tells you before the download, not after."
       },
       "ar": {
         "sentence": "العربية في الكود [تخرج عن الأعمدة].",
         "answer": "اصنع خط البرمجة الخاص بك. كل حرف عربي في خانة واحدة، وتبقى الحروف متصلة.",
-        "alt": "سطر من الكود بالخط الناتج على شبكة من الخانات. الأيقونة والحروف والرموز الموصولة والكلمة العربية، كل منها من خط آخر.",
+        "alt": "سطر من الكود بالخط الناتج على شبكة من الخانات. تحت كل جزء خط بلون مختلف: الأيقونة والحروف والرموز الموصولة والكلمة العربية، كل منها من خط آخر.",
+        "caption": "الأيقونة من Nerd Fonts، والحروف من Fira Code، والرموز الموصولة من JetBrains Mono، والعربية من Plex Sans Arabic.",
         "behind": "لماذا خط واحد لكل شيء؟ يمكن أن تأتي الحروف والأيقونات والرموز الموصولة والعربية من خطوط مختلفة، كل منها من الأنسب.",
-        "tested": "الوصفة المرفقة مع التنزيل تصنع الخط نفسه من جديد، دون أي اختلاف.",
+        "tested": "ضع الخطوط الأصلية بجانب الوصفة المرفقة مع التنزيل، فتصنع الخط نفسه من جديد دون أي اختلاف.",
         "left_out": "الخطوط التي تمنع رخصتها التعديل. تقرأ الأداة الرخصة وتخبرك قبل التنزيل لا بعده."
       }
     }

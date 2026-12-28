@@ -2,6 +2,13 @@
 'use strict'
 document.documentElement.classList.add('script')
 
+// An e-mail address stands in the page in two parts, so that simple programs that collect addresses do not find it.
+for (const a of document.querySelectorAll('a[data-user]')) {
+  const address = a.dataset.user + String.fromCharCode(64) + a.dataset.host, shown = a.parentElement.querySelector('.mail')
+  a.href = 'mailto:' + address
+  if (shown) { shown.textContent = address; shown.dir = 'ltr' }
+}
+
 // On a phone the answers for developers open when their sentence is tapped. A link to one of them opens it, too.
 {
   const special = [...document.querySelectorAll('article.special')]

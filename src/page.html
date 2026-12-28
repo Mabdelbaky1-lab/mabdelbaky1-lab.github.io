@@ -29,9 +29,12 @@
 <body>
 <a class="skip" href="#answers">{{skip}}</a>
 <header>
-<p class="who"><b><bdi lang="en">{{name}}</bdi></b> <span>{{role}}</span></p>
+<p class="who"><b>{{whole_name}}</b> <span>{{role}}</span></p>
 <a class="other" href="{{other_href}}" lang="{{other_lang}}" hreflang="{{other_lang}}">{{other}}</a>
-<p class="intro">{{intro}} <a href="#about">{{to_me}}</a> <a href="#reach">{{to_reach}}</a></p>
+<p class="intro">{{intro}}</p>
+<ul class="facts">{{facts}}</ul>
+<p class="ways"><a href="#about">{{to_me}}</a> {{direct}}</p>
+<p class="paper home"><bdi dir="ltr">{{bare_home}}</bdi></p>
 </header>
 <main>
 <h1>{{question_marked}}</h1>
@@ -54,6 +57,7 @@
 <p class="lead">{{case_intro}}</p>
 <ol>{{case_rows}}</ol>
 <p class="end">{{case_end}}</p>
+<p class="wrong">{{case_wrong}}</p>
 </section>
 <section class="about" id="about" aria-labelledby="about-title">
 <h2 id="about-title">{{about_title}}</h2>
@@ -61,12 +65,13 @@
 </section>
 <section class="reach" id="reach" aria-labelledby="reach-title">
 <h2 id="reach-title">{{reach_marked}}</h2>
-<p>{{reach_text}}</p>
+<p>{{reach_words}}</p>
 <ul>{{reach_rows}}</ul>
 </section>
 </main>
 <footer>
 <p>{{foot}}</p>
+<p>{{foot_vat}}</p>
 <p>{{fonts_line}}</p>
 </footer>
 </body>

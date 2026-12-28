@@ -28,13 +28,17 @@ h1 mark,.reach mark{display:inline-block;white-space:nowrap;color:var(--on);line
 
 header,main,footer{max-width:88rem;margin-inline:auto;padding-inline:var(--edge)}
 header{display:grid;grid-template-columns:1fr auto;gap:.15rem 1rem;padding-block:1.1rem 0;align-items:start}
-.who b{font:750 1.35rem/1.2 var(--voice);display:block}
+.who b{font:800 clamp(1.4rem,7.2vw,2rem)/1.15 var(--voice);letter-spacing:-.012em;display:block}
+.who b bdi+bdi{margin-inline-start:.3em}
 .who span{font-weight:450}
 .other{padding:.5rem 0;font-weight:450}
-.intro a{color:var(--ink);white-space:nowrap;display:inline-block;padding-block:.55rem;margin-block:-.3rem;margin-inline-end:.7rem}
+.facts{grid-column:1/-1;font-size:.92rem;font-weight:450;line-height:1.5}
+:lang(ar) .facts{line-height:1.65}
+.ways{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 1.5rem}
+.ways a{padding-block:.5rem;font-weight:450}
 .intro{grid-column:1/-1;color:var(--soft);max-width:36rem}
-h1{font:800 clamp(2.7rem,13.4vw,4.4rem)/1.02 var(--voice);letter-spacing:-.022em;margin-block:1.5rem 1rem;text-wrap:balance}
-:lang(ar) h1{line-height:1.32;letter-spacing:0;margin-block:.9rem .5rem;font-size:clamp(2.6rem,12.4vw,4.4rem)}
+h1{font:800 clamp(2.7rem,13.4vw,4.4rem)/1.02 var(--voice);letter-spacing:-.022em;margin-block:.9rem .8rem;text-wrap:balance}
+:lang(ar) h1{line-height:1.32;letter-spacing:0;margin-block:.4rem .3rem;font-size:clamp(2.6rem,12.4vw,4.4rem)}
 h2{font:800 clamp(1.9rem,4.6vw,3.4rem)/1.08 var(--voice);letter-spacing:-.015em;text-wrap:balance}
 :lang(ar) h2{line-height:1.4;letter-spacing:0}
 
@@ -75,7 +79,8 @@ figcaption{font-size:.9rem;color:var(--soft);margin-block-start:.55rem;line-heig
 .found{display:grid;gap:.85rem}
 dt{font-weight:600}
 .found dd{color:var(--soft)}
-.address{display:none}
+.address,.paper{display:none}
+.note{font-size:.9rem;color:var(--soft);margin-block:-.7rem 1.4rem}
 .back{margin-block-start:1.1rem}
 .back a{display:inline-block;padding-block:.5rem;color:var(--soft)}
 section>.group{padding-block:2.4rem 0}
@@ -114,6 +119,21 @@ html:not(.script) .needs-script{display:none}
 .case li{display:grid;grid-template-columns:clamp(5.2rem,21vw,15rem) 1fr;gap:1rem;align-items:baseline;padding-block:.7rem;border-block-start:1px solid var(--line)}
 .case b{font:800 clamp(2.5rem,8.4vw,5.4rem)/1 var(--voice);letter-spacing:-.03em;font-variant-numeric:lining-nums}
 .case li span{max-width:38em}
+.case li.table{display:block}
+.sum{max-width:44rem;background:var(--sheet);padding:1.1rem;margin-block:.3rem}
+.sum table{table-layout:fixed}
+.sum caption{text-align:start;padding-block-end:.7rem;color:var(--soft)}
+.sum caption b{font:600 1rem/1.4 var(--text);letter-spacing:0;color:var(--ink);display:block}
+.sum td{text-align:center;padding:.3rem 0;font-weight:500;font-size:clamp(.85rem,4.6cqw,1.35rem)}
+.sum td mark{color:var(--on);padding:.1em .3em}
+/* The digits of a number stand from left to right in Arabic too. */
+[dir=rtl] .sum table{direction:ltr}
+[dir=rtl] .sum caption{direction:rtl;text-align:right}
+.sum .end b{font:inherit;font-weight:600;letter-spacing:0;color:var(--ink)}
+.sum .weights td{color:var(--soft);font-size:clamp(.72rem,3.5cqw,1rem);font-weight:400;border-block-end:1px solid var(--line)}
+.sum .end td{text-align:start;font-size:.95rem;color:var(--soft);padding-block:0 .7rem;font-weight:400}
+[dir=rtl] .sum .end td{direction:rtl;text-align:right}
+.wrong{margin-block-start:.8rem;max-width:38em}
 .end{margin-block-start:1.4rem;font-weight:500;max-width:38em}
 .about dl{margin-block-start:1.4rem}
 .about dl div{padding-block:.9rem;border-block-start:1px solid var(--line)}
@@ -128,11 +148,14 @@ html:not(.script) .needs-script{display:none}
 footer{color:var(--soft);font-size:.9rem;padding-block:4rem 2rem}
 
 @media (min-width:62rem){
-  header{grid-template-columns:auto 1fr auto;gap:0 2.5rem;padding-block-start:1.6rem}
-  .intro{grid-column:2;grid-row:1;font-size:1rem}
-  .other{grid-column:3;grid-row:1}
-  h1{font-size:min(7.2vw,6.6rem);margin-block:2.2rem 1.8rem}
-  :lang(ar) h1{font-size:min(8.4vw,7.4rem);margin-block:1.2rem .8rem}
+  header{grid-template-columns:auto minmax(14rem,1fr) auto auto;gap:0 2.5rem;padding-block-start:1.6rem}
+  .who b{font-size:1.75rem}
+  .intro{grid-column:2;grid-row:1}
+  .ways{grid-column:2;grid-row:2}
+  .facts{grid-column:3;grid-row:1/span 2}
+  .other{grid-column:4;grid-row:1}
+  h1{font-size:min(7.2vw,6.6rem);margin-block:1.5rem 1.6rem}
+  :lang(ar) h1{font-size:min(8.4vw,7.4rem);margin-block:.5rem .6rem}
   .desk{display:grid;grid-template-columns:minmax(19rem,25rem) 1fr;gap:clamp(2.5rem,5vw,5.5rem);align-items:start}
   nav{position:sticky;inset-block-start:0;padding-block:1.4rem;max-height:100vh;overflow:auto}
   nav a{font-size:1.2rem;padding-block:.45rem .55rem}
@@ -162,8 +185,9 @@ footer{color:var(--soft);font-size:.9rem;padding-block:4rem 2rem}
   article{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(13rem,1fr);column-gap:2rem;align-content:start}
   article>*{grid-column:1/-1}
   article figure{grid-column:1}
-  .found{grid-column:2;grid-row:4/span 2;align-content:start;font-size:.95rem;gap:1rem}
+  .found{grid-column:2;grid-row:4/span 3;align-content:start;font-size:.95rem;gap:1rem}
   .go{grid-column:1;margin-block-end:0}
+  .note{grid-column:1;margin-block:.5rem 0}
 }
 @media (forced-colors:active){mark,.stop,.hurt bdi,.creep i,.verdict::before{forced-color-adjust:none}}
 
@@ -173,7 +197,8 @@ footer{color:var(--soft);font-size:.9rem;padding-block:4rem 2rem}
   :root{--ground:#fff;--sheet:#fff;--ink:#000;--soft:#333;--line:#bbb;color-scheme:light}
   body{font-size:7.9pt;line-height:1.36}
   :lang(ar){line-height:1.5}
-  nav,figure,.go,.back,.found,.skip,.other,.stop,footer,section>.group,.case .end,.reach h2,.reach p{display:none!important}
+  nav,figure,.wrong,.go,.back,.found,.skip,.other,.stop,footer,section>.group,.case .end,.reach h2,.reach p,.ways,.note,.sum,.table,.screen{display:none!important}
+  .paper{display:block!important}
   main{display:flex;flex-direction:column}
   main>*{order:3}
   main>.reach{order:1}
@@ -182,30 +207,35 @@ footer{color:var(--soft);font-size:.9rem;padding-block:4rem 2rem}
   header,main{max-width:none;padding:0}
   header{display:grid;grid-template-columns:auto 1fr;gap:0 8mm}
   .who b{font-size:15pt}
-  .intro{grid-column:2;grid-row:1;max-width:none;align-self:end}
+  .intro{grid-column:2;grid-row:1;max-width:none}
+  .facts{grid-column:1/-1;grid-row:3;font-size:inherit;display:flex;gap:0 2mm;white-space:nowrap;margin-block-start:1mm}
+  .facts li+li::before{content:"·";margin-inline-end:2mm}
+  .home{grid-column:1;grid-row:2;font-weight:500}
   h1,:lang(ar) h1{font-size:16pt;line-height:1.3;margin:3.5mm 0 1mm}
   h1 mark,.reach mark,.script h3 mark{background:none!important;color:inherit!important;padding:0!important;margin:0}
   .desk{display:block}
-  article,.fold,article:not(:first-of-type){display:grid!important;grid-template-columns:62mm 1fr 55mm;gap:0 4mm;padding-block:1.1mm!important;margin:0!important;border:0!important;border-block-end:.3pt solid var(--line)!important;break-inside:avoid}
+  article,.fold,article:not(:first-of-type){display:grid!important;grid-template-columns:61mm 1fr 53mm;grid-template-rows:auto 1fr;gap:0 4mm;padding-block:.9mm!important;margin:0!important;border:0!important;border-block-end:.3pt solid var(--line)!important;break-inside:avoid}
   article>*,.fold:not(.open)>:not(h3){display:block}
   article h3,.fold h3,.fold.open h3{grid-column:1;grid-row:1;font-size:9pt!important;line-height:1.3!important;max-width:none;text-wrap:wrap}
   .fold h3 button{padding:0!important}
   article .names{grid-column:1;grid-row:2;margin:0}
+  .names bdi{display:inline-block;white-space:nowrap}
   article .answer{grid-column:2;grid-row:1/span 2;font-size:inherit;margin:0;max-width:none}
-  article .address{display:block!important;grid-column:3;grid-row:1/span 2;color:var(--soft);white-space:nowrap;font-size:7.2pt}
+  article .address{display:block!important;grid-column:3;grid-row:1/span 2;color:var(--soft);white-space:nowrap;font-size:7pt}
   .case,.about{padding-block:3.5mm 0;break-inside:avoid}
   .reach{padding-block:2mm 0}
   h2,.reach h2,:lang(ar) .reach h2{font-size:12pt;line-height:1.3}
   .case ol{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 6mm;margin-block-start:1mm}
   .case li{grid-template-columns:9.5mm 1fr;gap:2mm;padding-block:.9mm}
   .case b{font-size:14pt}
-  .about dl{display:grid;grid-template-columns:1fr 1fr;gap:0 8mm;margin-block-start:1mm}
+  .about dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 8mm;margin-block-start:1mm}
   .about li{display:inline}
-  .about li:not(:last-child)::after{content:" · "}
-  .intro a{display:none}
+  .about li bdi{white-space:nowrap}
+  .about li:not(:last-child)::after{content:"·";margin-inline:1.2mm}
   .about dl div{padding-block:1mm}
   .about dt{font-size:9.4pt;line-height:1.35!important}
   .reach p{margin:0 0 1mm;font-size:inherit}
-  .reach li{gap:3mm;margin:0}
+  .reach ul{display:flex;flex-wrap:wrap;gap:0 7mm}
+  .reach li{gap:2mm;margin:0}
   .reach .try{background:none;color:inherit;padding:0!important}
 }
