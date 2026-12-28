@@ -1,6 +1,6 @@
 # mabdelbaky1-lab.github.io
 
-My page, in English and in Arabic: nine sentences about things that get in people's way, and for each one an answer you can open and try.
+My page, in English and in Arabic: sentences about things that get in people's way, and for each one an answer you can open and try.
 
 **[Open the page](https://mabdelbaky1-lab.github.io/)** · [بالعربية](#بالعربية)
 
@@ -28,7 +28,7 @@ The code is free under the MIT licence. The texts and pictures about me are not.
 
 ## بالعربية
 
-صفحتي بالعربية والإنجليزية: تسع جمل عن أشياء تعطّل الناس، ومع كل جملة جواب تفتحه وتجرّبه.
+صفحتي بالعربية والإنجليزية: جمل عن أشياء تعطّل الناس، ومع كل جملة جواب تفتحه وتجرّبه.
 
 **[افتح الصفحة](https://mabdelbaky1-lab.github.io/ar/)**
 

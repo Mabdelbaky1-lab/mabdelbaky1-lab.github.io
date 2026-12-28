@@ -12,11 +12,11 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Name: Mohamed Abdelbaky. Public as the name of the GitHub profile and in the licence of every tool, for example Sofameter's | ../sofameter/LICENSE 3 | Mohamed Abdelbaky |
 | Computer engineer in Riyadh, what I do, Arabic and English | 3 | find out what a system has to do, write the requirements and build a working version |
 | Python, SQL and Oracle APEX (certified) | 3 | Python, SQL and Oracle APEX (certified) |
-| I decide what a tool needs, test it and improve it until it works; the line about AI tools | 22 | test it and improve it until it works |
-| 3 years since 2023, the kinds of work | 26 | 3 years of experience since 2023 |
-| B.Sc., 2025 | 27 | B.Sc. in Computer Engineering, Istanbul Okan University, 2025 |
-| Certificates, Oracle APEX Developer Professional (2025) | 28 | Oracle APEX Developer Professional (2025) |
-| Graduation project | 29 | traffic signs in fog, rain and low light, with Python and OpenCV |
+| I decide what a tool needs, test it and improve it until it works; the line about AI tools | 26 | test it and improve it until it works |
+| 3 years since 2023, the kinds of work | 30 | 3 years of experience since 2023 |
+| B.Sc., 2025 | 31 | B.Sc. in Computer Engineering, Istanbul Okan University, 2025 |
+| Certificates, Oracle APEX Developer Professional (2025) | 32 | Oracle APEX Developer Professional (2025) |
+| Graduation project | 33 | traffic signs in fog, rain and low light, with Python and OpenCV |
 | All tools are from December 2026: the dates in the READMEs and of the first versions | ../slowcolumn/README.md 1 | |
 
 ## slowcolumn: version af917ea
@@ -103,6 +103,17 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Change one line and the rest follows | 24 | The map, the forms, the rights, the deadlines |
 | A coffee grinder for 3,400 riyals | 9 | new grinder for 3,400 riyals. Today that |
 | No sign-in for staff | 63 | The server has no sign-in for staff |
+
+## knownfile: version 7b5eaa3
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| 69 of 85 programs for Windows | 40 | 69 of 85 |
+| Fetched the way a person does | 40 | the way a person does |
+| A known file can still do harm | 33 | It is no promise that a program does no harm. |
+| Made anew for every visitor | 35 | made anew for every visitor |
+| Hello Tool 2.4.1 in the picture is made up | 11 | Hello Tool 2.4.1 |
+| Same pattern, same file | 12 | Same pattern, same file |
 
 ## tfblink: version 3735bec
 

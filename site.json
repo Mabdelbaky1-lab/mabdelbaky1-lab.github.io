@@ -1,6 +1,6 @@
 {
   "address": "https://mabdelbaky1-lab.github.io/",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
 
   "reach": [
     { "on": true, "kind": "linkedin", "href": "https://www.linkedin.com/in/mohamed-abdelbaky-51978b180", "shown": "linkedin.com/in/mohamed-abdelbaky-51978b180", "en": "LinkedIn", "ar": "LinkedIn", "short": { "en": "LinkedIn", "ar": "LinkedIn" } },
@@ -20,13 +20,13 @@
       "hint": "Tap a sentence you have heard before. Behind it is an answer you can open and try.",
       "developers": "And if you write software",
       "title": "Mohamed Abdelbaky, computer engineer in Riyadh",
-      "description": "Ten things that get in people’s way, and ten free tools that answer them. Tap a sentence and try the answer.",
+      "description": "Things that get in people’s way, and a free tool for each of them. Tap a sentence and try the answer.",
       "other": "العربية", "other_href": "ar/",
       "skip": "Go to the answers", "to_me": "About me", "to_reach": "Reach me",
       "answers": "The answers",
       "behind": "The real question", "tested": "Tested", "left_out": "Left out on purpose", "open": "Still open",
       "try": "Try {name}", "code": "Code and tests", "back": "All sentences",
-      "share_line": "Ten everyday problems, ten free tools to try",
+      "share_line": "Everyday problems, and a free tool for each",
 
       "case_title": "What happens between a sentence and a tool",
       "case_intro": "Take this one: “Somebody mistyped a digit in a VAT number.”",
@@ -75,13 +75,13 @@
       "hint": "اضغط جملة سمعتها من قبل، وستجد وراءها جوابًا تفتحه وتجرّبه.",
       "developers": "وإن كنت تكتب البرامج",
       "title": "Mohamed Abdelbaky، مهندس حاسب في الرياض",
-      "description": "عشرة أشياء تعطّل الناس، وعشر أدوات مجانية تجيب عنها. اضغط جملة وجرّب جوابها.",
+      "description": "أشياء تعطّل الناس، ولكل منها أداة مجانية. اضغط جملة وجرّب جوابها.",
       "other": "English", "other_href": "../",
       "skip": "انتقل إلى الأجوبة", "to_me": "المزيد عنّي", "to_reach": "تواصل معي",
       "answers": "الأجوبة",
       "behind": "السؤال الحقيقي", "tested": "ما اختُبر", "left_out": "ما تُرك عن قصد", "open": "ما لم يتم بعد",
       "try": "جرّب {name}", "code": "الكود والاختبارات", "back": "كل الجمل",
-      "share_line": "عشر مشكلات يومية، وعشر أدوات مجانية تجرّبها",
+      "share_line": "مشكلات يومية، ولكل منها أداة مجانية تجرّبها",
 
       "case_title": "ماذا يحدث بين الجملة والأداة",
       "case_intro": "خذ هذه الجملة مثلًا: «أحدهم أخطأ في خانة من الرقم الضريبي».",
@@ -250,6 +250,41 @@
         "behind": "هل يكشف الرقم خطأه بنفسه؟ نعم، لأن خانته العاشرة من اليسار تُحسب من التسع التي قبلها.",
         "tested": "16,200 خطأ، خانة واحدة في كل مرة، من الثانية إلى العاشرة: كُشفت كلها.",
         "left_out": "هل الرقم مسجّل أم لا. لهذا تحيلك الصفحة إلى موقع الهيئة."
+      }
+    },
+    {
+      "id": "download",
+      "name": {
+        "en": "KnownFile",
+        "ar": "ملف معروف"
+      },
+      "picture": "knownfile",
+      "try": {
+        "en": "https://mabdelbaky1-lab.github.io/knownfile/?lang=en",
+        "ar": "https://mabdelbaky1-lab.github.io/knownfile/?lang=ar"
+      },
+      "code": "https://github.com/Mabdelbaky1-lab/knownfile",
+      "en": {
+        "sentence": "I don’t know [what I just downloaded].",
+        "answer": "Drop the file on the page. It tells you which known file it is, and the file stays on your device.",
+        "print": "Drop a downloaded program on a page and learn which known file it is. The file stays on your device.",
+        "alt": "Two woven patterns, one for your file and one for the file in the list. They are the same: this is the same file as Hello Tool 2.4.1.",
+        "caption": "Every file has its own woven pattern. Same pattern, same file. The program in the picture is made up.",
+        "behind": "Is this, down to the last bit, the file that a public list recorded? And whose is it?",
+        "tested": "85 well-known programs for Windows, fetched the way a person does. The lists knew 69 of them.",
+        "left_out": "The words “safe” and “clean”. A known file can still do harm, and the page says so.",
+        "open": "Programs that are made anew for every visitor. No list can hold them."
+      },
+      "ar": {
+        "sentence": "لا أعرف [ما الذي نزّلته].",
+        "answer": "ضع الملف على الصفحة، فتخبرك أيّ ملف معروف هو. ويبقى الملف على جهازك.",
+        "print": "ضع برنامجًا نزّلته على الصفحة، فتعرف أيّ ملف معروف هو. ويبقى الملف على جهازك.",
+        "alt": "نقشان منسوجان، أحدهما لملفك والآخر للملف المسجّل في القائمة، وهما متطابقان: هذا هو نفسه ملف Hello Tool 2.4.1.",
+        "caption": "لكل ملف نقشه المنسوج. إذا تطابق النقشان فالملف واحد. البرنامج في الصورة من الخيال.",
+        "behind": "هل هذا هو الملف نفسه الذي سجّلته قائمة عامة، دون أي اختلاف؟ ولمن هو؟",
+        "tested": "85 برنامجًا معروفًا لنظام Windows نُزّلت كما ينزّلها أي شخص. عرفت القوائم 69 منها.",
+        "left_out": "كلمتا «آمن» و«نظيف». فالملف المعروف قد يضرّ أيضًا، والصفحة تقول ذلك.",
+        "open": "البرامج التي تُصنع من جديد لكل زائر. لا يمكن لأي قائمة أن تضمّها."
       }
     },
     {
