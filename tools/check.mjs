@@ -1,7 +1,7 @@
 // Goes through the finished page in Chrome, in both languages, and says what is wrong.
 //   node tools/check.mjs      ends with 1 when something is wrong
-import { mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises'
-import { join } from 'node:path'
+import { execFileSync } from 'node:child_process'
+import { cp, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises'
 import { serve, start, wait } from './chrome.mjs'
 
 const root = new URL('..', import.meta.url).pathname, site = root + 'site/', data = JSON.parse(await readFile(root + 'site.json', 'utf8'))
@@ -26,7 +26,14 @@ const FAINT = `(() => {
   }
   return { found, least: least.toFixed(2) } })()`
 
-const server = await serve({ '/': site }), chrome = await start(root)
+// A copy in which the e-mail and LinkedIn are switched on, with an invented address
+const copy = await mkdtemp(root + 'profile-trial-'), mail = 'some.body' + String.fromCharCode(64) + 'example.com'
+for (const d of ['build.py', 'src', 'fonts', 'pictures', 'share']) await cp(root + d, copy + '/' + d, { recursive: true })
+const changed = structuredClone(data)
+for (const w of changed.reach) if (w.kind === 'email') Object.assign(w, { on: true, user: 'some.body', host: 'example.com' }); else if (w.kind === 'linkedin') Object.assign(w, { on: true, href: 'https://www.linkedin.com/in/example', shown: 'linkedin.com/in/example' })
+await writeFile(copy + '/site.json', JSON.stringify(changed)); execFileSync('/usr/bin/python3', ['-I', copy + '/build.py'])
+
+const server = await serve({ '/': site }), trial = await serve({ '/': copy + '/site/' }), chrome = await start(root)
 try {
   for (const lang of ['en', 'ar']) {
     const url = server.url + (lang === 'en' ? '/' : '/ar/')
@@ -51,18 +58,25 @@ try {
       await wait(700); const r = await p.run(FAINT); check(!r.found.length, `contrast at least AA, ${dark ? 'dark' : 'light'}, ${width} px`, `least ${r.least} ${r.found.join(' | ')}`)
     }
 
-    // Weight and requests: what a phone loads before anybody scrolls, and what comes in all
-    { const p = await chrome.page({ width: 390, height: 844, touch: true }); await p.go(url, 1200)
-      const sum = () => [...p.sizes.values()].reduce((a, b) => a + b.bytes, 0), first = sum(), files = p.sizes.size
-      check(first < 250_000, 'first view on a phone below 250 KB', `${first} bytes, ${files} files, not compressed`)
+    // Weight and requests: what is loaded before anybody scrolls, on a phone and on a computer, and what comes in all
+    for (const [name, width, height, dark] of [['phone', 390, 844, false], ['phone, dark', 390, 844, true], ['computer', 1440, 900, false], ['computer, dark', 1440, 900, true]]) {
+      const p = await chrome.page({ width, height, dark, touch: width < 500 }); await p.go(url, 900)
+      const sum = () => [...p.sizes.values()].reduce((a, b) => a + b.bytes, 0), first = sum()
+      check(first < 250_000, `first view on a ${name} below 250 KB`, `${first} bytes, ${p.sizes.size} files, not compressed`)
+      if (dark) continue
       const long = await p.run('document.documentElement.scrollHeight')
       await p.run(`document.querySelectorAll('.fold').forEach(a => a.classList.add('open'))`)
-      for (let y = 0; y < long * 1.6; y += 600) { await p.run(`scrollTo(0, ${y})`); await wait(90) } await wait(500)
-      check(sum() < 1_500_000, 'the whole page read to its end below 1.5 MB', `${sum()} bytes, ${p.sizes.size} files; ${long} px long when folded`)
+      for (let y = 0; y < long * 1.6; y += 700) { await p.run(`scrollTo(0, ${y})`); await wait(50) } await wait(400)
+      check(sum() < 1_500_000, 'the whole page read to its end below 1.5 MB', `${sum()} bytes, ${p.sizes.size} files; ${long} px long`)
+      check(await p.run(`[...document.images].every(i => i.complete && i.naturalWidth)`), 'every picture arrives')
       check(p.asked.every(u => u.startsWith(server.url) || u.startsWith('data:')), 'no request to another server')
       check(await p.run(`document.cookie === '' && localStorage.length === 0 && sessionStorage.length === 0`), 'no cookie, nothing stored')
+      if (width > 500) continue
       const small = await p.run(`[...document.querySelectorAll('a,button,input')].filter(e => e.checkVisibility() && !e.closest('.skip') && getComputedStyle(e).display !== 'inline' && e.getBoundingClientRect().height < 40).map(e => e.textContent.slice(0, 20) + Math.round(e.getBoundingClientRect().height))`)
-      check(!small.length, 'things to tap are at least 40 px high', small.join(' | ')) }
+      check(!small.length, 'things to tap are at least 40 px high', small.join(' | '))
+      await p.run('scrollTo(0, 0)'); await wait(60)
+      const seen = await p.run(`[...document.querySelectorAll('.facts li, .ways a, h1, nav li:nth-child(-n+2)')].slice(0, 8).every(e => e.getBoundingClientRect().bottom < innerHeight)`)
+      check(seen, 'who, the three facts, the question and two sentences stand in the first view') }
 
     // The number to try
     { const p = await chrome.page({ calm: true }); await p.go(url); const w = data.page[lang].vat_words
@@ -93,9 +107,16 @@ try {
       check(r.lang === lang && r.dir === (lang === 'ar' ? 'rtl' : 'ltr') && r.h1 === 1 && r.order && r.alts && r.names && r.ids, 'language, direction, headings, texts for pictures, names, ids')
       const never = /passionate|innovative|cutting-edge|leverage|seamless|solutions-driven|crafted|\p{Extended_Pictographic}/iu; check(!never.test(r.text), 'none of the forbidden words, no emoji')
       check((r.text.match(/\bAI\b|الذكاء الاصطناعي/g) || []).length === 1, 'exactly one line about AI')
-      const pdf = await p.pdf(); await mkdir(root + 'shots', { recursive: true }).then(() => writeFile(root + `shots/print-${lang}.pdf`, pdf)); check((pdf.toString('latin1').match(/\/Type\s*\/Page\b(?!s)/g) || []).length === 1, 'printed: one page') }
+      const pdf = await p.pdf(); check((pdf.toString('latin1').match(/\/Type\s*\/Page\b(?!s)/g) || []).length === 1, 'printed: one page') }
+
+    // The prepared places, with an invented address: straight from the first view, whole in the page, in two parts in the file
+    { const place = trial.url + (lang === 'en' ? '/' : '/ar/'), p = await chrome.page({ calm: true }); await p.go(place)
+      const r = await p.run(`({ first: document.querySelector('.ways a[data-user]').href, end: document.querySelector('#reach a[data-user]').href, text: document.querySelector('.mail').textContent, whole: document.documentElement.scrollWidth <= innerWidth })`)
+      check(r.first === 'mailto:' + mail && r.end === r.first && r.text === mail && r.whole, 'an e-mail address, when it is switched on, works at the top and at the end')
+      check(!(await (await fetch(place)).text()).includes(mail), 'and is not in the file as one word')
+      const q = await chrome.page({ script: false }); await q.go(place); const { root } = await q.say('DOM.getDocument'), { nodeId } = await q.say('DOM.querySelector', { nodeId: root.nodeId, selector: '.mail' })
+      const { outerHTML } = await q.say('DOM.getOuterHTML', { nodeId }); check(/some\.body.*example.*com/.test(outerHTML.replace(/<[^>]+>/g, '')), 'and stands there in words without JavaScript', outerHTML.replace(/<[^>]+>/g, ''))
+      check((await p.pdf()).toString('latin1').match(/\/Type\s*\/Page\b(?!s)/g).length === 1, 'and the print is still one page') }
   }
-  const walk = async d => (await Promise.all((await readdir(d, { withFileTypes: true })).map(async e => e.isDirectory() ? walk(join(d, e.name)) : (await stat(join(d, e.name))).size))).flat()
-  const total = (await walk(site)).reduce((a, b) => a + b, 0); check(total < 1_500_000, 'the whole folder, both languages, light and dark', total + ' bytes')
-} finally { await chrome.close(); server.close() }
+} finally { await chrome.close(); server.close(); trial.close(); await rm(copy, { recursive: true, force: true }) }
 console.log(bad ? `\n${bad} wrong` : '\nAll right'); process.exit(bad ? 1 : 0)

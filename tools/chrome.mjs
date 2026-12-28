@@ -1,10 +1,11 @@
 // Drives Google Chrome without a window. Used for the pictures and the checks, never by the page itself.
 import { spawn } from 'node:child_process'
+import { existsSync } from 'node:fs'
 import { createServer } from 'node:http'
 import { mkdtemp, readFile, rm } from 'node:fs/promises'
 import { extname, join, normalize } from 'node:path'
 
-const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+const CHROME = [process.env.CHROME, '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome'].find(p => p && existsSync(p))
 const KIND = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml',
   '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.woff2': 'font/woff2', '.wasm': 'application/wasm', '.json': 'application/json' }
 
@@ -28,9 +29,10 @@ export async function serve(folders) {
 
 /** Starts Chrome with an empty profile inside `folder`; close() ends it and removes the profile. */
 export async function start(folder) {
+  if (!CHROME) throw new Error('Google Chrome was not found. Put its path into CHROME.')
   const profile = await mkdtemp(join(folder, 'profile-'))
   const program = spawn(CHROME, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run',
-    '--no-default-browser-check', '--disable-background-networking', '--hide-scrollbars', '--force-color-profile=srgb', 'about:blank'])
+    '--no-default-browser-check', '--disable-background-networking', '--disable-component-update', '--disable-sync', '--disable-extensions', '--hide-scrollbars', '--force-color-profile=srgb', 'about:blank'])
   const address = await new Promise((yes, no) => { let text = ''; program.stderr.on('data', d => { text += d; const m = /ws:\/\/\S+/.exec(text); if (m) yes(m[0]) }); program.on('exit', () => no(new Error('Chrome ended: ' + text))) })
   const socket = new WebSocket(address); await new Promise(r => socket.addEventListener('open', r))
   let number = 0; const open = new Map(), hears = new Map()
