@@ -5,10 +5,10 @@ import { mkdir, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import { serve, start, wait } from './chrome.mjs'
 
-const root = new URL('..', import.meta.url).pathname, projects = process.env.PROJECTS || join(root, '../..') + '/'
+const root = new URL('..', import.meta.url).pathname, projects = process.env.PROJECTS || join(root, '..') + '/'
 const only = process.argv.slice(2), out = join(root, 'pictures/')
 const FOLDERS = { '/slowcolumn/': 'slowcolumn/site/', '/zumala/': 'zumala/dist/', '/tfblink/': 'tfblink/dist/site/', '/grepback/': 'grepback/dist/site/',
-  '/sofameter-docs/': 'sofameter/docs/' }
+  '/sofameter-docs/': 'sofameter/docs/', '/fontgraft-docs/': 'fontgraft/docs/pictures/' }
 
 /** The box of some elements together, in the coordinates of the page. */
 const box = (...names) => `(() => { const all = ${JSON.stringify(names)}.map(n => document.querySelector(n).getBoundingClientRect())
@@ -28,8 +28,8 @@ const RECIPES = {
   tfblink: { dark: true, width: 480, at: l => `tfblink/?lang=${l}`, async cut(p) { const b = await p.run(box('figure .wires')); return { x: 0, y: b.y + 4, width: 480, height: 46 * 7 + 8 } } },
   grepback: { dark: true, width: 480, at: l => l === 'ar' ? 'grepback/ar/' : 'grepback/', async cut(p) {
     return p.run(`(() => { const all = [...document.querySelectorAll('img,svg,canvas')].map(e => e.getBoundingClientRect()).filter(r => r.width > 300); const r = all[1]; return { x: r.left, y: r.top + scrollY, width: r.width, height: r.height } })()`) } },
-  sofameter: { width: 1380, scale: 0.78, picture: l => `sofameter-docs/gets-in${l === 'ar' ? '-ar' : ''}.webp`, part: l => l === 'ar' ? [20, 134, 1400, 1270] : [985, 134, 1400, 1270] },
-  fontgraft: { width: 560, scale: 1.9, file: l => `fontgraft/dist/fontgraft.html?lang=${l}&fresh`, async cut() { return { x: 0, y: 88, width: 560, height: 160 } } },
+  sofameter: { width: 1380, scale: 0.6, quality: 58, picture: l => `sofameter-docs/gets-in${l === 'ar' ? '-ar' : ''}.webp`, part: l => l === 'ar' ? [20, 134, 1400, 1270] : [985, 134, 1400, 1270] },
+  fontgraft: { width: 2400, scale: 0.5, quality: 80, picture: l => `fontgraft-docs/line-${l}.png`, part: () => [90, 380, 2220, 350] },
 }
 
 const server = await serve(Object.fromEntries(Object.entries(FOLDERS).map(([k, v]) => [k, projects + v]))), chrome = await start(root)
