@@ -149,6 +149,41 @@
       }
     },
     {
+      "id": "two-lists",
+      "name": {
+        "en": "BothLists",
+        "ar": "قائمتان"
+      },
+      "picture": "bothlists",
+      "try": {
+        "en": "https://mabdelbaky1-lab.github.io/bothlists/",
+        "ar": "https://mabdelbaky1-lab.github.io/bothlists/ar/"
+      },
+      "code": "https://github.com/Mabdelbaky1-lab/bothlists",
+      "en": {
+        "sentence": "Our staff list and the bank’s list [do not match].",
+        "answer": "Add both. You see who is missing and what differs, even when one list is in Arabic and the other in English.",
+        "print": "It shows who is missing and what differs, even when one list is in Arabic and the other in English.",
+        "alt": "A white tile with two halves: a name in Arabic from the staff list, and Hamid Tarek Alyami from the bank’s list. With it stands the question whether they are the same person.",
+        "caption": "Hamid can be two Arabic names, so the page asks. The people in the picture are invented.",
+        "behind": "Who gets no salary, and who gets the wrong amount?",
+        "tested": "In two lists of 11,100 real names that it had never seen, 13 of its 5,857 matches were wrong.",
+        "left_out": "Guessing. What is doubtful becomes a question, and the page says how often it was wrong.",
+        "open": "Invoice numbers inside the longer text of a bank statement."
+      },
+      "ar": {
+        "sentence": "قائمة الموظفين وقائمة البنك [لا تتطابقان].",
+        "answer": "أضف القائمتين، فترى مَن ينقص وما الذي يختلف، حتى إذا كانت إحداهما بالعربية والأخرى بالإنجليزية.",
+        "print": "تبيّن مَن ينقص وما الذي يختلف، حتى إذا كانت إحداهما بالعربية والأخرى بالإنجليزية.",
+        "alt": "بطاقة بيضاء من نصفين: حميد طارق اليامي من قائمة الموظفين، وHamid Tarek Alyami من قائمة البنك، ومعهما سؤال: هل هذا هو الشخص نفسه؟",
+        "caption": "قد تكون Hamid اسمين مختلفين بالعربية، لذلك تسألك الصفحة. والأشخاص في الصورة من الخيال.",
+        "behind": "مَن لم يصله راتبه، ومَن وصله مبلغ خاطئ؟",
+        "tested": "في قائمتين في كل منهما 11,100 اسم حقيقي لم ترها من قبل، كان 13 من 5,857 تطابقًا خطأ.",
+        "left_out": "التخمين. كل ما فيه شك يصبح سؤالًا، والصفحة تقول كم مرة أخطأت.",
+        "open": "أرقام الفواتير داخل النصوص الطويلة في كشف الحساب."
+      }
+    },
+    {
       "id": "whose-desk",
       "name": {
         "en": "Whose Desk",

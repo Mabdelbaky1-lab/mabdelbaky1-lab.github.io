@@ -12,11 +12,11 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Name: Mohamed Abdelbaky. Public as the name of the GitHub profile and in the licence of every tool, for example Sofameter's | ../sofameter/LICENSE 3 | Mohamed Abdelbaky |
 | Computer engineer in Riyadh, what I do, Arabic and English | 3 | find out what a system has to do, write the requirements and build a working version |
 | Python, SQL and Oracle APEX (certified) | 3 | Python, SQL and Oracle APEX (certified) |
-| I decide what a tool needs, test it and improve it until it works; the line about AI tools | 26 | test it and improve it until it works |
-| 3 years since 2023, the kinds of work | 30 | 3 years of experience since 2023 |
-| B.Sc., 2025 | 31 | B.Sc. in Computer Engineering, Istanbul Okan University, 2025 |
-| Certificates, Oracle APEX Developer Professional (2025) | 32 | Oracle APEX Developer Professional (2025) |
-| Graduation project | 33 | traffic signs in fog, rain and low light, with Python and OpenCV |
+| I decide what a tool needs, test it and improve it until it works; the line about AI tools | 27 | test it and improve it until it works |
+| 3 years since 2023, the kinds of work | 31 | 3 years of experience since 2023 |
+| B.Sc., 2025 | 32 | B.Sc. in Computer Engineering, Istanbul Okan University, 2025 |
+| Certificates, Oracle APEX Developer Professional (2025) | 33 | Oracle APEX Developer Professional (2025) |
+| Graduation project | 34 | traffic signs in fog, rain and low light, with Python and OpenCV |
 | All tools are from December 2026: the dates in the READMEs and of the first versions | ../slowcolumn/README.md 1 | |
 
 ## slowcolumn: version af917ea
@@ -114,6 +114,16 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Made anew for every visitor | 35 | made anew for every visitor |
 | Hello Tool 2.4.1 in the picture is made up | 11 | Hello Tool 2.4.1 |
 | Same pattern, same file | 12 | Same pattern, same file |
+
+## bothlists: version d2a0cf5
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| In two lists of 11,100 real names, 13 of 5,857 matches were wrong | 50 | Two lists of 11,100 people, nothing but names |
+| Real names that it had never seen | 46 | The other half stayed locked away and was used once |
+| Who is missing and what differs, in two languages | 3 | who is missing, and what differs |
+| The people in the picture are invented | 9 | in the pictures and examples are invented |
+| Invoice numbers inside a longer text: still open | 68 | Find an invoice number inside a longer text |
 
 ## tfblink: version 3735bec
 

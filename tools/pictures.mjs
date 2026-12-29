@@ -8,7 +8,7 @@ import { serve, start, wait } from './chrome.mjs'
 const root = new URL('..', import.meta.url).pathname, projects = process.env.PROJECTS || join(root, '..') + '/'
 const only = process.argv.slice(2), out = join(root, 'pictures/')
 const FOLDERS = { '/slowcolumn/': 'slowcolumn/site/', '/whosedesk/': 'portal/dist/', '/zumala/': 'zumala/dist/', '/tfblink/': 'tfblink/dist/site/', '/grepback/': 'grepback/dist/site/',
-  '/sofameter-docs/': 'sofameter/docs/', '/fontgraft-docs/': 'fontgraft/docs/pictures/', '/knownfile-docs/': 'knownfile/docs/pictures/' }
+  '/sofameter-docs/': 'sofameter/docs/', '/fontgraft-docs/': 'fontgraft/docs/pictures/', '/knownfile-docs/': 'knownfile/docs/pictures/', '/bothlists-docs/': 'bothlists/docs/' }
 
 /** The box of some elements together, in the coordinates of the page. */
 const box = (...names) => `(() => { const all = ${JSON.stringify(names)}.map(n => document.querySelector(n).getBoundingClientRect())
@@ -32,6 +32,7 @@ const RECIPES = {
   grepback: { dark: true, width: 480, at: l => l === 'ar' ? 'grepback/ar/' : 'grepback/', async cut(p) {
     return p.run(`(() => { const all = [...document.querySelectorAll('img,svg,canvas')].map(e => e.getBoundingClientRect()).filter(r => r.width > 300); const r = all[1]; return { x: r.left, y: r.top + scrollY, width: r.width, height: r.height } })()`) } },
   sofameter: { width: 1380, scale: 0.55, quality: 48, picture: l => `sofameter-docs/gets-in${l === 'ar' ? '-ar' : ''}.webp`, part: l => l === 'ar' ? [20, 134, 1400, 1270] : [985, 134, 1400, 1270] },
+  bothlists: { width: 2500, scale: 0.45, quality: 74, picture: l => `bothlists-docs/picture-${l}.webp`, part: l => l === 'ar' ? [44, 712, 2312, 830] : [44, 690, 2312, 830] },
   knownfile: { width: 2300, scale: 0.5, quality: 72, picture: l => `knownfile-docs/known-${l}.png`, part: () => [88, 174, 2064, 1054] },
   fontgraft: { width: 2400, scale: 0.5, quality: 80, picture: l => `fontgraft-docs/line-${l}.png`, part: () => [90, 380, 2220, 350] },
 }
