@@ -1,6 +1,6 @@
 # Where each statement on the page comes from
 
-A heading names the project and the version of its README that was read on 28 December 2026, for Every Ending on 1 January 2027. "Where" is the file (README.md when only a number stands there) and the line.
+A heading names the project and the version of its README that was read on 28 December 2026, for Every Ending on 1 January 2027, for Handgraft on 2 January 2027. "Where" is the file (README.md when only a number stands there) and the line.
 "Words in the file" stand in that line letter by letter. `tools/check.py` compares every number on the page with this list, and the list with the files when the projects lie beside this folder.
 Nothing here was measured again for this page: these are the numbers of the READMEs.
 
@@ -19,6 +19,7 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Graduation project | 35 | traffic signs in fog, rain and low light, with Python and OpenCV |
 | The tools are from December 2026: the dates in the READMEs and of the first versions | ../slowcolumn/README.md 1 | |
 | Every Ending is from January 2027 | ../every-ending/README.md 9 | The page on 1 January 2027 |
+| Handgraft is from January 2027 | ../handgraft/LICENSE 3 | Copyright (c) 2027 |
 
 ## slowcolumn: version af917ea
 
@@ -139,6 +140,26 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Whom to cheer for | 14 | The results of other clubs that help yours most |
 | No chances, no betting | 100 | Nothing here is for betting |
 | The goals are tapped in | 17 | tap in the goals, see the exact table |
+
+## handgraft: version 7e5ca76
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| 25 short words on paper, 35 for Arabic, and a photo | 2 | write 25 short words on paper, 35 for Arabic, take a photo |
+| A font, a picture or a card | 11 | save a picture, make a card, or use the font in Word, Pages and other programs |
+| A card for Ramadan | texts/cards.csv 19 | ramadan,en,Ramadan Mubarak |
+| The joins make writing look like yours, so you write whole words | 11 | whole words show how your hand joins the letters |
+| The page cuts the words at the joins | 11 | find where one letter ends and the next begins |
+| The hand in the picture is an example, drawn by a program | check.sh 9 | the example hand comes from our numbers |
+| A program made 80 photos of sheets, and every word was found | 18 | A program made 80 photos of sheets in 10 different hands for each language. In all of them every word was found. |
+| 99.9 of 100 cuts right in Arabic, 98.8 in English | 18 | Of 100 cuts between two letters 99.9 were right in Arabic and 98.8 in English. |
+| A program wrote these sheets too, not people | 21 | These sheets were written by a program, not by people. |
+| One real hand, from scans | 21 | One real hand was tried (scans, one writer) |
+| In English the page asks about fewer than half of its wrong cuts, 17 of 40 | docs/measured.md 18 | 40 of 3600, 17 asked |
+| Every word can be looked at | engine/ENGINE.md 23 | every word can be looked at and corrected |
+| A font is not a signature | 28 | A font is not a signature. |
+| The photo and the font stay on the device | 7 | nothing is uploaded: the photo and the font stay on your device |
+
 ## tfblink: version 3735bec
 
 | On the page | Where | Words in the file |
@@ -187,7 +208,8 @@ Nothing here was measured again for this page: these are the numbers of the READ
 
 | Tool | How |
 | --- | --- |
-| Sofameter, Zumala, Fontgraft, tfblink | ?lang=ar or ?lang=en |
-| SlowColumn, Grepback | /ar/ |
+| Sofameter, Zumala, Whose Desk, KnownFile, Fontgraft, tfblink | ?lang=ar or ?lang=en |
+| SlowColumn, BothLists, Every Ending, Grepback | /ar/ |
+| Handgraft | /ar/ and ?lang=en, because its first address follows the browser |
 | Saudi VAT number check | no address for a language: it follows the browser, and a button changes it. The page says so |
 | NoMangle, cargo-creep | GitHub pages, in English |

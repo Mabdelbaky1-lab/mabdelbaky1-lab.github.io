@@ -1,6 +1,6 @@
 {
   "address": "https://mabdelbaky1-lab.github.io/",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "google": ["oWxNEOxpbdu5oaBD0sHwP4GWI6FcWyXFzloPFOfTaY4"],
   "sitemaps": ["every-ending", "bothlists", "grepback"],
 
@@ -148,6 +148,35 @@
         "tested": "وقت حساب الخلية الواحدة، في إكسل نفسه على جهاز ماك واحد. وكان التقدير الأول خاطئًا في 5 من 6 ملفات اختبار، فصحّحه القياس.",
         "left_out": "أي معادلة قد تغيّر النتيجة. فإن لم تكن النتيجة نفسها بالتأكيد، لا تقترح الصفحة شيئًا.",
         "open": "قياس الوقت في إكسل على ويندوز."
+      }
+    },
+    {
+      "id": "handwriting", "name": { "en": "Handgraft", "ar": "بخط يدي" }, "picture": "handgraft", "dark": true,
+      "try": { "en": "https://mabdelbaky1-lab.github.io/handgraft/?lang=en", "ar": "https://mabdelbaky1-lab.github.io/handgraft/ar/" },
+      "code": "https://github.com/Mabdelbaky1-lab/handgraft",
+      "en": {
+        "sentence": "I wish I could type [in my own handwriting].",
+        "answer": "Write 25 short words on paper, 35 for Arabic, and take a photo. Then type, and send a picture or a Ramadan card in your own joined handwriting.",
+        "print": "It makes a font from a photo of 25 short words that you wrote by hand, 35 for Arabic.",
+        "try": "Try Handgraft",
+        "alt": "The word “write” in large blue handwriting. From each letter a thin line leads down to the word on the sheet from which it was cut: the w from “wonder”, the e from “rose”.",
+        "caption": "Every letter comes from a word on the sheet. This handwriting is an example, drawn by a program.",
+        "behind": "What makes writing look like yours? The joins between the letters. So you write whole words, and the page cuts them at the joins.",
+        "tested": "A program made 80 photos of written sheets, and every word was found. Of every 100 cuts between two letters, 99.9 were right in Arabic and 98.8 in English.",
+        "left_out": "Your signature: a font is not one. And uploads: the photo and the font stay on your device.",
+        "open": "Real handwriting. So far only one person’s was tried, from scans. And in English the page asks about fewer than half of its wrong cuts, so look at each word."
+      },
+      "ar": {
+        "sentence": "ليت ما أكتبه على الجوال [يظهر بخط يدي].",
+        "answer": "اكتب 35 كلمة قصيرة على ورقة (25 للإنجليزية) وصوّرها. ثم اكتب في الصفحة ما تشاء، فيظهر بخط يدك متصل الحروف، وترسله صورة أو بطاقة لرمضان.",
+        "print": "تصنع خط كمبيوتر من صورة 35 كلمة قصيرة كتبتها بيدك (25 للإنجليزية).",
+        "try": "جرّب «بخط يدي»",
+        "alt": "كلمة «اكتب» كبيرة بخط اليد وبحبر أزرق. ومن كل حرف خط رفيع ينزل إلى الكلمة التي قُصّ منها على الورقة: الكاف من «كأس»، والباء من «حب».",
+        "caption": "كل حرف مأخوذ من كلمة على الورقة. وهذا الخط مثال رسمه برنامج.",
+        "behind": "ما الذي يجعل الكتابة تشبه خطك؟ الوصلات بين الحروف. لذلك تكتب كلمات كاملة، ثم تقصّها الصفحة عند الوصلات.",
+        "tested": "صنع برنامج 80 صورة لأوراق مكتوبة، فوُجدت الكلمات كلها. ومن كل 100 موضع قص بين حرفين صحّ 99.9 في العربية و98.8 في الإنجليزية.",
+        "left_out": "التوقيع، فالخط ليس توقيعًا. والرفع إلى الإنترنت، فصورتك وخطك يبقيان على جهازك.",
+        "open": "تجربة خطوط حقيقية أكثر. حتى الآن جُرّب خط شخص واحد، من صور ممسوحة ضوئيًا. وفي الإنجليزية تسأل الصفحة عن أقل من نصف مواضع القص الخاطئة، فراجع كل كلمة."
       }
     },
     {

@@ -217,12 +217,12 @@ footer{color:var(--soft);font-size:.9rem;padding-block:4rem 2rem}
   .desk{display:block}
   article,.fold,article:not(:first-of-type){display:grid!important;grid-template-columns:61mm 1fr 53mm;grid-template-rows:auto 1fr;gap:0 4mm;padding-block:.2mm!important;margin:0!important;border:0!important;border-block-end:.3pt solid var(--line)!important;break-inside:avoid}
   article>*,.fold:not(.open)>:not(h3){display:block}
-  article h3,.fold h3,.fold.open h3{grid-column:1;grid-row:1;font-size:9pt!important;line-height:1.3!important;max-width:none;text-wrap:wrap}
+  article h3,.fold h3,.fold.open h3{grid-column:1;grid-row:1/span 2;font-size:9pt!important;line-height:1.3!important;max-width:none;text-wrap:wrap}
   .fold h3 button{padding:0!important}
-  article .names{grid-column:1;grid-row:2;margin:0}
+  article .names{grid-column:3;grid-row:1;margin:0}
   .names bdi{display:inline-block;white-space:nowrap}
   article .answer{grid-column:2;grid-row:1/span 2;font-size:inherit;margin:0;max-width:none}
-  article .address{display:block!important;grid-column:3;grid-row:1/span 2;color:var(--soft);white-space:nowrap;font-size:7pt}
+  article .address{display:block!important;grid-column:3;grid-row:2;color:var(--soft);white-space:nowrap;font-size:7pt}
   .case,.about{padding-block:1.8mm 0;break-inside:avoid}
   .reach{padding-block:2mm 0}
   h2,.reach h2,:lang(ar) .reach h2{font-size:12pt;line-height:1.3}

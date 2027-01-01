@@ -7,7 +7,7 @@ import { serve, start, wait } from './chrome.mjs'
 
 const root = new URL('..', import.meta.url).pathname, projects = process.env.PROJECTS || join(root, '..') + '/'
 const only = process.argv.slice(2), out = join(root, 'pictures/')
-const FOLDERS = { '/slowcolumn/': 'slowcolumn/site/', '/whosedesk/': 'portal/dist/', '/zumala/': 'zumala/dist/', '/tfblink/': 'tfblink/dist/site/', '/grepback/': 'grepback/dist/site/', '/ending/': 'every-ending/dist/',
+const FOLDERS = { '/slowcolumn/': 'slowcolumn/site/', '/whosedesk/': 'portal/dist/', '/zumala/': 'zumala/dist/', '/tfblink/': 'tfblink/dist/site/', '/grepback/': 'grepback/dist/site/', '/ending/': 'every-ending/dist/', '/handgraft/': 'handgraft/dist/',
   '/sofameter-docs/': 'sofameter/docs/', '/fontgraft-docs/': 'fontgraft/docs/pictures/', '/knownfile-docs/': 'knownfile/docs/pictures/', '/bothlists-docs/': 'bothlists/docs/' }
 
 /** The box of some elements together, in the coordinates of the page. */
@@ -34,6 +34,9 @@ const RECIPES = {
   ending: { dark: true, width: 860, scale: 1.25, quality: 58, at: l => `ending/${l === 'ar' ? 'ar/' : ''}?club=liverpool&league=champions`, async cut(p) {
     await p.run(`for (const e of document.querySelectorAll('#hint, #ending, .first .also, #source, #cheering, #cheerRest')) e.style.setProperty('display', 'none', 'important'); document.querySelector('.first .left').style.gridColumn = '1 / -1'`); await wait(300)
     const s = await p.run(box('#say')), l = await p.run(box('#ladder .key')); return { x: 0, y: s.y - 12, width: 860, height: l.y + l.height - s.y + 30 } } },
+  handgraft: { dark: true, width: 480, high: 708, at: l => l === 'ar' ? 'handgraft/ar/' : 'handgraft/', async cut(p) {
+    await p.run(`for (const e of document.querySelectorAll('.say, .stagebar, .caret, #blank')) e.style.setProperty('visibility', 'hidden', 'important')`)
+    const s = await p.run(box('#stage')), top = await p.run('stage.base + Ink.bounds(stage.row).y0 * stage.size / 1000 - 24'); return { x: s.x, y: s.y + top, width: s.width, height: s.height - top } } },
   sofameter: { width: 1380, scale: 0.55, quality: 48, picture: l => `sofameter-docs/gets-in${l === 'ar' ? '-ar' : ''}.webp`, part: l => l === 'ar' ? [20, 134, 1400, 1270] : [985, 134, 1400, 1270] },
   bothlists: { width: 2500, scale: 0.45, quality: 74, picture: l => `bothlists-docs/picture-${l}.webp`, part: l => l === 'ar' ? [44, 712, 2312, 830] : [44, 690, 2312, 830] },
   knownfile: { width: 2300, scale: 0.5, quality: 72, picture: l => `knownfile-docs/known-${l}.png`, part: () => [88, 174, 2064, 1054] },
@@ -47,7 +50,7 @@ try {
   for (const [name, r] of Object.entries(RECIPES)) if (!only.length || only.includes(name))
     for (const lang of ['en', 'ar']) for (const dark of r.dark ? [false, true] : [false]) jobs.push([name, r, lang, dark])
   await Promise.all(jobs.map(async ([name, r, lang, dark]) => {
-    const p = await chrome.page({ width: r.width, height: 1000, scale: r.scale || 2.2, dark, calm: true }); let clip
+    const p = await chrome.page({ width: r.width, height: r.high || 1000, scale: r.scale || 2.2, dark, calm: true }); let clip
     if (r.picture) {
       await p.go(server.url + '/nothing', 0); const [x, y, width, height] = r.part(lang)
       await p.run(`document.body.style.margin = 0; document.body.innerHTML = '<img src="/${r.picture(lang)}" style="display:block">'; document.images[0].decode()`); clip = { x, y, width, height }
