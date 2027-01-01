@@ -221,6 +221,17 @@ class Page:
         return page
 
 
+def for_search():
+    """robots.txt and sitemap.xml: this page and the first page of every tool at this address. Tools with many pages bring a list of their own ("sitemaps")."""
+    home = DATA["address"]
+    first = {x["try"][lang].split("?")[0] for x in DATA["tools"] for lang in ("en", "ar")}
+    rows = [(home, DATA["updated"]), (home + "ar/", DATA["updated"])] + [(u, None) for u in sorted(first) if u.startswith(home)]
+    urls = "".join("<url><loc>%s</loc>%s</url>\n" % (escape(u), "<lastmod>%s</lastmod>" % day if day else "") for u, day in rows)
+    (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n' % urls, "utf-8")
+    maps = [home + "sitemap.xml"] + ["%s%s/sitemap.xml" % (home, x) for x in DATA["sitemaps"]]
+    (OUT / "robots.txt").write_text("User-agent: *\nAllow: /\n\n%s\n" % "\n".join("Sitemap: " + m for m in maps), "utf-8")
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(str(OUT))
@@ -239,6 +250,7 @@ def main():
         target.write_text(Page(lang).html(), "utf-8")
     if (ROOT / "files").exists():
         shutil.copytree(str(ROOT / "files"), str(OUT / "files"))
+    for_search()
     (OUT / ".nojekyll").write_text("")
     total = sum(p.stat().st_size for p in OUT.rglob("*") if p.is_file())
     print("site/ is ready: %d files, %d bytes" % (sum(1 for p in OUT.rglob("*") if p.is_file()), total))

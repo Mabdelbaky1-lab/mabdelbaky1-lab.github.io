@@ -85,6 +85,12 @@ code = "".join((SITE / n).read_text("utf-8") for n in ("page.js", "style.css"))
 check(not re.search(r"fetch\(|XMLHttpRequest|sendBeacon|WebSocket|localStorage|sessionStorage|document\.cookie|@import|url\((?!fonts/)", code),
       "the script and the style ask nobody and store nothing")
 
+# For search engines: every page of a tool at this address once, nothing else, and the lists of the tools with many pages
+listed = re.findall(r"<loc>([^<]+)</loc>", (SITE / "sitemap.xml").read_text("utf-8"))
+pages = {DATA["address"], DATA["address"] + "ar/"} | {u.split("?")[0] for x in DATA["tools"] for u in x["try"].values() if u.startswith(DATA["address"])}
+maps = re.findall(r"^Sitemap: (\S+)$", (SITE / "robots.txt").read_text("utf-8"), re.M)
+check(sorted(listed) == sorted(pages) and maps == [DATA["address"] + "sitemap.xml"] + ["%s%s/sitemap.xml" % (DATA["address"], x) for x in DATA["sitemaps"]], "search engines find every tool")
+
 # Both languages say the same
 pairs = [(t["id"], t["en"], t["ar"]) for t in DATA["tools"]] + [("page", DATA["page"]["en"], DATA["page"]["ar"])]
 missing = [(name, k) for name, a, b in pairs for k in set(a) ^ set(b) if k != "own_name"]

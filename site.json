@@ -1,6 +1,7 @@
 {
   "address": "https://mabdelbaky1-lab.github.io/",
   "updated": "2027-01-01",
+  "sitemaps": ["every-ending", "bothlists", "grepback"],
 
   "reach": [
     { "on": true, "kind": "linkedin", "href": "https://www.linkedin.com/in/mohamed-abdelbaky-51978b180", "shown": "linkedin.com/in/mohamed-abdelbaky-51978b180", "en": "LinkedIn", "ar": "LinkedIn", "short": { "en": "LinkedIn", "ar": "LinkedIn" } },
