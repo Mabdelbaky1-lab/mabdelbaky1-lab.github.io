@@ -200,21 +200,21 @@
       "en": {
         "sentence": "Nobody knows [whose desk] the request is on.",
         "answer": "The lamp shows who has it, since when, and what happens if nobody acts. One tap decides.",
-        "print": "A lamp shows whose desk a request is on. One tap decides, and one readable text describes the whole process.",
+        "print": "A lamp shows whose desk a request is on, and one readable text is the whole process. The example of a city licence comes with a requirements document (BRD).",
         "alt": "Four desks from above. A yellow lamp shines on the desk of the area manager, where a request for a coffee grinder for 3,400 riyals waits for Yes or No.",
-        "behind": "Who may decide what, and by when? Six readable lines answer that. Change one, and the map, the deadlines and the tests change with it.",
-        "tested": "13 requirements, each with its own test, asked from outside like a visitor would.",
-        "left_out": "Real customers. The coffee chain, its people and its streets are invented, and the page says so.",
+        "behind": "Who may decide what, and by when? A few readable lines answer that. Change one, and the map, the deadlines and the tests change with it. The second example is a city's licence for a coffee van, with a full requirements document.",
+        "tested": "41 requirements in two examples, each with its own test, asked from outside like a visitor would.",
+        "left_out": "Real customers. The coffee chain, the city, the people and the numbers are invented, and the page says so.",
         "open": "A sign-in for staff. Without it, this is a piece to show and not for real requests."
       },
       "ar": {
         "sentence": "لا أحد يعرف [عند مَن الطلب].",
         "answer": "المصباح يبيّن عند مَن الطلب، ومنذ متى، وماذا يحدث إن لم يتحرك أحد. والقرار بلمسة واحدة.",
-        "print": "مصباح يبيّن عند مَن الطلب، والقرار بلمسة واحدة، ونص واحد مقروء يصف الإجراء كله.",
+        "print": "مصباح يبيّن عند مَن الطلب، ونص واحد مقروء هو الإجراء كله. ومع مثال رخصة البلدية وثيقة متطلبات أعمال (BRD).",
         "alt": "أربعة مكاتب من الأعلى، ومصباح أصفر يضيء مكتب مدير المنطقة، وعليه طلب مطحنة قهوة بسعر 3,400 ريال ينتظر الموافقة أو الرفض.",
-        "behind": "مَن يحق له أن يقرر، وخلال كم يوم؟ تجيب عن ذلك ستة أسطر مقروءة. غيّر سطرًا منها، فتتغير معه الخريطة والمهل والاختبارات.",
-        "tested": "13 متطلبًا، ولكل منها اختباره الذي يسأل من الخارج كما يفعل الزائر.",
-        "left_out": "العملاء الحقيقيون. سلسلة المقاهي وموظفوها وشوارعها من الخيال، والصفحة تقول ذلك.",
+        "behind": "مَن يحق له أن يقرر، وخلال كم يوم؟ تجيب عن ذلك أسطر قليلة مقروءة. غيّر سطرًا منها، فتتغير معه الخريطة والمهل والاختبارات. والمثال الثاني رخصة لعربة قهوة من بلدية خيالية، ومعها وثيقة متطلبات كاملة.",
+        "tested": "41 متطلبًا في مثالين، ولكل منها اختباره الذي يسأل من الخارج كما يفعل الزائر.",
+        "left_out": "العملاء الحقيقيون. سلسلة المقاهي والمدينة والناس والأرقام كلها خيالية، والصفحة تقول ذلك.",
         "open": "تسجيل دخول للموظفين. ومن دونه تبقى قطعة للعرض، لا لطلبات حقيقية."
       }
     },

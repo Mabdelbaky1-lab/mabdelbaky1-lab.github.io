@@ -95,15 +95,16 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Passed in 4 browsers on 27 December 2026 (Safari; the lines above it: Chrome, Edge, Firefox) | 70 | 27 December 2026 \| Passed |
 | No mail program yet | 77 | Nobody has looked at a signature in a real one |
 
-## whose-desk: version 823552f
+## whose-desk: version 2274ed7
 
 | On the page | Where | Words in the file |
 | --- | --- | --- |
-| 13 requirements, each with its test | 37 | 13 requirements, each with its test |
-| Everything is invented | 11 | This is a piece to show, not a product with customers. |
-| Change one line and the rest follows | 24 | The map, the forms, the rights, the deadlines |
-| A coffee grinder for 3,400 riyals | 9 | new grinder for 3,400 riyals. Today that |
-| No sign-in for staff | 63 | The server has no sign-in for staff |
+| 41 requirements, each with its test | 127 | the tests behind the 13 and the 28 requirements |
+| Everything is invented | 19 | This is a piece to show, not a product with customers. |
+| Change one line and the rest follows | 7 | the map, the forms, the rights, the deadlines |
+| A coffee grinder for 3,400 riyals | 11 | grinder for 3,400 riyals |
+| A licence for a coffee van, with a requirements document | 12 | Maha wants to sell coffee from a van. |
+| No sign-in for staff | 98 | The server has no sign-in for staff |
 
 ## knownfile: version 7b5eaa3
 
@@ -126,19 +127,18 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | The people in the picture are invented | 9 | in the pictures and examples are invented |
 | Invoice numbers inside a longer text: still open | 68 | Find an invoice number inside a longer text |
 
-## every-ending: version c78e55d
+## every-ending: version 032b621
 
 | On the page | Where | Words in the file |
 | --- | --- | --- |
 | Every possible ending has been counted | 3 | every possible ending of the last match days has been counted |
 | With 4 more points, the top 8 in 996 of 1,000 | 7 | With 4 more points Liverpool are in the top 8 in 996 of 1,000 endings |
 | The state of 1 January 2027, two match days before the end | 9 | The page on 1 January 2027, two match days before the end of the Champions League's league phase |
-| All 387,420,489 endings of one real last evening | 42 | all 387,420,489 endings of 28 January 2026 |
-| For all 36 clubs | 40 | all endings, for all 36 clubs |
+| All 387,420,489 endings of one real last evening | 43 | all 387,420,489 endings of 28 January 2026 |
+| For all 36 clubs | 41 | all endings, for all 36 clubs |
 | Whom to cheer for | 14 | The results of other clubs that help yours most |
-| No chances, no betting | 99 | Nothing here is for betting |
-| The goals are tapped in | 16 | tap in the goals, see the exact table |
-
+| No chances, no betting | 100 | Nothing here is for betting |
+| The goals are tapped in | 17 | tap in the goals, see the exact table |
 ## tfblink: version 3735bec
 
 | On the page | Where | Words in the file |
