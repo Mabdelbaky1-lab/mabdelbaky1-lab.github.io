@@ -1,6 +1,6 @@
 {
   "address": "https://mabdelbaky1-lab.github.io/",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
 
   "reach": [
     { "on": true, "kind": "linkedin", "href": "https://www.linkedin.com/in/mohamed-abdelbaky-51978b180", "shown": "linkedin.com/in/mohamed-abdelbaky-51978b180", "en": "LinkedIn", "ar": "LinkedIn", "short": { "en": "LinkedIn", "ar": "LinkedIn" } },
@@ -50,7 +50,7 @@
         ["Which certificates do you have?", ["Google Data Analytics", "Microsoft Python Development", "Oracle APEX Developer Professional (2025)", "Atlassian Agile Project Management", "Aha! Product Management", "Operations Management, Jack Welch Management Institute"]],
         ["What do you work with?", "Python, SQL and Oracle APEX (certified). The tools on this page are built with Rust, TypeScript, JavaScript and Python."],
         ["How were these tools made?", "I decide what a tool needs, test it and improve it until it works. AI tools helped in the process."],
-        ["Who uses them?", "They are new, all from December 2026, so I have no customers to name. I have tests that you can repeat."]
+        ["Who uses them?", "They are new, from December 2026 and January 2027, so I have no customers to name. I have tests that you can repeat."]
       ],
 
       "reach_title": "So, what is [in your way]?",
@@ -105,7 +105,7 @@
         ["ما شهاداتك المهنية؟", ["Google Data Analytics", "Microsoft Python Development", "Oracle APEX Developer Professional (2025)", "Atlassian Agile Project Management", "Aha! Product Management", "Operations Management, Jack Welch Management Institute"]],
         ["بماذا تعمل؟", "أعمل بلغتي Python وSQL وبمنصة Oracle APEX (بشهادة). أما أدوات هذه الصفحة فمبنية بلغات Rust وTypeScript وJavaScript وPython."],
         ["كيف صُنعت هذه الأدوات؟", "أقرّر ما تحتاج إليه الأداة، وأختبرها، وأحسّنها حتى تعمل. وساعدت أدوات الذكاء الاصطناعي في العمل."],
-        ["من يستخدمها؟", "هي جديدة، كلها من ديسمبر 2026، فليس عندي عملاء أذكرهم. عندي اختبارات تستطيع إعادتها بنفسك."]
+        ["من يستخدمها؟", "هي جديدة، من ديسمبر 2026 ويناير 2027، فليس عندي عملاء أذكرهم. عندي اختبارات تستطيع إعادتها بنفسك."]
       ],
 
       "reach_title": "وأنت، ما الذي [يعطّلك]؟",
@@ -345,6 +345,42 @@
         "tested": "الطريق كله، من لصق القائمة إلى آخر صورة، نجح في Chrome وEdge وFirefox وSafari في 27 ديسمبر 2026.",
         "left_out": "الخادم. لا يوجد خادم يستقبل أسماء موظفيك وأرقامهم.",
         "open": "لم يفتح أحد بعدُ توقيعًا منها في برنامج بريد حقيقي."
+      }
+    },
+    {
+      "id": "last-matches",
+      "name": {
+        "en": "Every Ending",
+        "ar": "كل النهايات"
+      },
+      "picture": "ending",
+      "dark": true,
+      "try": {
+        "en": "https://mabdelbaky1-lab.github.io/every-ending/",
+        "ar": "https://mabdelbaky1-lab.github.io/every-ending/ar/"
+      },
+      "code": "https://github.com/Mabdelbaky1-lab/every-ending",
+      "en": {
+        "sentence": "What does my club [still need]?",
+        "answer": "Pick your club and read it in one sentence. Every possible ending of the last match days has been counted.",
+        "print": "Pick your football club and read how many points are enough. Every possible ending has been counted.",
+        "alt": "The sentence: With 4 more points Liverpool are in the top 8 in 996 of 1,000 endings. Below it one line for each number of points, from two wins to two defeats, with a ball on the line for 4.",
+        "caption": "The Champions League on 1 January 2027, two match days before the end of its league phase.",
+        "behind": "How many points are enough, whatever the others do? And whom else should I cheer for?",
+        "tested": "All 387,420,489 endings of one real last evening, one by one. The fast count gave the same for all 36 clubs.",
+        "left_out": "Chances and betting. It counts what is still possible, not what is likely.",
+        "open": "Live scores. On the evening itself you tap the goals in."
+      },
+      "ar": {
+        "sentence": "ماذا [يحتاج فريقي] للتأهل؟",
+        "answer": "اختر فريقك واقرأ الجواب في جملة واحدة، بعد عدّ كل النهايات الممكنة للجولات الأخيرة.",
+        "print": "اختر فريق كرة القدم الذي تشجّعه واعرف كم نقطة تكفيه، بعد عدّ كل النهايات الممكنة.",
+        "alt": "الجملة: إذا حصد ليفربول 4 نقاط، فهو ضمن أول 8 مراكز في 996 من كل 1,000 نهاية. وتحتها سطر لكل عدد من النقاط، من فوزين إلى خسارتين، وكرة على سطر النقاط 4.",
+        "caption": "دوري أبطال أوروبا في 1 يناير 2027، قبل جولتين من نهاية مرحلة الدوري.",
+        "behind": "كم نقطة تكفي مهما كانت النتائج الأخرى؟ ومن أشجّع أيضًا؟",
+        "tested": "كل نهايات ليلة أخيرة حقيقية، وعددها 387,420,489، واحدة واحدة. وأعطى الحساب السريع النتيجة نفسها للفرق الـ36 كلها.",
+        "left_out": "التوقعات والمراهنات. فالصفحة تعدّ ما بقي ممكنًا، لا ما هو مرجّح.",
+        "open": "النتائج المباشرة. في ليلة المباريات تُدخل الأهداف بنفسك."
       }
     },
     {

@@ -212,10 +212,10 @@ footer{color:var(--soft);font-size:.9rem;padding-block:4rem 2rem}
   .facts{grid-column:1/-1;grid-row:3;font-size:inherit;display:flex;gap:0 2mm;white-space:nowrap;margin-block-start:1mm}
   .facts li+li::before{content:"·";margin-inline-end:2mm}
   .home{grid-column:1;grid-row:2;font-weight:500}
-  h1,:lang(ar) h1{font-size:16pt;line-height:1.3;margin:3.5mm 0 1mm}
+  h1,:lang(ar) h1{font-size:15pt;line-height:1.3;margin:2.4mm 0 .6mm}
   h1 mark,.reach mark,.script h3 mark{background:none!important;color:inherit!important;padding:0!important;margin:0}
   .desk{display:block}
-  article,.fold,article:not(:first-of-type){display:grid!important;grid-template-columns:61mm 1fr 53mm;grid-template-rows:auto 1fr;gap:0 4mm;padding-block:.3mm!important;margin:0!important;border:0!important;border-block-end:.3pt solid var(--line)!important;break-inside:avoid}
+  article,.fold,article:not(:first-of-type){display:grid!important;grid-template-columns:61mm 1fr 53mm;grid-template-rows:auto 1fr;gap:0 4mm;padding-block:.2mm!important;margin:0!important;border:0!important;border-block-end:.3pt solid var(--line)!important;break-inside:avoid}
   article>*,.fold:not(.open)>:not(h3){display:block}
   article h3,.fold h3,.fold.open h3{grid-column:1;grid-row:1;font-size:9pt!important;line-height:1.3!important;max-width:none;text-wrap:wrap}
   .fold h3 button{padding:0!important}
@@ -223,17 +223,17 @@ footer{color:var(--soft);font-size:.9rem;padding-block:4rem 2rem}
   .names bdi{display:inline-block;white-space:nowrap}
   article .answer{grid-column:2;grid-row:1/span 2;font-size:inherit;margin:0;max-width:none}
   article .address{display:block!important;grid-column:3;grid-row:1/span 2;color:var(--soft);white-space:nowrap;font-size:7pt}
-  .case,.about{padding-block:2.6mm 0;break-inside:avoid}
+  .case,.about{padding-block:1.8mm 0;break-inside:avoid}
   .reach{padding-block:2mm 0}
   h2,.reach h2,:lang(ar) .reach h2{font-size:12pt;line-height:1.3}
   .case ol{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 6mm;margin-block-start:1mm}
-  .case li{grid-template-columns:9.5mm 1fr;gap:2mm;padding-block:.9mm}
+  .case li{grid-template-columns:9.5mm 1fr;gap:2mm;padding-block:.5mm}
   .case b{font-size:14pt}
   .about dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 8mm;margin-block-start:1mm}
   .about li{display:inline}
   .about li bdi{white-space:nowrap}
   .about li:not(:last-child)::after{content:"·";margin-inline:1.2mm}
-  .about dl div{padding-block:.7mm}
+  .about dl div{padding-block:.5mm}
   .about dt{font-size:9.4pt;line-height:1.35!important}
   .reach p{margin:0 0 1mm;font-size:inherit}
   .reach ul{display:flex;flex-wrap:wrap;gap:0 7mm}

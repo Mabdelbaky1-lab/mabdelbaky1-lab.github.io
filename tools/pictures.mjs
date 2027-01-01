@@ -7,7 +7,7 @@ import { serve, start, wait } from './chrome.mjs'
 
 const root = new URL('..', import.meta.url).pathname, projects = process.env.PROJECTS || join(root, '..') + '/'
 const only = process.argv.slice(2), out = join(root, 'pictures/')
-const FOLDERS = { '/slowcolumn/': 'slowcolumn/site/', '/whosedesk/': 'portal/dist/', '/zumala/': 'zumala/dist/', '/tfblink/': 'tfblink/dist/site/', '/grepback/': 'grepback/dist/site/',
+const FOLDERS = { '/slowcolumn/': 'slowcolumn/site/', '/whosedesk/': 'portal/dist/', '/zumala/': 'zumala/dist/', '/tfblink/': 'tfblink/dist/site/', '/grepback/': 'grepback/dist/site/', '/ending/': 'every-ending/dist/',
   '/sofameter-docs/': 'sofameter/docs/', '/fontgraft-docs/': 'fontgraft/docs/pictures/', '/knownfile-docs/': 'knownfile/docs/pictures/', '/bothlists-docs/': 'bothlists/docs/' }
 
 /** The box of some elements together, in the coordinates of the page. */
@@ -31,6 +31,9 @@ const RECIPES = {
   tfblink: { dark: true, width: 480, at: l => `tfblink/?lang=${l}`, async cut(p) { const b = await p.run(box('figure .wires')); return { x: 0, y: b.y + 4, width: 480, height: 46 * 7 + 8 } } },
   grepback: { dark: true, width: 480, at: l => l === 'ar' ? 'grepback/ar/' : 'grepback/', async cut(p) {
     return p.run(`(() => { const all = [...document.querySelectorAll('img,svg,canvas')].map(e => e.getBoundingClientRect()).filter(r => r.width > 300); const r = all[1]; return { x: r.left, y: r.top + scrollY, width: r.width, height: r.height } })()`) } },
+  ending: { dark: true, width: 860, scale: 1.25, quality: 58, at: l => `ending/${l === 'ar' ? 'ar/' : ''}?club=liverpool&league=champions`, async cut(p) {
+    await p.run(`for (const e of document.querySelectorAll('#hint, #ending, .first .also, #source, #cheering, #cheerRest')) e.style.setProperty('display', 'none', 'important'); document.querySelector('.first .left').style.gridColumn = '1 / -1'`); await wait(300)
+    const s = await p.run(box('#say')), l = await p.run(box('#ladder .key')); return { x: 0, y: s.y - 12, width: 860, height: l.y + l.height - s.y + 30 } } },
   sofameter: { width: 1380, scale: 0.55, quality: 48, picture: l => `sofameter-docs/gets-in${l === 'ar' ? '-ar' : ''}.webp`, part: l => l === 'ar' ? [20, 134, 1400, 1270] : [985, 134, 1400, 1270] },
   bothlists: { width: 2500, scale: 0.45, quality: 74, picture: l => `bothlists-docs/picture-${l}.webp`, part: l => l === 'ar' ? [44, 712, 2312, 830] : [44, 690, 2312, 830] },
   knownfile: { width: 2300, scale: 0.5, quality: 72, picture: l => `knownfile-docs/known-${l}.png`, part: () => [88, 174, 2064, 1054] },

@@ -1,6 +1,6 @@
 # Where each statement on the page comes from
 
-A heading names the project and the version of its README that was read on 28 December 2026. "Where" is the file (README.md when only a number stands there) and the line.
+A heading names the project and the version of its README that was read on 28 December 2026, for Every Ending on 1 January 2027. "Where" is the file (README.md when only a number stands there) and the line.
 "Words in the file" stand in that line letter by letter. `tools/check.py` compares every number on the page with this list, and the list with the files when the projects lie beside this folder.
 Nothing here was measured again for this page: these are the numbers of the READMEs.
 
@@ -17,7 +17,8 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | B.Sc., 2025 | 32 | B.Sc. in Computer Engineering, Istanbul Okan University, 2025 |
 | Certificates, Oracle APEX Developer Professional (2025) | 33 | Oracle APEX Developer Professional (2025) |
 | Graduation project | 34 | traffic signs in fog, rain and low light, with Python and OpenCV |
-| All tools are from December 2026: the dates in the READMEs and of the first versions | ../slowcolumn/README.md 1 | |
+| The tools are from December 2026: the dates in the READMEs and of the first versions | ../slowcolumn/README.md 1 | |
+| Every Ending is from January 2027 | ../every-ending/README.md 9 | The page on 1 January 2027 |
 
 ## slowcolumn: version af917ea
 
@@ -124,6 +125,19 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Who is missing and what differs, in two languages | 3 | who is missing, and what differs |
 | The people in the picture are invented | 9 | in the pictures and examples are invented |
 | Invoice numbers inside a longer text: still open | 68 | Find an invoice number inside a longer text |
+
+## every-ending: version c78e55d
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| Every possible ending has been counted | 3 | every possible ending of the last match days has been counted |
+| With 4 more points, the top 8 in 996 of 1,000 | 7 | With 4 more points Liverpool are in the top 8 in 996 of 1,000 endings |
+| The state of 1 January 2027, two match days before the end | 9 | The page on 1 January 2027, two match days before the end of the Champions League's league phase |
+| All 387,420,489 endings of one real last evening | 42 | all 387,420,489 endings of 28 January 2026 |
+| For all 36 clubs | 40 | all endings, for all 36 clubs |
+| Whom to cheer for | 14 | The results of other clubs that help yours most |
+| No chances, no betting | 99 | Nothing here is for betting |
+| The goals are tapped in | 16 | tap in the goals, see the exact table |
 
 ## tfblink: version 3735bec
 
