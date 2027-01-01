@@ -7,7 +7,7 @@ Everything that can be read on the page stands in site.json. A new tool is one e
 language in pictures/ (NAME-en.webp, NAME-ar.webp, with "dark": true also NAME-en-dark.webp and NAME-ar-dark.webp).
 A way to reach the owner appears when its "on" is true and it is filled in: "href" and "shown", for the e-mail "user" and
 "host" (the parts before and after the @). A file, such as the CV, lies in files/.
-"google" is the proof for Google's page for owners (only what stands in content="…"); empty: no such line.
+"google" holds the proofs for Google's page for owners, one for each account or address (only what stands in content="…"). Keep them: without its line an account loses its access.
 """
 import hashlib
 import json
@@ -206,7 +206,7 @@ class Page:
             "other_lang": "ar" if lang == "en" else "en",
             "css": stamp(ROOT / "src/style.css"), "js": stamp(ROOT / "src/page.js"), "share": stamp(ROOT / ("share/share-%s.png" % lang)),
             "preload": "".join('<link rel="preload" href="%sfonts/%s.woff2" as="font" type="font/woff2" crossorigin>\n' % (up, f) for f in fonts),
-            "google": '<meta name="google-site-verification" content="%s">\n' % escape(DATA["google"]) if DATA["google"] and lang == "en" else "",
+            "google": "".join('<meta name="google-site-verification" content="%s">\n' % escape(x) for x in DATA["google"]) if lang == "en" else "",
             "question_marked": marked(t["question"]), "reach_marked": marked(t["reach_title"]),
             "list_everyone": self.sentences(everyone), "list_developers": self.sentences(developers),
             "answers_everyone": "".join(self.answer(x, i) for i, x in enumerate(everyone)),
