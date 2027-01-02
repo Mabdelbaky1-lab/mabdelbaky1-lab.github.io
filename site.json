@@ -209,6 +209,35 @@
       }
     },
     {
+      "id": "lost-minute", "name": { "en": "Half the Night", "ar": "نصف الليل" }, "picture": "half", "dark": true,
+      "try": { "en": "https://mabdelbaky1-lab.github.io/half-the-night/", "ar": "https://mabdelbaky1-lab.github.io/half-the-night/ar/" },
+      "code": "https://github.com/Mabdelbaky1-lab/half-the-night",
+      "en": {
+        "sentence": "Something is gone, and the camera film is [twelve hours long].",
+        "answer": "Drop in the film and draw a box around the place. The page looks at the middle of the night: was it still there? Then only half is left, and so on, down to the minute.",
+        "print": "It finds the minute when something went away, by halving a night of camera film.",
+        "try": "Find out when the cake went",
+        "alt": "The answer 03:12 in large yellow figures. Below it are two pictures of a night camera. In the first a cake stands on the table and a cat beside it. In the second the plate is empty, and the cat looks into the camera.",
+        "caption": "This night is drawn by a program: the kitchen, the cake and the cat.",
+        "behind": "Does anybody have to watch all of it? No. A few dozen looks are enough for twelve hours, and most of them only check the answer.",
+        "tested": "On 1,900 nights drawn by a program, it named the right minute in 98 of 100. In 1,670 it was sure, and none of these was wrong. In an earlier series of as many nights, 7 were.",
+        "left_out": "Who it was. The page says when, and it knows no faces. And uploads: the film stays on your device.",
+        "open": "A film from a real recorder. None has been tried yet. The test films were made from drawn nights, also those in the formats of Hikvision and Dahua."
+      },
+      "ar": {
+        "sentence": "اختفى شيء والكاميرا صوّرت، لكن [مَن يشاهد ليلة كاملة]؟",
+        "answer": "ضع التسجيل في الصفحة وارسم مربعًا حول المكان. تنظر أولًا إلى منتصف الليلة: هل كان الشيء في مكانه؟ فلا يبقى للبحث إلا نصفها، ثم نصف النصف، حتى تصل إلى الدقيقة.",
+        "print": "تجد الدقيقة التي اختفى فيها شيء في تسجيل ليلة كاملة. وبعد كل نظرة لا يبقى للبحث إلا النصف.",
+        "try": "اعرف متى اختفت الكعكة",
+        "alt": "الجواب 03:12 بأرقام صفراء كبيرة، وتحته صورتان من كاميرا ليلية. في الأولى كعكة على الطاولة وبجانبها قطة، وفي الثانية الصحن فارغ والقطة تنظر إلى الكاميرا.",
+        "caption": "هذه الليلة رسمها برنامج: المطبخ والكعكة والقطة.",
+        "behind": "هل يجب أن يشاهد أحد التسجيل كله؟ لا. تكفي بضع عشرات من النظرات لاثنتي عشرة ساعة، ومعظمها لمراجعة الجواب.",
+        "tested": "في 1,900 ليلة رسمها برنامج، ذكرت الدقيقة الصحيحة في 98 من كل 100. وكانت متأكدة في 1,670 ليلة ولم تخطئ في أي منها، لكنها أخطأت في 7 في مجموعة سابقة بالعدد نفسه.",
+        "left_out": "مَن الفاعل. تقول الصفحة متى حدث ذلك، ولا تتعرّف على الوجوه. والرفع إلى الإنترنت، فالتسجيل يبقى على جهازك.",
+        "open": "تجربة تسجيلات من أجهزة حقيقية، فلم يُجرَّب أي منها بعد. أما تسجيلات الاختبار فمصنوعة من ليالٍ مرسومة، ومنها ما هو بصيغ أجهزة هيكفيجن وداهوا."
+      }
+    },
+    {
       "id": "two-lists",
       "name": {
         "en": "BothLists",

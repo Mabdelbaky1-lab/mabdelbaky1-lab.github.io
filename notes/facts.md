@@ -1,6 +1,6 @@
 # Where each statement on the page comes from
 
-A heading names the project and the version of its README that was read on 28 December 2026, for Every Ending on 1 January 2027, for Handgraft on 2 January 2027. "Where" is the file (README.md when only a number stands there) and the line.
+A heading names the project and the version of its README that was read on 28 December 2026, for Every Ending on 1 January 2027, for Handgraft and Half the Night on 2 January 2027. "Where" is the file (README.md when only a number stands there) and the line.
 "Words in the file" stand in that line letter by letter. `tools/check.py` compares every number on the page with this list, and the list with the files when the projects lie beside this folder.
 Nothing here was measured again for this page: these are the numbers of the READMEs.
 
@@ -22,6 +22,7 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Photo Finish is from January 2027 | ../photo-finish/LICENSE 3 | Copyright (c) 2027 |
 | Every Ending is from January 2027 | ../every-ending/README.md 9 | The page on 1 January 2027 |
 | Handgraft is from January 2027 | ../handgraft/LICENSE 3 | Copyright (c) 2027 |
+| Half the Night is from January 2027 | ../half-the-night/LICENSE 3 | Copyright (c) 2027 |
 
 ## every-spelling: version 1d281ad, read on 2 January 2027
 
@@ -182,6 +183,24 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | A font is not a signature | 28 | A font is not a signature. |
 | The photo and the font stay on the device | 7 | nothing is uploaded: the photo and the font stay on your device |
 
+## half-the-night: version 55cb683
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| A night of film goes in, the minute comes out | 3 | Drop in a night of camera film and get the minute. |
+| Twelve hours, a few dozen looks, most of them to check the answer | 9 | Nobody wants to watch twelve hours of film. The page needs a few dozen looks, most of them to check its own answer. |
+| A box around the place | 13 | you draw a box around the place |
+| The middle of the night, then only half is left | 14 | was the thing still there in the middle? Then only the later half is left, and so on |
+| The answer 03:12 in the picture | docs/measured.md 161 | The cake goes between 03:12:02 and 03:12:04, and the cat stands in front of it meanwhile. |
+| The night in the picture is drawn by a program | texts/texts.csv 246 | The night with the cake is drawn by a program. |
+| 98 of 100 on 1,900 nights drawn by a program | 43 | On 1,900 drawn nights of 12 hours the engine named the right minute in 98.0 of 100. |
+| Sure in 1,670, none of them wrong, 7 in an earlier series | 43 | In 1,670 it called itself sure, and in 0 of these it was wrong; in an earlier series of as many nights it was 7. |
+| It says when, not who | texts/texts.csv 243 | It finds when, not who. It does not recognise faces or number plates. |
+| It knows no faces | 35 | It does not recognise faces or number plates, and it does not guess who it was. |
+| The film stays on the device | 19 | The page cannot send anything: its own rules forbid every connection. |
+| The test films were made from drawn nights, also those of Hikvision and Dahua | 48 | with nights that our own program draws, and with films that we made from them |
+| No film of a real recorder yet | 48 | No film of a real recorder has been tried yet. |
+
 ## tfblink: version 3735bec
 
 | On the page | Where | Words in the file |
@@ -249,7 +268,7 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Tool | How |
 | --- | --- |
 | Sofameter, Zumala, Whose Desk, KnownFile, Fontgraft, tfblink | ?lang=ar or ?lang=en |
-| SlowColumn, BothLists, Every Ending, Grepback | /ar/ |
+| SlowColumn, Half the Night, BothLists, Every Ending, Grepback | /ar/ |
 | Handgraft | /ar/ and ?lang=en, because its first address follows the browser |
 | Every Spelling | /en/, because its first address is the Arabic one |
 | Saudi VAT number check | no address for a language: it follows the browser, and a button changes it. The page says so |
