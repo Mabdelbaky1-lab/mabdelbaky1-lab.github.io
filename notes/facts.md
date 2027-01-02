@@ -18,9 +18,30 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Certificates, Oracle APEX Developer Professional (2025) | 34 | Oracle APEX Developer Professional (2025) |
 | Graduation project | 35 | traffic signs in fog, rain and low light, with Python and OpenCV |
 | The tools are from December 2026: the dates in the READMEs and of the first versions | ../slowcolumn/README.md 1 | |
+| Every Spelling is from January 2027 | ../every-spelling/LICENSE 3 | Copyright (c) 2027 |
 | Photo Finish is from January 2027 | ../photo-finish/LICENSE 3 | Copyright (c) 2027 |
 | Every Ending is from January 2027 | ../every-ending/README.md 9 | The page on 1 January 2027 |
 | Handgraft is from January 2027 | ../handgraft/LICENSE 3 | Copyright (c) 2027 |
+
+## every-spelling: version 1d281ad, read on 2 January 2027
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| Why two spellings differ, piece by piece | 14 | Piece by piece the page says why they differ |
+| Whether it can be the same name | 14 | Two documents, two spellings: the same name? |
+| Every way to write it, the usual ones first | 13 | The number of ways, the usual ones in order with their shares |
+| The picture: 144 ways to write محمد | 7 | The map of the name محمد: 144 ways to write it |
+| The thicker the line, the more people write it that way | 3 | the thicker the line, the more people write it that way |
+| The shares come from public figures, not from everybody | 47 | They describe these people, not everybody. |
+| No short vowels, everybody writes what they hear | 21 | Arabic does not write its short vowels, and it has letters that English lacks. Everybody writes what they hear. |
+| 22 spellings of one family name in one record | 21 | A record in the Library of Congress alone has 22 spellings of the family name |
+| The same name: 95 of 100, 4 nobody can know, 1 another name | 36 | Of 1,500 pairs of whole names in two spellings the page calls 95 of 100 the same, for 4 it says that nobody can know from the letters, and 1 it takes for another name. |
+| Only alike: 2 of 100 called the same | 36 | Of 1,500 pairs of names that only look alike it calls 2 of 100 the same. |
+| An airline or a passport office decides | 25 | It does not say which spelling a passport office, an airline or a bank will accept. They decide. |
+| Not the same person | 27 | The same name is not the same person. |
+| What is typed stays on the device | 9 | The name never leaves your device. |
+| The speed: on a laptop, not on a phone | 40 | It was not measured on a phone. |
+| Nobody from five countries yet | 47 | For Algeria, Tunisia, Iraq, Syria and Lebanon nobody was counted yet. |
 
 ## slowcolumn: version af917ea
 
@@ -230,5 +251,6 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Sofameter, Zumala, Whose Desk, KnownFile, Fontgraft, tfblink | ?lang=ar or ?lang=en |
 | SlowColumn, BothLists, Every Ending, Grepback | /ar/ |
 | Handgraft | /ar/ and ?lang=en, because its first address follows the browser |
+| Every Spelling | /en/, because its first address is the Arabic one |
 | Saudi VAT number check | no address for a language: it follows the browser, and a button changes it. The page says so |
 | NoMangle, cargo-creep, Photo Finish | GitHub pages, in English |

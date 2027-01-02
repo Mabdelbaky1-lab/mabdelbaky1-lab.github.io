@@ -17,6 +17,10 @@ const box = (...names) => `(() => { const all = ${JSON.stringify(names)}.map(n =
 
 /** One recipe for each tool: the address, the width of the window, and what is cut out. */
 const RECIPES = {
+  // The picture that Every Spelling makes of a name, without the line with its address. It has one look for light and dark.
+  spelling: { width: 1080, high: 1080, scale: 0.7, quality: 40, file: l => `every-spelling/dist/${l === 'ar' ? '' : 'en/'}index.html`, async cut(p) {
+    await p.run(`drawPicture().then(() => { const s = makePicture({ shape: 'square', ink: 'blue', maps: name.maps, paths: name.paths, ways: name.ways, best: name.best, sure: sureOf(name.maps) }); s.style.cssText = 'display:block;width:1080px;height:1080px;max-width:none'; document.body.replaceChildren(s); document.body.style.cssText = 'margin:0;padding:0;max-width:none'; scrollTo(0, 0) })`)
+    return { x: 36, y: 50, width: 1008, height: 900 } } },
   slowcolumn: { dark: true, width: 480, quality: 56, at: l => l === 'ar' ? 'slowcolumn/ar/' : 'slowcolumn/', async cut(p) {
     await p.run(`[...document.querySelectorAll('button')].find(b => /example|مثال/i.test(b.innerText)).click()`); await wait(2200)
     await p.run(`{ const h = document.querySelector('.first h1'); for (const e of document.querySelectorAll('.first p, .first button, .over, .answer p, .answer .line')) if (!h.contains(e)) e.style.setProperty('display', 'none', 'important') }`)

@@ -126,6 +126,35 @@
 
   "tools": [
     {
+      "id": "my-name", "name": { "en": "Every Spelling", "ar": "اسمي بالإنجليزي" }, "picture": "spelling",
+      "try": { "en": "https://mabdelbaky1-lab.github.io/every-spelling/en/", "ar": "https://mabdelbaky1-lab.github.io/every-spelling/" },
+      "code": "https://github.com/Mabdelbaky1-lab/every-spelling",
+      "en": {
+        "sentence": "My passport and my ticket [spell my name differently].",
+        "answer": "Type both spellings. The page explains each difference and says whether it can be the same name. It also shows every way to write an Arabic name in English, the usual ones first.",
+        "print": "It explains why two spellings differ, and shows every way to write an Arabic name in English.",
+        "try": "See the ways to write your name",
+        "alt": "A map of the Arabic name محمد: 144 ways to write it in English. A thick line runs through the letters of Mohamed. Thinner lines leave it and come back, for example through u instead of o, and mm instead of m. At its end stand three usual spellings: Mohamed, Mohammed and Muhammad.",
+        "caption": "The thicker the line, the more people write it that way. The shares come from the names of public figures, not of everybody.",
+        "behind": "Is it a mistake, or only another spelling? Arabic does not write its short vowels, so everybody writes what they hear. One record in the Library of Congress has 22 spellings of the family name Gaddafi.",
+        "tested": "1,500 pairs, each one whole name in two spellings: it called 95 of 100 the same name. For 4 it said that nobody can know from the letters, and 1 it took for another name. Of 1,500 pairs that only look alike, it called 2 of 100 the same.",
+        "left_out": "Which spelling an airline or a passport office accepts. They decide. And whether it is the same person: the same name does not prove that. What you type stays on your device.",
+        "open": "A test on a phone: so far the speed was measured on a laptop only. For Algeria, Tunisia, Iraq, Syria and Lebanon nobody was counted yet."
+      },
+      "ar": {
+        "sentence": "اسمي في التذكرة [غير اسمي في الجواز].",
+        "answer": "اكتب الكتابتين، فتشرح لك الصفحة كل فرق بينهما، وتقول هل يمكن أن يكونا الاسم نفسه. وتعرض أيضًا كل الطرق لكتابة اسمك بالإنجليزية، والشائع منها أولًا.",
+        "print": "تشرح لماذا تختلف كتابتان لاسم واحد، وتعرض كل الطرق لكتابة اسمك بالإنجليزية.",
+        "try": "شاهد طرق كتابة اسمك",
+        "alt": "خريطة الاسم محمد: 144 طريقة لكتابته بالإنجليزية. خط عريض يمر بحروف Mohamed، وتخرج منه خطوط أرفع ثم تعود إليه، مثل u بدل o وmm بدل m. وفي آخره ثلاث كتابات شائعة: Mohamed وMohammed وMuhammad.",
+        "caption": "كلما زاد سُمك الخط زاد من يكتبون هكذا. والنسب من أسماء شخصيات معروفة، لا من أسماء كل الناس.",
+        "behind": "هل هو خطأ، أم مجرد كتابة أخرى؟ العربية لا تكتب الحركات القصيرة، فيكتب كل واحد ما يسمعه. وفي سجل واحد بمكتبة الكونغرس 22 كتابة لاسم القذافي.",
+        "tested": "1,500 زوج، كل زوج اسم كامل واحد بكتابتين: قالت الصفحة عن 95 من كل 100 إنه الاسم نفسه، وعن 4 إن الحروف وحدها لا تكفي للحكم، وظنّت 1 اسمًا آخر. ومن 1,500 زوج من أسماء مختلفة متشابهة عدّت 2 من كل 100 اسمًا واحدًا.",
+        "left_out": "أي كتابة ستقبلها شركة الطيران أو الجوازات، فالقرار لهم. وهل هو الشخص نفسه، فالاسم وحده لا يثبت ذلك. وما تكتبه يبقى على جهازك.",
+        "open": "التجربة على الهاتف، فلم تُقس السرعة حتى الآن إلا على حاسوب محمول. ولم يُعدّ أحد بعد من الجزائر وتونس والعراق وسوريا ولبنان."
+      }
+    },
+    {
       "id": "slow-excel", "name": { "en": "SlowColumn", "ar": "العمود البطيء" }, "picture": "slowcolumn", "dark": true,
       "try": { "en": "https://mabdelbaky1-lab.github.io/slowcolumn/", "ar": "https://mabdelbaky1-lab.github.io/slowcolumn/ar/" },
       "code": "https://github.com/Mabdelbaky1-lab/slowcolumn",
@@ -229,7 +258,7 @@
       "en": {
         "sentence": "Nobody knows [whose desk] the request is on.",
         "answer": "The lamp shows who has it, since when, and what happens if nobody acts. One tap decides.",
-        "print": "A lamp shows whose desk a request is on, and one readable text is the whole process. The example of a city licence comes with a requirements document (BRD).",
+        "print": "A lamp shows whose desk a request is on. One readable text is the whole process. The licence example has a requirements document (BRD).",
         "alt": "Four desks from above. A yellow lamp shines on the desk of the area manager, where a request for a coffee grinder for 3,400 riyals waits for Yes or No.",
         "behind": "Who may decide what, and by when? A few readable lines answer that. Change one, and the map, the deadlines and the tests change with it. The second example is a city's licence for a coffee van, with a full requirements document.",
         "tested": "41 requirements in two examples, each with its own test, asked from outside like a visitor would.",
@@ -239,7 +268,7 @@
       "ar": {
         "sentence": "لا أحد يعرف [عند مَن الطلب].",
         "answer": "المصباح يبيّن عند مَن الطلب، ومنذ متى، وماذا يحدث إن لم يتحرك أحد. والقرار بلمسة واحدة.",
-        "print": "مصباح يبيّن عند مَن الطلب، ونص واحد مقروء هو الإجراء كله. ومع مثال رخصة البلدية وثيقة متطلبات أعمال (BRD).",
+        "print": "مصباح يبيّن عند مَن الطلب، ونص واحد هو الإجراء كله. ومع مثال الرخصة وثيقة متطلبات أعمال (BRD).",
         "alt": "أربعة مكاتب من الأعلى، ومصباح أصفر يضيء مكتب مدير المنطقة، وعليه طلب مطحنة قهوة بسعر 3,400 ريال ينتظر الموافقة أو الرفض.",
         "behind": "مَن يحق له أن يقرر، وخلال كم يوم؟ تجيب عن ذلك أسطر قليلة مقروءة. غيّر سطرًا منها، فتتغير معه الخريطة والمهل والاختبارات. والمثال الثاني رخصة لعربة قهوة من بلدية خيالية، ومعها وثيقة متطلبات كاملة.",
         "tested": "41 متطلبًا في مثالين، ولكل منها اختباره الذي يسأل من الخارج كما يفعل الزائر.",
@@ -333,7 +362,7 @@
       "en": {
         "sentence": "I don’t know [what I just downloaded].",
         "answer": "Drop the file on the page. It tells you which known file it is, and the file stays on your device.",
-        "print": "Drop a downloaded program on a page and learn which known file it is. The file stays on your device.",
+        "print": "Drop it on a page and learn which known file it is. It stays on your device.",
         "alt": "Two woven patterns, one for your file and one for the file in the list. They are the same: this is the same file as Hello Tool 2.4.1.",
         "caption": "Every file has its own woven pattern. Same pattern, same file. The program in the picture is made up.",
         "behind": "Is this, down to the last bit, the file that a public list recorded? And whose is it?",
@@ -394,7 +423,7 @@
       "en": {
         "sentence": "What does my club [still need]?",
         "answer": "Pick your club and read it in one sentence. Every possible ending of the last match days has been counted.",
-        "print": "Pick your football club and read how many points are enough. Every possible ending has been counted.",
+        "print": "How many points are enough for your football club, with every possible ending counted.",
         "alt": "The sentence: With 4 more points Liverpool are in the top 8 in 996 of 1,000 endings. Below it one line for each number of points, from two wins to two defeats, with a ball on the line for 4.",
         "caption": "The Champions League on 1 January 2027, two match days before the end of its league phase.",
         "behind": "How many points are enough, whatever the others do? And whom else should I cheer for?",
