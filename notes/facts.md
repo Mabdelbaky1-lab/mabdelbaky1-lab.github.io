@@ -12,11 +12,11 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Name: Mohamed Abdelbaky. Public as the name of the GitHub profile and in the licence of every tool, for example Sofameter's | ../sofameter/LICENSE 3 | Mohamed Abdelbaky |
 | Computer engineer in Riyadh, what I do, Arabic and English | 3 | find out what a system has to do, write the requirements and build a working version |
 | Python, SQL and Oracle APEX (certified) | 3 | Python, SQL and Oracle APEX (certified) |
-| I decide what a tool needs, test it and improve it until it works; the line about AI tools | 28 | test it and improve it until it works |
-| 3 years since 2023, the kinds of work | 32 | 3 years of experience since 2023 |
-| B.Sc., 2025 | 33 | B.Sc. in Computer Engineering, Istanbul Okan University, 2025 |
-| Certificates, Oracle APEX Developer Professional (2025) | 34 | Oracle APEX Developer Professional (2025) |
-| Graduation project | 35 | traffic signs in fog, rain and low light, with Python and OpenCV |
+| I decide what a tool needs, test it and improve it until it works; the line about AI tools | 31 | test it and improve it until it works |
+| 3 years since 2023, the kinds of work | 35 | 3 years of experience since 2023 |
+| B.Sc., 2025 | 36 | B.Sc. in Computer Engineering, Istanbul Okan University, 2025 |
+| Certificates, Oracle APEX Developer Professional (2025) | 37 | Oracle APEX Developer Professional (2025) |
+| Graduation project | 38 | traffic signs in fog, rain and low light, with Python and OpenCV |
 | The tools are from December 2026: the dates in the READMEs and of the first versions | ../slowcolumn/README.md 1 | |
 | Every Spelling is from January 2027 | ../every-spelling/LICENSE 3 | Copyright (c) 2027 |
 | Photo Finish is from January 2027 | ../photo-finish/LICENSE 3 | Copyright (c) 2027 |
