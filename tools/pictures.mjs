@@ -7,7 +7,7 @@ import { serve, start, wait } from './chrome.mjs'
 
 const root = new URL('..', import.meta.url).pathname, projects = process.env.PROJECTS || join(root, '..') + '/'
 const only = process.argv.slice(2), out = join(root, 'pictures/')
-const FOLDERS = { '/slowcolumn/': 'slowcolumn/site/', '/whosedesk/': 'portal/dist/', '/zumala/': 'zumala/dist/', '/tfblink/': 'tfblink/dist/site/', '/grepback/': 'grepback/dist/site/', '/ending/': 'every-ending/dist/', '/handgraft/': 'handgraft/dist/',
+const FOLDERS = { '/slowcolumn/': 'slowcolumn/site/', '/whosedesk/': 'portal/dist/', '/zumala/': 'zumala/dist/', '/tfblink/': 'tfblink/dist/site/', '/grepback/': 'grepback/dist/site/', '/ending/': 'every-ending/dist/', '/handgraft/': 'handgraft/dist/', '/half/': 'half-the-night/dist/',
   '/sofameter-docs/': 'sofameter/docs/', '/fontgraft-docs/': 'fontgraft/docs/pictures/', '/knownfile-docs/': 'knownfile/docs/pictures/', '/bothlists-docs/': 'bothlists/docs/' }
 
 /** The box of some elements together, in the coordinates of the page. */
@@ -37,6 +37,11 @@ const RECIPES = {
   handgraft: { dark: true, width: 480, high: 708, at: l => l === 'ar' ? 'handgraft/ar/' : 'handgraft/', async cut(p) {
     await p.run(`for (const e of document.querySelectorAll('.say, .stagebar, .caret, #blank')) e.style.setProperty('visibility', 'hidden', 'important')`)
     const s = await p.run(box('#stage')), top = await p.run('stage.base + Ink.bounds(stage.row).y0 * stage.size / 1000 - 24'); return { x: s.x, y: s.y + top, width: s.width, height: s.height - top } } },
+  half: { dark: true, width: 480, scale: 1.7, quality: 50, at: l => l === 'ar' ? 'half/ar/' : 'half/', async cut(p) {
+    await p.run(`document.querySelector('#cake .go').click()`); await wait(300)
+    for (let i = 0; i < 240 && await p.run(`cake.mode`) !== 'end'; i++) { await p.run(`document.querySelector('#cake .ctl .s')?.click()`); await wait(250) }
+    await p.run(`for (const e of document.querySelectorAll('.top, #cake .told, #cake .rail, #cake .film, #cake .keep, #cake .true, #cake .back')) e.style.setProperty('display', 'none', 'important'); document.querySelector('#cake .say').style.minHeight = 0`); await wait(300)
+    const m = await p.run(box('#cake .minute')), s = await p.run(box('#cake .stills')); return { x: 0, y: m.y - 30, width: 480, height: s.y + s.height - m.y + 48 } } },
   sofameter: { width: 1380, scale: 0.55, quality: 48, picture: l => `sofameter-docs/gets-in${l === 'ar' ? '-ar' : ''}.webp`, part: l => l === 'ar' ? [20, 134, 1400, 1270] : [985, 134, 1400, 1270] },
   bothlists: { width: 2500, scale: 0.45, quality: 74, picture: l => `bothlists-docs/picture-${l}.webp`, part: l => l === 'ar' ? [44, 712, 2312, 830] : [44, 690, 2312, 830] },
   knownfile: { width: 2300, scale: 0.5, quality: 72, picture: l => `knownfile-docs/known-${l}.png`, part: () => [88, 174, 2064, 1054] },
