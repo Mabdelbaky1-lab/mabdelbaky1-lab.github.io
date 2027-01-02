@@ -41,6 +41,9 @@ const RECIPES = {
   bothlists: { width: 2500, scale: 0.45, quality: 74, picture: l => `bothlists-docs/picture-${l}.webp`, part: l => l === 'ar' ? [44, 712, 2312, 830] : [44, 690, 2312, 830] },
   knownfile: { width: 2300, scale: 0.5, quality: 72, picture: l => `knownfile-docs/known-${l}.png`, part: () => [88, 174, 2064, 1054] },
   fontgraft: { width: 2400, scale: 0.5, quality: 80, picture: l => `fontgraft-docs/line-${l}.png`, part: () => [90, 380, 2220, 350] },
+  // The film of Photo Finish: with less motion it stands still at the finish. Its words are English, so both languages have the same picture. The small lines under it are left out.
+  finish: { dark: true, width: 600, scale: 1.76, quality: 50, file: () => 'photo-finish/docs/close.svg', async cut(p) {
+    await p.run(`document.querySelector('rect').removeAttribute('rx'); for (const e of document.querySelectorAll('svg > g')) if (e.getBoundingClientRect().top > 368) e.style.visibility = 'hidden'`); return { x: 0, y: 0, width: 600, height: 384 } } },
 }
 
 const server = await serve(Object.fromEntries(Object.entries(FOLDERS).map(([k, v]) => [k, projects + v]))), chrome = await start(root)

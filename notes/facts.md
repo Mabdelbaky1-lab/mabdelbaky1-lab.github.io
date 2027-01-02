@@ -18,6 +18,7 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Certificates, Oracle APEX Developer Professional (2025) | 34 | Oracle APEX Developer Professional (2025) |
 | Graduation project | 35 | traffic signs in fog, rain and low light, with Python and OpenCV |
 | The tools are from December 2026: the dates in the READMEs and of the first versions | ../slowcolumn/README.md 1 | |
+| Photo Finish is from January 2027 | ../photo-finish/LICENSE 3 | Copyright (c) 2027 |
 | Every Ending is from January 2027 | ../every-ending/README.md 9 | The page on 1 January 2027 |
 | Handgraft is from January 2027 | ../handgraft/LICENSE 3 | Copyright (c) 2027 |
 
@@ -195,6 +196,24 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | The way back where there is one: 3 times it found neither a way nor a reason | 125 | and 3 times it found neither |
 | It does not judge | 136 | Whether a feature is good or bad |
 
+## photo-finish: version 9955574, read on 2 January 2027
+
+| On the page | Where | Words in the file |
+| --- | --- | --- |
+| Two programs in turns, a small film for a README, every time inside | 2 | Races two programs in turns and leaves one small film for your README, with every measured time inside it. |
+| One command repeats the race | 31 | `photo-finish again race.svg` |
+| The picture: a program against itself, 568 and 569 µs, too close to call | 20 | 568 µs and 569 µs. At the end: Photo finish, too close to call |
+| The writing in the film is in English | docs/close.svg 1 | <title>Photo finish: too close to call. |
+| A thin line for every run | 4 | every single run as a thin line at its time |
+| A program against itself: 30 runs, then 30 more, then the usual test | 63 | The same program twice, 30 runs and then 30 runs, t-test |
+| The test named a winner in 313 of 1,300 races | 14 | I did that 1,300 times. In 313 races the test named a winner. |
+| In turns: 0 of 197 | 16 | the same program had a winner in 0 of 197 races |
+| 3 percent apart: 24 of 24 | 65 | 3 % apart, Photo Finish \| 24 of 24 |
+| No winner below 1 percent | 45 | Under 1 % it never names a winner |
+| It shows the commands and waits for a yes | 33 | shows them in full and waits for the word "yes" before it runs anything |
+| One Mac, mostly a program of 2 ms | 22 | it was one Mac with other work running, and mostly a program of 2 ms |
+| It does not know whether a race is fair, the film shows both commands | 41 | The film shows both commands, so that others can see it. |
+
 ## fontgraft: version 595b155
 
 | On the page | Where | Words in the file |
@@ -212,4 +231,4 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | SlowColumn, BothLists, Every Ending, Grepback | /ar/ |
 | Handgraft | /ar/ and ?lang=en, because its first address follows the browser |
 | Saudi VAT number check | no address for a language: it follows the browser, and a button changes it. The page says so |
-| NoMangle, cargo-creep | GitHub pages, in English |
+| NoMangle, cargo-creep, Photo Finish | GitHub pages, in English |

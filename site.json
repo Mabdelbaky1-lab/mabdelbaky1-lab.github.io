@@ -415,6 +415,35 @@
       }
     },
     {
+      "id": "faster", "for": "developers", "name": { "en": "Photo Finish" }, "picture": "finish", "dark": true,
+      "try": { "en": "https://github.com/Mabdelbaky1-lab/photo-finish#readme", "ar": "https://github.com/Mabdelbaky1-lab/photo-finish#readme" },
+      "code": "https://github.com/Mabdelbaky1-lab/photo-finish/tree/main/tests",
+      "en": {
+        "sentence": "My program is faster, but [nobody believes me].",
+        "answer": "Let it race the other one. The two take turns, and you get a small film for your README with every measured time inside. Anybody can repeat the race with one command.",
+        "print": "It races two programs in turns and makes a small film for your README, with every time inside.",
+        "try": "See Photo Finish",
+        "alt": "The end of the film of a race: the program “true” against itself. Both runners reach the line together, after 568 and 569 µs. Below them every run is a thin line at its time. Above stands: Photo finish, too close to call.",
+        "caption": "One program against itself. Each thin line is one run, and nobody wins.",
+        "behind": "Faster, or only lucky? A program raced against itself, 30 runs and then 30 more. In 313 of 1,300 races it beat itself, says the usual test.",
+        "tested": "The same program against itself, in turns with Photo Finish: a winner in 0 of 197 races. With two programs 3 percent apart, it named the faster one in 24 of 24.",
+        "left_out": "A winner at any price. Below 1 percent it never names one. And blind trust: before it repeats a stranger’s race, it shows you the commands and waits for your yes.",
+        "open": "Other computers. So far everything was measured on one Mac, mostly with a program of 2 ms. And it cannot know whether a race is fair, so the film shows both commands."
+      },
+      "ar": {
+        "sentence": "برنامجي أسرع، لكن [لا أحد يصدّقني].",
+        "answer": "أدخله في سباق مع البرنامج الآخر. يعمل الاثنان بالتناوب، فتحصل على فيلم قصير لصفحة README، في داخله كل الأزمنة المقيسة. ويستطيع أي شخص أن يعيد السباق بأمر واحد.",
+        "print": "يتسابق برنامجان بالتناوب، فتحصل على فيلم قصير لصفحة README، في داخله كل الأزمنة.",
+        "try": "اطّلع على Photo Finish",
+        "alt": "نهاية فيلم السباق: البرنامج true ضد نفسه. يصل العدّاءان إلى الخط معًا، بعد 568 و569 ميكروثانية. وتحتهما خط رفيع لكل تشغيل عند زمنه. وفي الأعلى بالإنجليزية: الفارق أصغر من أن يُحسم.",
+        "caption": "برنامج واحد يسابق نفسه. كل خط رفيع تشغيل واحد، ولا فائز. والكتابة في الفيلم بالإنجليزية.",
+        "behind": "هل هو أسرع حقًا، أم حالفه الحظ؟ سابق برنامج نفسه: 30 تشغيلًا، ثم 30 أخرى. وفي 313 سباقًا من 1,300 قال الاختبار الإحصائي المعتاد إن البرنامج سبق نفسه.",
+        "tested": "البرنامج نفسه ضد نفسه، بالتناوب مع Photo Finish: لا فائز في أي من 197 سباقًا. ومع برنامجين الفارق بينهما 3 في المئة، عرفت الأداة أسرعهما في 24 سباقًا من 24.",
+        "left_out": "الفوز بأي ثمن، فإن كان الفارق أقل من 1 في المئة فلا فائز أبدًا. والثقة العمياء، فقبل أن تعيد الأداة سباقًا أجراه غيرك تعرض عليك الأوامر وتنتظر موافقتك.",
+        "open": "القياس على أجهزة أخرى. حتى الآن جرى كله على جهاز ماك واحد، ومعظمه ببرنامج يستغرق 2 ملّي ثانية. ولا تعرف الأداة هل السباق عادل، ولذلك يعرض الفيلم الأمرين."
+      }
+    },
+    {
       "id": "aws-update", "for": "developers", "name": { "en": "tfblink", "ar": "رمشة" }, "picture": "tfblink", "dark": true,
       "try": { "en": "https://mabdelbaky1-lab.github.io/tfblink/?lang=en", "ar": "https://mabdelbaky1-lab.github.io/tfblink/?lang=ar" },
       "code": "https://github.com/Mabdelbaky1-lab/tfblink",
