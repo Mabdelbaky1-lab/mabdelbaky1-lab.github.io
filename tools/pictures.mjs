@@ -41,7 +41,7 @@ const RECIPES = {
   handgraft: { dark: true, width: 480, high: 708, at: l => l === 'ar' ? 'handgraft/ar/' : 'handgraft/', async cut(p) {
     await p.run(`for (const e of document.querySelectorAll('.say, .stagebar, .caret, #blank')) e.style.setProperty('visibility', 'hidden', 'important')`)
     const s = await p.run(box('#stage')), top = await p.run('stage.base + Ink.bounds(stage.row).y0 * stage.size / 1000 - 24'); return { x: s.x, y: s.y + top, width: s.width, height: s.height - top } } },
-  half: { dark: true, width: 480, scale: 1.7, quality: 50, at: l => l === 'ar' ? 'half/ar/' : 'half/', async cut(p) {
+  half: { width: 480, scale: 1.7, quality: 50, at: l => l === 'ar' ? 'half/ar/' : 'half/', async cut(p) {
     await p.run(`document.querySelector('#cake .go').click()`); await wait(300)
     for (let i = 0; i < 240 && await p.run(`cake.mode`) !== 'end'; i++) { await p.run(`document.querySelector('#cake .ctl .s')?.click()`); await wait(250) }
     await p.run(`for (const e of document.querySelectorAll('.top, #cake .told, #cake .rail, #cake .film, #cake .keep, #cake .true, #cake .back')) e.style.setProperty('display', 'none', 'important'); document.querySelector('#cake .say').style.minHeight = 0`); await wait(300)

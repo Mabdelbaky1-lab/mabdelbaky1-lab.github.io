@@ -134,24 +134,24 @@
         "answer": "Type both spellings. The page explains each difference and says whether it can be the same name. It also shows every way to write an Arabic name in English, the usual ones first.",
         "print": "It explains why two spellings differ, and shows every way to write an Arabic name in English.",
         "try": "See the ways to write your name",
-        "alt": "A map of the Arabic name محمد: 144 ways to write it in English. A thick line runs through the letters of Mohamed. Thinner lines leave it and come back, for example through u instead of o, and mm instead of m. At its end stand three usual spellings: Mohamed, Mohammed and Muhammad.",
+        "alt": "A map of the Arabic name محمد: 168 ways to write it in English. A thick line runs through the letters of Mohamed. Thinner lines leave it and come back, for example through u instead of o, and mm instead of m. At its end stand three usual spellings: Mohamed, Mohammed and Muhammad.",
         "caption": "The thicker the line, the more people write it that way. The shares come from the names of public figures, not of everybody.",
         "behind": "Is it a mistake, or only another spelling? Arabic does not write its short vowels, so everybody writes what they hear. One record in the Library of Congress has 22 spellings of the family name Gaddafi.",
-        "tested": "1,500 pairs, each one whole name in two spellings: it called 95 of 100 the same name. For 4 it said that nobody can know from the letters, and 1 it took for another name. Of 1,500 pairs that only look alike, it called 2 of 100 the same.",
+        "tested": "1,500 pairs, each one whole name in two spellings: it called 94 of 100 the same name. For 5 it said that nobody can know from the letters, and 2 it took for another name (all rounded). Of 1,500 pairs that only look alike, it called 5 of 100 the same.",
         "left_out": "Which spelling an airline or a passport office accepts. They decide. And whether it is the same person: the same name does not prove that. What you type stays on your device.",
-        "open": "A test on a phone: so far the speed was measured on a laptop only. For Algeria, Tunisia, Iraq, Syria and Lebanon nobody was counted yet."
+        "open": "A test on a phone: so far the speed was measured on a laptop only. And rare names: for names that it had never seen, the spelling that people really use was among its ways for only 77 of 100 words."
       },
       "ar": {
         "sentence": "اسمي في التذكرة [غير اسمي في الجواز].",
         "answer": "اكتب الكتابتين، فتشرح لك الصفحة كل فرق بينهما، وتقول هل يمكن أن يكونا الاسم نفسه. وتعرض أيضًا كل الطرق لكتابة اسمك بالإنجليزية، والشائع منها أولًا.",
         "print": "تشرح لماذا تختلف كتابتان لاسم واحد، وتعرض كل الطرق لكتابة اسمك بالإنجليزية.",
         "try": "شاهد طرق كتابة اسمك",
-        "alt": "خريطة الاسم محمد: 144 طريقة لكتابته بالإنجليزية. خط عريض يمر بحروف Mohamed، وتخرج منه خطوط أرفع ثم تعود إليه، مثل u بدل o وmm بدل m. وفي آخره ثلاث كتابات شائعة: Mohamed وMohammed وMuhammad.",
+        "alt": "خريطة الاسم محمد: 168 طريقة لكتابته بالإنجليزية. خط عريض يمر بحروف Mohamed، وتخرج منه خطوط أرفع ثم تعود إليه، مثل u بدل o وmm بدل m. وفي آخره ثلاث كتابات شائعة: Mohamed وMohammed وMuhammad.",
         "caption": "كلما زاد سُمك الخط زاد من يكتبون هكذا. والنسب من أسماء شخصيات معروفة، لا من أسماء كل الناس.",
         "behind": "هل هو خطأ، أم مجرد كتابة أخرى؟ العربية لا تكتب الحركات القصيرة، فيكتب كل واحد ما يسمعه. وفي سجل واحد بمكتبة الكونغرس 22 كتابة لاسم القذافي.",
-        "tested": "1,500 زوج، كل زوج اسم كامل واحد بكتابتين: قالت الصفحة عن 95 من كل 100 إنه الاسم نفسه، وعن 4 إن الحروف وحدها لا تكفي للحكم، وظنّت 1 اسمًا آخر. ومن 1,500 زوج من أسماء مختلفة متشابهة عدّت 2 من كل 100 اسمًا واحدًا.",
+        "tested": "1,500 زوج، كل زوج اسم كامل واحد بكتابتين: قالت الصفحة عن 94 من كل 100 إنه الاسم نفسه، وعن 5 إن الحروف وحدها لا تكفي للحكم، وظنّت 2 اسمًا آخر (والأرقام مقرّبة). ومن 1,500 زوج من أسماء مختلفة متشابهة عدّت 5 من كل 100 اسمًا واحدًا.",
         "left_out": "أي كتابة ستقبلها شركة الطيران أو الجوازات، فالقرار لهم. وهل هو الشخص نفسه، فالاسم وحده لا يثبت ذلك. وما تكتبه يبقى على جهازك.",
-        "open": "التجربة على الهاتف، فلم تُقس السرعة حتى الآن إلا على حاسوب محمول. ولم يُعدّ أحد بعد من الجزائر وتونس والعراق وسوريا ولبنان."
+        "open": "التجربة على الهاتف، فلم تُقس السرعة حتى الآن إلا على حاسوب محمول. والأسماء النادرة: في الأسماء التي لم ترها الصفحة من قبل، لم تكن الكتابة التي يستعملها الناس فعلًا بين طرقها إلا في 77 كلمة من كل 100."
       }
     },
     {
@@ -209,7 +209,7 @@
       }
     },
     {
-      "id": "lost-minute", "name": { "en": "Half the Night", "ar": "نصف الليل" }, "picture": "half", "dark": true,
+      "id": "lost-minute", "name": { "en": "Half the Night", "ar": "نصف الليل" }, "picture": "half",
       "try": { "en": "https://mabdelbaky1-lab.github.io/half-the-night/", "ar": "https://mabdelbaky1-lab.github.io/half-the-night/ar/" },
       "code": "https://github.com/Mabdelbaky1-lab/half-the-night",
       "en": {
@@ -220,9 +220,9 @@
         "alt": "The answer 03:12 in large yellow figures. Below it are two pictures of a night camera. In the first a cake stands on the table and a cat beside it. In the second the plate is empty, and the cat looks into the camera.",
         "caption": "This night is drawn by a program: the kitchen, the cake and the cat.",
         "behind": "Does anybody have to watch all of it? No. A few dozen looks are enough for twelve hours, and most of them only check the answer.",
-        "tested": "On 1,900 nights drawn by a program, it named the right minute in 98 of 100. In 1,670 it was sure, and none of these was wrong. In an earlier series of as many nights, 7 were.",
+        "tested": "On 1,900 nights drawn by a program, it named the right minute in 98 of 100. In 1,589 it was sure, and none of these was wrong; in an earlier series of as many nights, 7 were. Real films are harder: in a busy waiting room, filmed for research, 33 of 54 questions about three stolen things got the right moment first. It was sure only 4 times, and never wrong then.",
         "left_out": "Who it was. The page says when, and it knows no faces. And uploads: the film stays on your device.",
-        "open": "A film from a real recorder. None has been tried yet. The test films were made from drawn nights, also those in the formats of Hikvision and Dahua."
+        "open": "Rooms where people come and go. There it is hardly ever sure and may name the wrong moment first. And more real recorders: one file from Hikvision and one from Dahua opened, 7 older ones from Hikvision did not."
       },
       "ar": {
         "sentence": "اختفى شيء والكاميرا صوّرت، لكن [مَن يشاهد ليلة كاملة]؟",
@@ -232,9 +232,9 @@
         "alt": "الجواب 03:12 بأرقام صفراء كبيرة، وتحته صورتان من كاميرا ليلية. في الأولى كعكة على الطاولة وبجانبها قطة، وفي الثانية الصحن فارغ والقطة تنظر إلى الكاميرا.",
         "caption": "هذه الليلة رسمها برنامج: المطبخ والكعكة والقطة.",
         "behind": "هل يجب أن يشاهد أحد التسجيل كله؟ لا. تكفي بضع عشرات من النظرات لاثنتي عشرة ساعة، ومعظمها لمراجعة الجواب.",
-        "tested": "في 1,900 ليلة رسمها برنامج، ذكرت الدقيقة الصحيحة في 98 من كل 100. وكانت متأكدة في 1,670 ليلة ولم تخطئ في أي منها، لكنها أخطأت في 7 في مجموعة سابقة بالعدد نفسه.",
+        "tested": "في 1,900 ليلة رسمها برنامج، ذكرت الدقيقة الصحيحة في 98 من كل 100. وكانت متأكدة في 1,589 ليلة ولم تخطئ في أي منها، لكنها أخطأت في 7 في مجموعة سابقة بالعدد نفسه. والتسجيلات الحقيقية أصعب: في قاعة انتظار مزدحمة صُوّرت لبحث علمي، سُئلت 54 سؤالًا عن ثلاثة أشياء سُرقت، فجاءت اللحظة الصحيحة أولًا في 33 منها. ولم تكن متأكدة إلا 4 مرات، ولم تخطئ فيها.",
         "left_out": "مَن الفاعل. تقول الصفحة متى حدث ذلك، ولا تتعرّف على الوجوه. والرفع إلى الإنترنت، فالتسجيل يبقى على جهازك.",
-        "open": "تجربة تسجيلات من أجهزة حقيقية، فلم يُجرَّب أي منها بعد. أما تسجيلات الاختبار فمصنوعة من ليالٍ مرسومة، ومنها ما هو بصيغ أجهزة هيكفيجن وداهوا."
+        "open": "الأماكن التي يكثر فيها الداخلون والخارجون، فنادرًا ما تكون الصفحة متأكدة هناك، وقد تذكر لحظة خاطئة أولًا. وتجربة أجهزة تسجيل أكثر: انفتح ملف حقيقي من هيكفيجن وآخر من داهوا، ولم تنفتح 7 ملفات أقدم من هيكفيجن."
       }
     },
     {

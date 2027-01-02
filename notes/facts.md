@@ -12,11 +12,11 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Name: Mohamed Abdelbaky. Public as the name of the GitHub profile and in the licence of every tool, for example Sofameter's | ../sofameter/LICENSE 3 | Mohamed Abdelbaky |
 | Computer engineer in Riyadh, what I do, Arabic and English | 3 | find out what a system has to do, write the requirements and build a working version |
 | Python, SQL and Oracle APEX (certified) | 3 | Python, SQL and Oracle APEX (certified) |
-| I decide what a tool needs, test it and improve it until it works; the line about AI tools | 31 | test it and improve it until it works |
-| 3 years since 2023, the kinds of work | 35 | 3 years of experience since 2023 |
-| B.Sc., 2025 | 36 | B.Sc. in Computer Engineering, Istanbul Okan University, 2025 |
-| Certificates, Oracle APEX Developer Professional (2025) | 37 | Oracle APEX Developer Professional (2025) |
-| Graduation project | 38 | traffic signs in fog, rain and low light, with Python and OpenCV |
+| I decide what a tool needs, test it and improve it until it works; the line about AI tools | 32 | test it and improve it until it works |
+| 3 years since 2023, the kinds of work | 36 | 3 years of experience since 2023 |
+| B.Sc., 2025 | 37 | B.Sc. in Computer Engineering, Istanbul Okan University, 2025 |
+| Certificates, Oracle APEX Developer Professional (2025) | 38 | Oracle APEX Developer Professional (2025) |
+| Graduation project | 39 | traffic signs in fog, rain and low light, with Python and OpenCV |
 | The tools are from December 2026: the dates in the READMEs and of the first versions | ../slowcolumn/README.md 1 | |
 | Every Spelling is from January 2027 | ../every-spelling/LICENSE 3 | Copyright (c) 2027 |
 | Photo Finish is from January 2027 | ../photo-finish/LICENSE 3 | Copyright (c) 2027 |
@@ -24,25 +24,25 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Handgraft is from January 2027 | ../handgraft/LICENSE 3 | Copyright (c) 2027 |
 | Half the Night is from January 2027 | ../half-the-night/LICENSE 3 | Copyright (c) 2027 |
 
-## every-spelling: version 1d281ad, read on 2 January 2027
+## every-spelling: version 0.1.1, f41045e, read on 2 January 2027
 
 | On the page | Where | Words in the file |
 | --- | --- | --- |
 | Why two spellings differ, piece by piece | 14 | Piece by piece the page says why they differ |
 | Whether it can be the same name | 14 | Two documents, two spellings: the same name? |
 | Every way to write it, the usual ones first | 13 | The number of ways, the usual ones in order with their shares |
-| The picture: 144 ways to write محمد | 7 | The map of the name محمد: 144 ways to write it |
+| The picture: 168 ways to write محمد | 7 | The map of the name محمد: 168 ways to write it |
 | The thicker the line, the more people write it that way | 3 | the thicker the line, the more people write it that way |
 | The shares come from public figures, not from everybody | 47 | They describe these people, not everybody. |
 | No short vowels, everybody writes what they hear | 21 | Arabic does not write its short vowels, and it has letters that English lacks. Everybody writes what they hear. |
 | 22 spellings of one family name in one record | 21 | A record in the Library of Congress alone has 22 spellings of the family name |
-| The same name: 95 of 100, 4 nobody can know, 1 another name | 36 | Of 1,500 pairs of whole names in two spellings the page calls 95 of 100 the same, for 4 it says that nobody can know from the letters, and 1 it takes for another name. |
-| Only alike: 2 of 100 called the same | 36 | Of 1,500 pairs of names that only look alike it calls 2 of 100 the same. |
+| The same name: 94 of 100, 5 nobody can know, 2 another name; rounded, so together 101 | 36 | Of 1,500 pairs of whole names in two spellings the page calls 94 of 100 the same, for 5 it says that nobody can know from the letters, and 2 it takes for another name. |
+| Only alike: 5 of 100 called the same | 36 | Of 1,500 pairs of names that only look alike it calls 5 of 100 the same. |
 | An airline or a passport office decides | 25 | It does not say which spelling a passport office, an airline or a bank will accept. They decide. |
 | Not the same person | 27 | The same name is not the same person. |
 | What is typed stays on the device | 9 | The name never leaves your device. |
 | The speed: on a laptop, not on a phone | 40 | It was not measured on a phone. |
-| Nobody from five countries yet | 47 | For Algeria, Tunisia, Iraq, Syria and Lebanon nobody was counted yet. |
+| Names that it had never seen: the real spelling is there for 77 of 100 words | 34 | for names that we had never seen 77 and 45 |
 
 ## slowcolumn: version af917ea
 
@@ -183,7 +183,7 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | A font is not a signature | 28 | A font is not a signature. |
 | The photo and the font stay on the device | 7 | nothing is uploaded: the photo and the font stay on your device |
 
-## half-the-night: version 55cb683
+## half-the-night: version 476e082, read on 2 January 2027
 
 | On the page | Where | Words in the file |
 | --- | --- | --- |
@@ -191,15 +191,19 @@ Nothing here was measured again for this page: these are the numbers of the READ
 | Twelve hours, a few dozen looks, most of them to check the answer | 9 | Nobody wants to watch twelve hours of film. The page needs a few dozen looks, most of them to check its own answer. |
 | A box around the place | 13 | you draw a box around the place |
 | The middle of the night, then only half is left | 14 | was the thing still there in the middle? Then only the later half is left, and so on |
-| The answer 03:12 in the picture | docs/measured.md 161 | The cake goes between 03:12:02 and 03:12:04, and the cat stands in front of it meanwhile. |
-| The night in the picture is drawn by a program | texts/texts.csv 246 | The night with the cake is drawn by a program. |
-| 98 of 100 on 1,900 nights drawn by a program | 43 | On 1,900 drawn nights of 12 hours the engine named the right minute in 98.0 of 100. |
-| Sure in 1,670, none of them wrong, 7 in an earlier series | 43 | In 1,670 it called itself sure, and in 0 of these it was wrong; in an earlier series of as many nights it was 7. |
-| It says when, not who | texts/texts.csv 243 | It finds when, not who. It does not recognise faces or number plates. |
-| It knows no faces | 35 | It does not recognise faces or number plates, and it does not guess who it was. |
+| The answer 03:12 in the picture | docs/measured.md 165 | The cake goes between 03:12:02 and 03:12:04, and the cat stands in front of it meanwhile. |
+| The night in the picture is drawn by a program | texts/texts.csv 252 | The night with the cake is drawn by a program. |
+| 98 of 100 on 1,900 nights drawn by a program | 45 | On 1,900 drawn nights of 12 hours the engine named the right minute in 98.0 of 100. |
+| Sure in 1,589, none of them wrong, 7 in an earlier series | 45 | In 1,589 it called itself sure, and in 0 of these it was wrong; in an earlier series of as many nights it was 7. |
+| It says when, not who | texts/texts.csv 249 | It finds when, not who. It does not recognise faces or number plates. |
+| It knows no faces | 36 | It does not recognise faces or number plates, and it does not guess who it was. |
 | The film stays on the device | 19 | The page cannot send anything: its own rules forbid every connection. |
-| The test films were made from drawn nights, also those of Hikvision and Dahua | 48 | with nights that our own program draws, and with films that we made from them |
-| No film of a real recorder yet | 48 | No film of a real recorder has been tried yet. |
+| In a room where people come and go it is hardly ever sure | 34 | In a room where people come and go all the time it is hardly ever sure. |
+| It may name the wrong moment first | 33 | the page may name the wrong one first |
+| Real recorders: one file of Hikvision and one of Dahua open, 7 older ones of Hikvision do not | 52 | one of Hikvision and one of Dahua open, every picture at its time; seven of the older Hikvision kind do not |
+| Real cameras, a busy waiting room: 33 of 54 questions got the right moment first. MEVA dataset, CC BY 4.0; no picture of it is on the page | 52 | in a busy waiting room, 54 questions about three stolen things: 33 times the right moment |
+| Sure 4 times, never wrong then | 52 | It was sure only 4 times, and never wrong then. |
+| The waiting room was filmed for research, with actors | 52 | 70 films of real cameras from a research set, with actors |
 
 ## tfblink: version 3735bec
 
